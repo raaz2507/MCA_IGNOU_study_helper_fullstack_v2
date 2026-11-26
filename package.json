@@ -1,0 +1,23 @@
+{
+  "name": "gyanpath-v2",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/shared",
+    "apps/api",
+    "apps/web",
+    "apps/mobile"
+  ],
+  "scripts": {
+    "build:shared": "npm --workspace=@gyanpath/shared run build",
+    "build:api": "npm --workspace=@gyanpath/api run build",
+    "build:web": "npm --workspace=@gyanpath/web run build",
+    "build:mobile": "npm --workspace=@gyanpath/web run build:mobile",
+    "typecheck": "npm --workspaces --if-present run typecheck",
+    "test": "npm --workspace=@gyanpath/api run test"
+  },
+  "engines": {
+    "node": ">=22 <27"
+  }
+}

@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build & Minified Outputs
+dist/
+www/
+*.tsbuildinfo
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Database & Local Storage
+*.db
+*.db-shm
+*.db-wal
+storage/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+#temp_workspace/
+temp_working_dir/
