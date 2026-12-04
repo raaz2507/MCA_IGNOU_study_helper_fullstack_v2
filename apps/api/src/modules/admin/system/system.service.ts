@@ -1,12 +1,14 @@
-import { count, desc } from "drizzle-orm";
+import { count, desc, eq } from "drizzle-orm";
 import { db } from "../../../config/db.js";
 import {
 	analyticsVisits,
 	appSettings,
 	auditLogs,
 	feedback,
+	lectures,
 	papers,
 	programs,
+	questionAppearances,
 	questions,
 	studyMaterials,
 	subjects,
@@ -51,11 +53,86 @@ export class AdminSystemService {
 	}
 
 	async listAuditLogs(limit = 50) {
-		return db.select().from(auditLogs).orderBy(desc(auditLogs.createdAt)).limit(limit);
+		const rows = await db
+			.select({
+				id: auditLogs.id,
+				actorId: auditLogs.actorId,
+				actorUsername: users.username,
+				actorName: users.displayName,
+				action: auditLogs.action,
+				entityType: auditLogs.entityType,
+				entityId: auditLogs.entityId,
+				details: auditLogs.details,
+				createdAt: auditLogs.createdAt
+			})
+			.from(auditLogs)
+			.leftJoin(users, eq(auditLogs.actorId, users.id))
+			.orderBy(desc(auditLogs.createdAt))
+			.limit(limit);
+		return rows;
 	}
 
 	async listFeedback(limit = 50) {
 		return db.select().from(feedback).orderBy(desc(feedback.createdAt)).limit(limit);
+	}
+
+	async getPageTraffic() {
+		const rows = await db
+			.select({
+				pagePath: analyticsVisits.pagePath,
+				visitorHash: analyticsVisits.visitorHash,
+				loggedIn: analyticsVisits.loggedIn,
+				createdAt: analyticsVisits.createdAt
+			})
+			.from(analyticsVisits);
+
+		const globalVisitors = new Set<string>();
+		const byPage = new Map<
+			string,
+			{
+				pagePath: string;
+				totalVisits: number;
+				visitors: Set<string>;
+				guestVisits: number;
+				loggedInVisits: number;
+				lastVisitedAt: string;
+			}
+		>();
+
+		for (const r of rows) {
+			globalVisitors.add(r.visitorHash);
+			const cur = byPage.get(r.pagePath) ?? {
+				pagePath: r.pagePath,
+				totalVisits: 0,
+				visitors: new Set<string>(),
+				guestVisits: 0,
+				loggedInVisits: 0,
+				lastVisitedAt: r.createdAt
+			};
+			cur.totalVisits += 1;
+			cur.visitors.add(r.visitorHash);
+			if (r.loggedIn) cur.loggedInVisits += 1;
+			else cur.guestVisits += 1;
+			if (r.createdAt > cur.lastVisitedAt) cur.lastVisitedAt = r.createdAt;
+			byPage.set(r.pagePath, cur);
+		}
+
+		const pages = Array.from(byPage.values())
+			.map((p) => ({
+				pagePath: p.pagePath,
+				totalVisits: p.totalVisits,
+				uniqueVisitors: p.visitors.size,
+				guestVisits: p.guestVisits,
+				loggedInVisits: p.loggedInVisits,
+				lastVisitedAt: p.lastVisitedAt
+			}))
+			.sort((a, b) => b.totalVisits - a.totalVisits);
+
+		return {
+			uniqueVisitors: globalVisitors.size,
+			totalVisits: rows.length,
+			pages
+		};
 	}
 
 	async exportJsonBackup(actorId: string) {
@@ -80,6 +157,77 @@ export class AdminSystemService {
 				questions: questionRows,
 				appSettings: settingRows
 			}
+		};
+	}
+
+	async getAcademicSummaryReport(actorId: string) {
+		const [overview, subjectRows, materialRows, paperRows, lectureRows, questionRows, appearanceRows] =
+			await Promise.all([
+				this.getOverview(),
+				db.select().from(subjects),
+				db.select({ subjectId: studyMaterials.subjectId }).from(studyMaterials),
+				db.select({ subjectId: papers.subjectId }).from(papers),
+				db.select({ subjectId: lectures.subjectId }).from(lectures),
+				db.select({ id: questions.id, subjectId: questions.subjectId, title: questions.title, marks: questions.marks }).from(questions),
+				db.select({ questionId: questionAppearances.questionId, session: questionAppearances.session }).from(questionAppearances)
+			]);
+
+		const countBySubject = (rows: Array<{ subjectId: string }>) => {
+			const map = new Map<string, number>();
+			for (const r of rows) map.set(r.subjectId, (map.get(r.subjectId) ?? 0) + 1);
+			return map;
+		};
+
+		const matMap = countBySubject(materialRows);
+		const papMap = countBySubject(paperRows);
+		const lecMap = countBySubject(lectureRows);
+		const qMap = countBySubject(questionRows);
+		const subjectById = new Map(subjectRows.map((s) => [s.id, s]));
+
+		const subjectCoverage = subjectRows
+			.map((s) => ({
+				code: s.code,
+				title: s.title,
+				semester: s.semester,
+				type: s.type,
+				status: s.status,
+				questionBankEnabled: s.questionBankEnabled,
+				materialsCount: matMap.get(s.id) ?? 0,
+				papersCount: papMap.get(s.id) ?? 0,
+				lecturesCount: lecMap.get(s.id) ?? 0,
+				questionsCount: qMap.get(s.id) ?? 0
+			}))
+			.sort((a, b) => a.semester - b.semester || a.code.localeCompare(b.code));
+
+		const appMap = new Map<string, string[]>();
+		for (const ap of appearanceRows) {
+			const list = appMap.get(ap.questionId) ?? [];
+			list.push(ap.session);
+			appMap.set(ap.questionId, list);
+		}
+
+		const repeatedQuestions = questionRows
+			.map((q) => {
+				const sessions = appMap.get(q.id) ?? [];
+				const subj = subjectById.get(q.subjectId);
+				return {
+					subjectCode: subj?.code ?? q.subjectId,
+					title: q.title,
+					marks: q.marks,
+					appearanceCount: sessions.length,
+					sessions
+				};
+			})
+			.sort((a, b) => b.appearanceCount - a.appearanceCount)
+			.slice(0, 20);
+
+		await recordAuditLog(actorId, "SYSTEM_REPORT_GENERATED", "System");
+
+		return {
+			generatedAt: new Date().toISOString(),
+			overview: overview.counts,
+			subjectCoverage,
+			repeatedQuestions
 		};
 	}
 }

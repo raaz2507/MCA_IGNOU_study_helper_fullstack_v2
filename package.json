@@ -5,6 +5,7 @@
   "type": "module",
   "workspaces": [
     "packages/shared",
+    "packages/handwriting-engine",
     "apps/api",
     "apps/web",
     "apps/mobile"
@@ -19,5 +20,15 @@
   },
   "engines": {
     "node": ">=22 <27"
-  }
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "esbuild@0.25.12": true
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0"
+  },
+	"overrides": {
+		"tar": "^8.0.5"
+	}
 }

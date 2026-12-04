@@ -60,3 +60,14 @@ export const progress = sqliteTable("Progress", {
 }, (table) => [
 	primaryKey({ columns: [table.userId, table.questionId] })
 ]);
+
+export const conceptProgress = sqliteTable("ConceptProgress", {
+	userId: text("userId").notNull().references(() => users.id, { onDelete: "cascade" }),
+	subjectCode: text("subjectCode").notNull().references(() => subjects.code, { onDelete: "cascade" }),
+	conceptId: text("conceptId").notNull(),
+	revised: integer("revised", { mode: "boolean" }).notNull().default(false),
+	bookmarked: integer("bookmarked", { mode: "boolean" }).notNull().default(false),
+	updatedAt: text("updatedAt").notNull().$defaultFn(() => new Date().toISOString())
+}, (table) => [
+	primaryKey({ columns: [table.userId, table.subjectCode, table.conceptId] })
+]);

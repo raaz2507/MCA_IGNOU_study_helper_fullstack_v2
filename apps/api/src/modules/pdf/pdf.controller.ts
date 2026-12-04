@@ -9,9 +9,12 @@ export const streamPdf = asyncHandler(async (req, res) => {
 		throw new AppError(400, ErrorCode.VALIDATION_ERROR, "Missing src query parameter");
 	}
 
+	const isViewer = req.query.viewer === "1";
 	const { stream, fileName, contentLength } = await pdfStreamService.fetchPdfStream(source);
-	res.setHeader("Content-Type", "application/pdf");
-	res.setHeader("Content-Disposition", `inline; filename="${fileName}"`);
+	res.setHeader("Content-Type", isViewer ? "application/octet-stream" : "application/pdf");
+	if (!isViewer) {
+		res.setHeader("Content-Disposition", `inline; filename="${fileName}"`);
+	}
 	res.setHeader("Cache-Control", "public, max-age=3600");
 	if (contentLength) {
 		res.setHeader("Content-Length", contentLength);

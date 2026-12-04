@@ -8,6 +8,7 @@ const SCHEMA_STATEMENTS = [
 		title TEXT NOT NULL,
 		totalSemesters INTEGER NOT NULL DEFAULT 4,
 		folderName TEXT NOT NULL,
+		visibility TEXT NOT NULL DEFAULT 'ACTIVE',
 		active INTEGER NOT NULL DEFAULT 1,
 		createdAt TEXT NOT NULL,
 		updatedAt TEXT NOT NULL
@@ -87,6 +88,13 @@ const SCHEMA_STATEMENTS = [
 		active INTEGER NOT NULL DEFAULT 1,
 		createdAt TEXT NOT NULL,
 		updatedAt TEXT NOT NULL
+	)`,
+	`CREATE TABLE IF NOT EXISTS LectureRating (
+		userId TEXT NOT NULL REFERENCES User(id) ON DELETE CASCADE,
+		lectureId TEXT NOT NULL REFERENCES Lecture(id) ON DELETE CASCADE,
+		rating INTEGER NOT NULL,
+		updatedAt TEXT NOT NULL,
+		PRIMARY KEY(userId, lectureId)
 	)`,
 	`CREATE TABLE IF NOT EXISTS User (
 		id TEXT PRIMARY KEY,
@@ -176,6 +184,8 @@ const SCHEMA_STATEMENTS = [
 		description TEXT NOT NULL,
 		category TEXT NOT NULL,
 		image TEXT,
+		detailContent TEXT,
+		detailImage TEXT,
 		buttonText TEXT,
 		buttonUrl TEXT,
 		startDate TEXT,
@@ -202,6 +212,15 @@ const SCHEMA_STATEMENTS = [
 		value TEXT NOT NULL,
 		updatedAt TEXT NOT NULL
 	)`,
+	`CREATE TABLE IF NOT EXISTS ConceptProgress (
+		userId TEXT NOT NULL REFERENCES User(id) ON DELETE CASCADE,
+		subjectCode TEXT NOT NULL REFERENCES Subject(code) ON DELETE CASCADE,
+		conceptId TEXT NOT NULL,
+		revised INTEGER NOT NULL DEFAULT 0,
+		bookmarked INTEGER NOT NULL DEFAULT 0,
+		updatedAt TEXT NOT NULL,
+		PRIMARY KEY(userId, subjectCode, conceptId)
+	)`,
 	`CREATE TABLE IF NOT EXISTS AnalyticsVisit (
 		id TEXT PRIMARY KEY,
 		userId TEXT REFERENCES User(id) ON DELETE SET NULL,
@@ -224,8 +243,19 @@ const SCHEMA_STATEMENTS = [
 	)`
 ];
 
+async function ensureColumn(table: string, column: string, definition: string) {
+	const cols = await libsqlClient.execute(`PRAGMA table_info(${table})`);
+	const exists = cols.rows.some((row) => row.name === column);
+	if (!exists) {
+		await libsqlClient.execute(`ALTER TABLE ${table} ADD COLUMN ${column} ${definition}`);
+	}
+}
+
 export async function initializeDatabase() {
 	for (const statement of SCHEMA_STATEMENTS) {
 		await libsqlClient.execute(statement);
 	}
+	await ensureColumn("Program", "visibility", "TEXT NOT NULL DEFAULT 'ACTIVE'");
+	await ensureColumn("Banner", "detailContent", "TEXT");
+	await ensureColumn("Banner", "detailImage", "TEXT");
 }

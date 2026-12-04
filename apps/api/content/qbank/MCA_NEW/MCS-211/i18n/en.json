@@ -1,0 +1,482 @@
+{
+  "MCA_MCS211_2021_DEC_SET1_Q1A": {
+    "question": "Write a mathematical definition of O (big oh). Assume that the function f(n) = 2n^2 + 3n + 1. Show that f(n) = O(n^2)."
+  },
+  "MCA_MCS211_2021_DEC_SET1_Q1B": {
+    "question": "Define a recurrence relation of QuickSort algorithm and solve it using a recurrence tree."
+  },
+  "MCA_MCS211_2021_DEC_SET1_Q1C": {
+    "question": "What are the key features of combinatorial problems ? Describe and formulate three combinatorial problems."
+  },
+  "MCA_MCS211_2021_DEC_SET1_Q1D": {
+    "question": "Describe a task scheduling problem as an optimization problem. Apply the scheduling algorithm with deadlines to maximize the total profit to the following problem :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2021_DEC_SET1_Q1E": {
+    "question": "List all the different orders in which we can multiply five matrices M1, M2, M3, M4, M5."
+  },
+  "MCA_MCS211_2021_DEC_SET1_Q2A": {
+    "question": "Explain the naïve string matching algorithm and derive its worst case complexity. What is its drawback ? What will be the maximum valid shifts of a pattern in the text in the following example ?\nText : a b c x y z d e f g h\nPattern : f g h"
+  },
+  "MCA_MCS211_2021_DEC_SET1_Q2B": {
+    "question": "What is the similarity between Dijkstra’s single source shortest path and Prim’s minimum cost spanning tree algorithms ? Apply Dijkstra’s algorithm to find the shortest path from v_1 to all other vertices of the following graph :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2021_DEC_SET1_Q3A": {
+    "question": "Apply Horner’s method for evaluating a polynomial expression p(x) = 6x^6 + 5x^5 + 4x^4 – 3x^3 + 8x – 7 at x = 3. Calculate :\n(i) How many times will the loop execute ?\n(ii) What will be the total number of multiplication and addition operations ?"
+  },
+  "MCA_MCS211_2021_DEC_SET1_Q3B": {
+    "question": "Define a fractional knapsack problem as an optimization problem. Write a greedy method to find an optimal solution to the problem. Show the complexity of the algorithm."
+  },
+  "MCA_MCS211_2021_DEC_SET1_Q4A": {
+    "question": "Apply the DFS algorithm to the following graph with the starting vertex v_1. List the order in which vertices will be visited. Show the complexity analysis if a graph is represented through\n(i) Adjacency list, and\n(ii) Adjacency matrix.\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2021_DEC_SET1_Q4B": {
+    "question": "Explain P, NP and NP-complete class of problems with appropriate examples of each class."
+  },
+  "MCA_MCS211_2021_DEC_SET1_Q5A": {
+    "question": "Apply Floyd Warshall’s algorithm and show the matrix D^2 of the following graph :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2021_DEC_SET1_Q5B": {
+    "question": "Explain the use of master method. Write and interpret all the three cases of the master method to solve recurrence relation problem."
+  },
+  "MCA_MCS211_2022_DEC_SET1_Q1A": {
+    "question": "Write a mathematical definition of big omega (Ω). For the functions defined by f(n) = 3n^3 + 2n^2 + 1 and g(n) = 2n^2 + 3, verify that f(n) = Ω (g(n))."
+  },
+  "MCA_MCS211_2022_DEC_SET1_Q1B": {
+    "question": "Explain the principle of optimality in dynamic programming, with the help of an example."
+  },
+  "MCA_MCS211_2022_DEC_SET1_Q1C": {
+    "question": "Apply a master method to give the tight asymptotic bounds of the following recurrences : T(n) = 4T (n/2) + n^2\n(i)\n(ii) T(n) = 9T (n/3) + n"
+  },
+  "MCA_MCS211_2022_DEC_SET1_Q1D": {
+    "question": "Run the Prim’s algorithm on the following graph. Assume that the root vertex is a . Derive the complexity of the algorithm.\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2022_DEC_SET1_Q1E": {
+    "question": "Apply Huffman’s algorithm to construct a Huffman’s tree and optimal binary prefix code for the letters and its frequencies as given in the following table :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2022_DEC_SET1_Q2A": {
+    "question": "Explain Cook-Levin’s theorem on CNF-Safisfiability problem, with the help of an example."
+  },
+  "MCA_MCS211_2022_DEC_SET1_Q2B": {
+    "question": "(i) Apply Dijkstra’s single source shortest path algorithm to the following graph with a as starting vertex. Show all the intermediate steps.\n(ii) What is the significant feature of Bellman-Ford’s algorithm which is not supported in Dijkstra’s algorithm ?\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2022_DEC_SET1_Q3A": {
+    "question": "Write and explain pseudocode for Ford-Fulkerson’s algorithm for maximum bipartite matching."
+  },
+  "MCA_MCS211_2022_DEC_SET1_Q3B": {
+    "question": "Apply the partition procedure of Quicksort algorithm to the following array : [35, 10, 40, 5, 60, 25, 45, 15] Show all the intermediate steps."
+  },
+  "MCA_MCS211_2022_DEC_SET1_Q4A": {
+    "question": "Apply DFS to the complete graph on four vertices. List the vertices in the order they would be visited."
+  },
+  "MCA_MCS211_2022_DEC_SET1_Q4B": {
+    "question": "How many comparisons are needed for a binary search in a set of 512 elements ?"
+  },
+  "MCA_MCS211_2022_DEC_SET1_Q4C": {
+    "question": "Apply Floyd-Warshall’s algorithm to the following graph and show D^2.\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2022_DEC_SET1_Q5A": {
+    "question": "Describe the task scheduling algorithm as an optimization problem and calculate its complexity. Consider the following jobs and its service times and apply the task scheduling algorithm to minimize the total amount of time spent in the system.\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2022_DEC_SET1_Q5B": {
+    "question": "Describe the basic principle of KMP algorithm for string matching. What is its advantage compared to Naive and Rabin-Karp’s algorithm for string matching ? Calculate the time complexity of KMP algorithm."
+  },
+  "MCA_MCS211_2022_JUN_SET1_Q1A": {
+    "question": "Calculate the time complexity of the following program fragments using Big Oh notation :\n(i) For (i = 0; i < n; i++) a[i] = 0; for (i = 0; i < n; i++) for (j = 0; j < n; j++) A[i] = A[i] + A[j]\n(ii) For (i = 1; i <= n; i = i * 2) { x = x + i; }"
+  },
+  "MCA_MCS211_2022_JUN_SET1_Q1B": {
+    "question": "Explain the working principle of Floyd-Warshall's algorithm."
+  },
+  "MCA_MCS211_2022_JUN_SET1_Q1C": {
+    "question": "Define topological ordering of a graph. Write the algorithm to find topological ordering of the following graph. Calculate the complexity of the algorithm :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2022_JUN_SET1_Q1D": {
+    "question": "Define the substitution method to solve a recurrence relation. Solve the following recurrence relation using substitution method :\nT(n) = 2T(n / 2) + n"
+  },
+  "MCA_MCS211_2022_JUN_SET1_Q1E": {
+    "question": "Write Kruskal's algorithm to find minimum cost spanning tree of the following graph :\n{{MEDIA:m1}}\nShow complexity analysis of the algorithm and all the intermediate steps."
+  },
+  "MCA_MCS211_2022_JUN_SET1_Q2A": {
+    "question": "Describe the most commonly used data structure for implementing Dijkstra single source shortest path algorithm."
+  },
+  "MCA_MCS211_2022_JUN_SET1_Q2B": {
+    "question": "Prove that \"Subpaths of the shortest path in a single source shortest path algorithm are also the shortest paths.\""
+  },
+  "MCA_MCS211_2022_JUN_SET1_Q2C": {
+    "question": "Apply Bubble sort algorithm for the following list of numbers :\n{{MEDIA:m1}}\nCalculate its best case and worst case time complexities."
+  },
+  "MCA_MCS211_2022_JUN_SET1_Q3A": {
+    "question": "Write and explain the procedure to find a solution to maximum bipartite matching problem with the help of an example."
+  },
+  "MCA_MCS211_2022_JUN_SET1_Q3B": {
+    "question": "List one algorithm each for the following time complexities :\n(i) O(m log n)\n(ii) O(log n)\n(iii) O(n^2)"
+  },
+  "MCA_MCS211_2022_JUN_SET1_Q3C": {
+    "question": "Find the optimal solution to the following instance of a fractional Knapsack problem. Show step-by-step running of the algorithm :\nNumber of objects = 5\nCapacity of a knapsack W = 15\nP_i = Profit of an object i\nw_i = Weight of an object i\n(P_1, P_2, P_3, P_4, P_5) = (15, 30, 40, 35, 55)\n(w_1, w_2, w_3, w_4, w_5) = (5, 9, 3, 7, 2)"
+  },
+  "MCA_MCS211_2022_JUN_SET1_Q4A": {
+    "question": "Explain the concept of rolling hash function applied in Rabin-Karp algorithm for string matching problem with the help of an example."
+  },
+  "MCA_MCS211_2022_JUN_SET1_Q4B": {
+    "question": "Differentiate between greedy approach and dynamic approach to solve an optimization problem."
+  },
+  "MCA_MCS211_2022_JUN_SET1_Q4C": {
+    "question": "Formulate the following problems as optimization and decision problems :\n(i) Traveling salesperson problem\n(ii) Graph coloring problem"
+  },
+  "MCA_MCS211_2022_JUN_SET1_Q5A": {
+    "question": "Explain the concept of non-deterministic algorithm with the help of an example. List the problems which belong to non-deterministic class of complexity."
+  },
+  "MCA_MCS211_2022_JUN_SET1_Q5B": {
+    "question": "Whether the following is in correct order ?\n1, log n, n, n log n, n^2, 2^n, n!"
+  },
+  "MCA_MCS211_2022_JUN_SET1_Q5C": {
+    "question": "Construct an optimal Huffman tree and Huffman code for each character for the following set of frequencies :\nA : 20, B : 25, C : 10, D : 8, E : 7, F : 12, G : 10.\nShow all the intermediate steps."
+  },
+  "MCA_MCS211_2023_DEC_SET1_Q1A": {
+    "question": "What is Euclid’s algorithm to find GCD of two given integers ? Write the steps involved in finding GCD of (a, b) using Euclid’s algorithm."
+  },
+  "MCA_MCS211_2023_DEC_SET1_Q1B": {
+    "question": "What are Big ‘O’ and Big ‘$\\Theta$’ notations ? Explain with the help of representative diagram."
+  },
+  "MCA_MCS211_2023_DEC_SET1_Q1C": {
+    "question": "Write and explain linear search algorithm. Mention best case, worst case and average case scenarios of linear search."
+  },
+  "MCA_MCS211_2023_DEC_SET1_Q1D": {
+    "question": "Explain Breadth First Search (BFS) algorithm with a suitable example."
+  },
+  "MCA_MCS211_2023_DEC_SET1_Q1E": {
+    "question": "What is Task Scheduling algorithm ? Write pseudo code for task scheduling algorithm."
+  },
+  "MCA_MCS211_2023_DEC_SET1_Q1F": {
+    "question": "Solve the given recurrence relation using recursion tree method :\n$T(n) = 2T\\left(\\frac{n}{2}\\right) + n$"
+  },
+  "MCA_MCS211_2023_DEC_SET1_Q1G": {
+    "question": "What are P, NP and NP-complete problems ? Give example of each."
+  },
+  "MCA_MCS211_2023_DEC_SET1_Q1H": {
+    "question": "What is a Minimum Cost Spanning Tree (MCST) ? Write Generic MCST algorithm."
+  },
+  "MCA_MCS211_2023_DEC_SET1_Q2A": {
+    "question": "What are the building blocks of an algorithm ? Explain how to judge an algorithm, whether it is efficient or not ?"
+  },
+  "MCA_MCS211_2023_DEC_SET1_Q2B": {
+    "question": "Using mathematical induction, prove that the sum of first ‘n’ positive integers is $\\left(\\frac{n(n+1)}{2}\\right)$ i.e. $1 + 2 + 3 + \\dots + n = \\frac{n(n+1)}{2}$."
+  },
+  "MCA_MCS211_2023_DEC_SET1_Q2C": {
+    "question": "What is polynomial evaluation ? What are its methods of evaluation ? Evaluate $P(x) = 3x^2 + 5x + 6$ using Horner’s rule at $x = 3$."
+  },
+  "MCA_MCS211_2023_DEC_SET1_Q3A": {
+    "question": "What is Greedy approach for problem solving ? How does a Greedy algorithm work ? Write the activities performed in Greedy method."
+  },
+  "MCA_MCS211_2023_DEC_SET1_Q3B": {
+    "question": "Explain merge sort algorithm using divide and conquer approach. Also mention its best case and worst case time complexities."
+  },
+  "MCA_MCS211_2023_DEC_SET1_Q3C": {
+    "question": "Explain any three of the following terms with the help of a suitable diagram :\n(i) Subgraph\n(ii) Connected graph\n(iii) Adjacency matrix\n(iv) Directed acyclic graph"
+  },
+  "MCA_MCS211_2023_DEC_SET1_Q4A": {
+    "question": "Show the step by step execution of Dijkstra’s single source shortest path algorithm on the given directed graph from source vertex ‘a’ :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2023_DEC_SET1_Q4B": {
+    "question": "What is string matching problem ? Explain Knuth Morris Pratt algorithm of string matching with a suitable example. Explain the process of building LPS array for a pattern ‘P’."
+  },
+  "MCA_MCS211_2023_DEC_SET1_Q4C": {
+    "question": "What is all pair shortest path problem ? Write and explain Floyd Warshall algorithm for shortest paths with the help of a diagram."
+  },
+  "MCA_MCS211_2023_DEC_SET1_Q5": {
+    "question": "Write short notes on any four of the following :\n(i) Tractable vs. Intractable problems\n(ii) CNF Satisfiability problem\n(iii) Optimization and decision problems\n(iv) Prim’s algorithm\n(v) Approximation algorithms (vi) Master’s theorem"
+  },
+  "MCA_MCS211_2023_JUN_SET1_Q1A": {
+    "question": "What is an algorithm ? What are its desirable characteristics ?"
+  },
+  "MCA_MCS211_2023_JUN_SET1_Q1B": {
+    "question": "What are asymptotic notations ? Explain any two asymptotic notations with suitable example for each."
+  },
+  "MCA_MCS211_2023_JUN_SET1_Q1C": {
+    "question": "Solve the following recurrence relation using substitution method :\n$T(n) = 2T\\left(\\frac{n}{2}\\right) + n$"
+  },
+  "MCA_MCS211_2023_JUN_SET1_Q1D": {
+    "question": "Write and explain binary search algorithm with an suitable example."
+  },
+  "MCA_MCS211_2023_JUN_SET1_Q1E": {
+    "question": "Explain Depth First Search (DFS) algorithm with an suitable example."
+  },
+  "MCA_MCS211_2023_JUN_SET1_Q1F": {
+    "question": "What is Dynamic Programming approach of problem solving ? Write the steps involved in dynamic programming."
+  },
+  "MCA_MCS211_2023_JUN_SET1_Q1G": {
+    "question": "What are Optimization and Decision problems ? Give an example of each."
+  },
+  "MCA_MCS211_2023_JUN_SET1_Q1H": {
+    "question": "Design a state space tree for the given subset sum problem. S = {4, 6, 7, 8}, W = 8."
+  },
+  "MCA_MCS211_2023_JUN_SET1_Q2A": {
+    "question": "Explain all the three cases of Master’s Theorem. Apply Master’s theorem to solve the given recurrence relation :\n$T(n) = 9T\\left(\\frac{n}{3}\\right)$"
+  },
+  "MCA_MCS211_2023_JUN_SET1_Q2B": {
+    "question": "Evaluate : $p(x) = 3x^4 + 2x^3 - 5x + 7$ at $x = 2$ using Horner’s rule. Show stepwise iterations."
+  },
+  "MCA_MCS211_2023_JUN_SET1_Q2C": {
+    "question": "Prove that for all non-negative integers ‘n’ :\n$2^0 + 2^1 + 2^2 + \\dots + 2^n = 2^{n+1} - 1$."
+  },
+  "MCA_MCS211_2023_JUN_SET1_Q3A": {
+    "question": "What is Huffman coding ? Write the steps for building the Huffman tree with an example."
+  },
+  "MCA_MCS211_2023_JUN_SET1_Q3B": {
+    "question": "Explain Quick sort algorithm using divide and conquer approach."
+  },
+  "MCA_MCS211_2023_JUN_SET1_Q3C": {
+    "question": "What are strongly connected components ? Explain how adjacency matrix and adjacency list are created for a connected graph with the help of a suitable diagram."
+  },
+  "MCA_MCS211_2023_JUN_SET1_Q4A": {
+    "question": "Show the step by step execution of Kruskal’s algorithm for the following graph :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2023_JUN_SET1_Q4B": {
+    "question": "What is Matrix chain multiplication problem ? Find an optimal parenthesiza- tion of a martix-chain product whose sequence of dimensions are as follows :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2023_JUN_SET1_Q4C": {
+    "question": "Explain Rabin Karp Algorithm for string matching with suitable example."
+  },
+  "MCA_MCS211_2023_JUN_SET1_Q5": {
+    "question": "Write short notes on any four of the following :\n(i) Deterministic vs. Non-deterministic algorithms\n(ii) CLIQUE and vertex cover problem\n(iii) Backtracking problem with example\n(iv) Bellman-Ford algorithm\n(v) Fractional Knapsack problem"
+  },
+  "MCA_MCS211_2024_DEC_SET1_Q1A": {
+    "question": "Write Euclid’s algorithm to find the GCD of two natural numbers m and n."
+  },
+  "MCA_MCS211_2024_DEC_SET1_Q1B": {
+    "question": "Arrange the following growth rates in increasing order :\n$O(n^2), O(2^n), O(n \\log n), O(n!), O(1), O(\\log n)$"
+  },
+  "MCA_MCS211_2024_DEC_SET1_Q1C": {
+    "question": "Give a recessive function to find the height of a binary tree. What is the running time of this algorithm ? 283"
+  },
+  "MCA_MCS211_2024_DEC_SET1_Q1D": {
+    "question": "Compute by using left-to-right binary x exponentiation."
+  },
+  "MCA_MCS211_2024_DEC_SET1_Q1E": {
+    "question": "Write binary search algorithm and evaluate its time complexity in the best and worst case."
+  },
+  "MCA_MCS211_2024_DEC_SET1_Q1F": {
+    "question": "Find the topological ordering of the following graph :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2024_DEC_SET1_Q1G": {
+    "question": "For the following given letter and their frequencies, construct the Huffman tree :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2024_DEC_SET1_Q1H": {
+    "question": "What are the disadvantages of using Dijkstra’s algorithm ? List out any four."
+  },
+  "MCA_MCS211_2024_DEC_SET1_Q2A": {
+    "question": "Define a BFS tree. Give the breath first traversal for the undirected graph given below, starting from vertex ‘a’ : Also give any three applications of DFS.\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2024_DEC_SET1_Q2B": {
+    "question": "Write Bubble Sort Algorithm. Using bubble sort sort the following sequence : 20, 15, 25, 10, 8, 38, 27, 11 Find the total number of comparisons required by the bubble sort algorithm in sorting the list."
+  },
+  "MCA_MCS211_2024_DEC_SET1_Q3A": {
+    "question": "Write Merge Sort Algorithm. Apply the same to sort the array of elements : 7, 15, 5, 9, 20, 18, 25, 17, 11"
+  },
+  "MCA_MCS211_2024_DEC_SET1_Q3B": {
+    "question": "Explain how dynamic programming can be used to solve matrix chain multiplication. Apply the algorithm to multiply the following : (M ,M ,M ,M ) with dimensions 1 2 3 4 (15 × 6, 6 × 50, 50 × 9, 9 × 12)"
+  },
+  "MCA_MCS211_2024_DEC_SET1_Q4A": {
+    "question": "Write Dijkstra’s algorithm. Using Dijkstra’s algorithm, find the minimum distances of all the nodes from starting node ‘a’ :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2024_DEC_SET1_Q4B": {
+    "question": "Solve the following fractional Knapsack problem using Greedy algorithm : Number of objects = 7 Capacity of Knapsack = 5 Weight of objects, W_i = (2, 3, 5, 7, 1, 4, 1) Profit of objects P_i = (10, 5, 15, 7, 6, 18, 3)"
+  },
+  "MCA_MCS211_2024_DEC_SET1_Q5A": {
+    "question": "Apply Floyd Warshall algorithm on the following graph : D of the graph. Show the matrix 2\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2024_DEC_SET1_Q5B": {
+    "question": "A binomial coefficient is defined by the following recurrence relation : C (n, 0) = 1 and C (n, n) = 1 for n > 0 C (n, k) = C (n – 1, k) + C (n – 1, k – 1) for n > k > 0\n(i) Write a recursive function to generate C (n, k).\n(ii) Give an algorithm based on dynamic programming to solve C (n, k). Compare the time requirements to solve algorithm."
+  },
+  "MCA_MCS211_2024_JUN_SET1_Q1A": {
+    "question": "Use mathematical induction to prove that :\n$\\sum_{i=1}^{n} i^2 = \\frac{n(n+1)(2n+1)}{6}$"
+  },
+  "MCA_MCS211_2024_JUN_SET1_Q1B": {
+    "question": "Write recursive binary search algorithms and analyse its complexity in worst case scenario."
+  },
+  "MCA_MCS211_2024_JUN_SET1_Q1C": {
+    "question": "What is an algorithm ? Explain characteristics of an algorithm with the help of an example."
+  },
+  "MCA_MCS211_2024_JUN_SET1_Q1D": {
+    "question": "Multiply the following two matrix using Strassen’s algorithm :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2024_JUN_SET1_Q1E": {
+    "question": "What are P and NP class of problems ? Differentiate between NP-Hard and NP- Complete problems."
+  },
+  "MCA_MCS211_2024_JUN_SET1_Q1F": {
+    "question": "Explain quick sort algorithm using suitable example."
+  },
+  "MCA_MCS211_2024_JUN_SET1_Q1G": {
+    "question": "Multiply the following two numbers using Karatsuba’s algorithm."
+  },
+  "MCA_MCS211_2024_JUN_SET1_Q1H": {
+    "question": "What is string matching algorithm ? Derive its best case time complexity."
+  },
+  "MCA_MCS211_2024_JUN_SET1_Q2A": {
+    "question": "What is Minimum Spanning Tree ? Write Prim’s algorithm for finding Minimum Spanning Tree and find its time complexity. Also find MST of the following graph using Prim’s algorithm :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2024_JUN_SET1_Q2B": {
+    "question": "Write an algorithm for topological sort. Obtain a topological ordering for the following graph :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2024_JUN_SET1_Q3A": {
+    "question": "“The best-case analysis is not as important as the worst-case analysis of an algorithm.” Yes or No. Justify your answer with the help of an example."
+  },
+  "MCA_MCS211_2024_JUN_SET1_Q3B": {
+    "question": "Sort the following sequence of numbers, using selection sort. Also find the number of comparisons and copy operations required by the algorithm is sorting this list : 28, 13, 12, 28, 35, 11, 15, 9, 36"
+  },
+  "MCA_MCS211_2024_JUN_SET1_Q4A": {
+    "question": "Explain the 0/1 Knapsack problem. Solve the following 0/1 Knapsack problem : Given number of objects n = 6 Capacity of Knapsack (M) = 12 (P_1, P_2, P_3, P_4, P_5, P_6) = (1, 6, 18, 22, 28, 43) and (W_1, W_2, W_3, W_4, W_5, W_6) = (1, 2, 5, 6, 7, 10), where P_i’s and W_i’s are the profit and weights of the corresponding objects."
+  },
+  "MCA_MCS211_2024_JUN_SET1_Q4B": {
+    "question": "Give a divide and conquer based algorithm to find the ith smallest element in an array of size n : Trace your algorithm to find 3rd smallest in the array : A = (10, 2, 5, 15, 50, 6, 20, 25)"
+  },
+  "MCA_MCS211_2024_JUN_SET1_Q5A": {
+    "question": "Write Dijkstra’s algorithm to find the shortest path in a graph. Apply Dijkstra’s algorithm on the following graph :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2024_JUN_SET1_Q5B": {
+    "question": "Apply Floyd Warshall Algorithm (FWA) to find the shortest path distance between every pair of vertices in the following directed weighted on graph : Also, find the time complexity of an algorithm.\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2025_DEC_SET1_Q1A": {
+    "question": "Apply merge sort algorithm to sort the following array elements : 4, 6, 2, 3, 8, 5, 7, 1"
+  },
+  "MCA_MCS211_2025_DEC_SET1_Q1B": {
+    "question": "Explain the Horner’s method of polynomial evaluation with the help of an example. What is the time complexity of this method ?"
+  },
+  "MCA_MCS211_2025_DEC_SET1_Q1C": {
+    "question": "Build the Huffman tree for the following data :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2025_DEC_SET1_Q1D": {
+    "question": "Make all possible binary search trees consisting of three keys 10 50 90."
+  },
+  "MCA_MCS211_2025_DEC_SET1_Q1E": {
+    "question": "Consider the following graph : Represent this graph using adjacency list.\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2025_DEC_SET1_Q1F": {
+    "question": "Explain the Kruskal’s-algorithm for Minimum Spanning Tree (MST) construction."
+  },
+  "MCA_MCS211_2025_DEC_SET1_Q1G": {
+    "question": "What is Boolean Satisfiability (SAT) problem ? Explain in detail."
+  },
+  "MCA_MCS211_2025_DEC_SET1_Q1H": {
+    "question": "Using Breadth First Search (BFS), traverse the following graph by using ‘a’ as the starting node :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2025_DEC_SET1_Q2A": {
+    "question": "Write the principle of optimality. Explain how dynamic programming can be used to solve chain matrix multiplication problem."
+  },
+  "MCA_MCS211_2025_DEC_SET1_Q2B": {
+    "question": "Define a fractional Knapsack problem as an optimization problem. Write a Greedy method to find an optimal solution to the problem. Find the complexity of the algorithm."
+  },
+  "MCA_MCS211_2025_DEC_SET1_Q3A": {
+    "question": "Write Dijkstra’s algorithm and use it to find the minimum distances of all the nodes from node ‘a’ which is taken as the source node for the following graph :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2025_DEC_SET1_Q3B": {
+    "question": "Write the quick sort algorithm. Also find the worst case complexity of this algorithm. Use this algorithm for sorting the following list : 20, 5, 15, 8, 6, 28"
+  },
+  "MCA_MCS211_2025_DEC_SET1_Q4A": {
+    "question": "Write Prim’s algorithm to find Minimum Spanning Tree (MST). Use Prim’s algorithm to find MST for the graph given below :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2025_DEC_SET1_Q4B": {
+    "question": "Write DFS and BFS algorithms. Also determine the time complexity of DFS and BFS algorithms. For the given graph, write DFS traversal sequence from node ‘A’ :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2025_DEC_SET1_Q5A": {
+    "question": "Explain the class P, NP and NP- complete problem. Give one example for each class."
+  },
+  "MCA_MCS211_2025_DEC_SET1_Q5B": {
+    "question": "Write short notes on the following :\n(i) Backtracking\n(ii) Branch and Bound\n(iii) Approximation algorithms\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2025_JUN_SET1_Q1A": {
+    "question": "Define algorithm. State any four important characteristics of an algorithm."
+  },
+  "MCA_MCS211_2025_JUN_SET1_Q1B": {
+    "question": "Write linear search algorithm and do analysis of this algorithm for best case and worst case."
+  },
+  "MCA_MCS211_2025_JUN_SET1_Q1C": {
+    "question": "Solve the following recurrence equation :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2025_JUN_SET1_Q1D": {
+    "question": "What is NP class of problem ? Explain with the help of an example problem."
+  },
+  "MCA_MCS211_2025_JUN_SET1_Q1E": {
+    "question": "What is Adjacency matrix ? Write adjacency matrix for the following graph :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2025_JUN_SET1_Q1F": {
+    "question": "Define the big theta notation. Show that :\n$n^2 + 3\\log n = \\theta(n^2)$"
+  },
+  "MCA_MCS211_2025_JUN_SET1_Q1G": {
+    "question": "Consider the following four matrices and their dimensions :\n$A(2, 4) \\quad B(4, 5) \\quad C(5, 3) \\quad D(3, 5)$\nFind the optimal parenthesization of matrix-chain multiplication $A \\times B \\times C \\times D$."
+  },
+  "MCA_MCS211_2025_JUN_SET1_Q1H": {
+    "question": "Explain the working principle of Floyd- Warshall’s algorithm."
+  },
+  "MCA_MCS211_2025_JUN_SET1_Q2A": {
+    "question": "Explain Strassen’s Matrix Multiplication Algorithm and apply the same to multiply the following two matrices :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2025_JUN_SET1_Q2B": {
+    "question": "Write an algorithm for quick sort. Sort the following sequence of numbers using quick sort : 15, 10, 13, 9, 12, 7 Analyze the time complexity of quick sort in best and worst case."
+  },
+  "MCA_MCS211_2025_JUN_SET1_Q3A": {
+    "question": "Write an algorithm for merge sort and analyse its best and worst case run time complexity."
+  },
+  "MCA_MCS211_2025_JUN_SET1_Q3B": {
+    "question": "Write and explain Prim’s algorithm and use it to find a minimal spanning tree for the graph given below :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2025_JUN_SET1_Q4A": {
+    "question": "Write an algorithm for solving fractional Knapsack problem. Using this algorithm, solve the following fractional Knapsack problem : Capacity of Knapsack : 5 kg Number of items : 5\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2025_JUN_SET1_Q4B": {
+    "question": "Write Dijkstra’s algorithm and use it to find the minimum distance of all the nodes from node ‘b’ which is taken as the source node, for the following graph :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2025_JUN_SET1_Q5A": {
+    "question": "Differentiate between NP-complete and NP-hard problem. State CLIQUE problem and vertex-cover problem."
+  },
+  "MCA_MCS211_2025_JUN_SET1_Q5B": {
+    "question": "Explain the use of master method. Write and interpret all the three cases of the master method to solve recurrence relation problem."
+  },
+  "MCA_MCS211_2026_JUN_SET1_Q1A": {
+    "question": "Describe the steps involved in Euclid’s algorithm to find the GCD of two integers. Use the algorithm to find the GCD of 252 and 105."
+  },
+  "MCA_MCS211_2026_JUN_SET1_Q1B": {
+    "question": "Solve the following recurrence relation using Recurrence Tree Method :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2026_JUN_SET1_Q1C": {
+    "question": "What are the differences between Big ‘O’ and Big ‘Ω’ notations ? Explain with examples."
+  },
+  "MCA_MCS211_2026_JUN_SET1_Q1D": {
+    "question": "What is NP class of problems ? Explain with the help of an example."
+  },
+  "MCA_MCS211_2026_JUN_SET1_Q1E": {
+    "question": "Find an optimal parenthesization of a matrix-chain product whose sequence of dimensions is as follows :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2026_JUN_SET1_Q1F": {
+    "question": "Given the three key values of binary search tree : 10, 50, 100; how many binary search trees are possible for these key values. Draw all these binary search trees."
+  },
+  "MCA_MCS211_2026_JUN_SET1_Q1G": {
+    "question": "Explain the vertex cover problem of a graph."
+  },
+  "MCA_MCS211_2026_JUN_SET1_Q1H": {
+    "question": "Use the Kruskal’s algorithm to find the minimum cost spanning tree for the following graph :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2026_JUN_SET1_Q2A": {
+    "question": "What is Merge sort ? Write all the steps to sort the given sequence of numbers : 11, 15, 2, 6, 14, 10, 8, 7, 5, 19, 4 using Merge sort."
+  },
+  "MCA_MCS211_2026_JUN_SET1_Q2B": {
+    "question": "Write the binary search algorithm. Show the best case, worst case and the average case of binary search."
+  },
+  "MCA_MCS211_2026_JUN_SET1_Q3A": {
+    "question": "Find the optimal solution to the following instance of a fractional knapsack problem. Number of objects = 5, Capacity of a knapsack W = 15, P_i = Profit of an object i, W_i = Weight of an object i. (P_1, P_2, P_3, P_4, P_5) = (15, 30, 40, 35, 55) (W_1, W_2, W_3, W_4, W_5) = (5, 9, 3, 7, 2)"
+  },
+  "MCA_MCS211_2026_JUN_SET1_Q3B": {
+    "question": "Evaluate the polynomial p(x) = 5x^5 + 4x^4 – 3x^3 – 2x^2 + 9x + 11 at x = 3 using Horner’s rule. Analyze the computation using Horner’s rule against the Brute Force method of polynomial evaluation."
+  },
+  "MCA_MCS211_2026_JUN_SET1_Q4A": {
+    "question": "Apply the DFS algorithm to the following graph with the starting vertex V_1. List the order in which vertices will be visited. Also, represent the above graph using :\n(i) Adjacency list and\n(ii) Adjacency matrix\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2026_JUN_SET1_Q4B": {
+    "question": "Define topological sorting of a graph and perform topological sorting of the following graph :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS211_2026_JUN_SET1_Q5A": {
+    "question": "Describe the Rabin-Karp algorithm for string matching. Compare its performance with the Naive string matching algorithm."
+  },
+  "MCA_MCS211_2026_JUN_SET1_Q5B": {
+    "question": "Construct an optimal Huffman tree and Huffman code for the following set of frequencies of characters : A : 20, B : 25, C : 10, D : 8, E : 7, F : 12, G : 10 Show all the intermediate steps."
+  }
+}

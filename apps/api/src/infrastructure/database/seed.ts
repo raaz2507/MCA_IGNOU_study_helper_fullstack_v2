@@ -51,8 +51,12 @@ function extractBlockGroup(filePath: string, kind: string): string {
 	return blockSeg ? blockSeg.trim() : "Study Material";
 }
 
-function detectSubjectType(subjectCode: string, title: string): "THEORY" | "PRACTICAL" {
-	if (/^(MCSL|BCSL|CSL)|[-_ ]LAB\b|PRACTICAL|PROJECT/i.test(`${subjectCode} ${title}`)) {
+function detectSubjectType(subjectCode: string, title: string): "THEORY" | "PRACTICAL" | "PROJECT" {
+	const combined = `${subjectCode} ${title}`;
+	if (/^(MCSP|BCSP|CSP)|PROJECT/i.test(combined)) {
+		return "PROJECT";
+	}
+	if (/^(MCSL|BCSL|CSL)|[-_ ]LAB\b|PRACTICAL/i.test(combined)) {
 		return "PRACTICAL";
 	}
 	return "THEORY";
@@ -113,6 +117,7 @@ export async function importContentFromManifest(manifestPath: string) {
 	if (!program) return 0;
 
 	const subjectCache = new Map<string, string>();
+	const materialCache = new Map<string, string>();
 	const semesterSet = new Set<number>();
 
 	for (const file of files) {
@@ -158,12 +163,17 @@ export async function importContentFromManifest(manifestPath: string) {
 				.values({ id: `pv-${file.id.slice(0, 16)}-${lang}`, paperId, language: lang, filePath: file.path, checksum: file.checksum ?? null })
 				.onConflictDoNothing();
 		} else if (file.kind === "study-material" || file.kind === "assignment") {
-			const matId = `mat-${file.id.slice(0, 16)}`;
 			const groupName = extractBlockGroup(file.path, file.kind);
-			await db
-				.insert(studyMaterials)
-				.values({ id: matId, subjectId, groupName, title: file.title, status: "PUBLISHED", createdAt: now, updatedAt: now })
-				.onConflictDoNothing();
+			const materialKey = `${subjectId}::${groupName.trim().toLowerCase()}::${file.title.trim().toLowerCase()}`;
+			let matId = materialCache.get(materialKey);
+			if (!matId) {
+				matId = `mat-${file.id.slice(0, 16)}`;
+				materialCache.set(materialKey, matId);
+				await db
+					.insert(studyMaterials)
+					.values({ id: matId, subjectId, groupName, title: file.title, status: "PUBLISHED", createdAt: now, updatedAt: now })
+					.onConflictDoNothing();
+			}
 			await db
 				.insert(materialVariants)
 				.values({ id: `mv-${file.id.slice(0, 16)}-${lang}`, materialId: matId, language: lang, filePath: file.path, checksum: file.checksum ?? null })

@@ -1,0 +1,213 @@
+import { formatQNum, parseQuestionPromptParts, renderInlineMathHtml } from "./qbank-format.js";
+import type { ProgressMap } from "./qbank-progress.js";
+import { RoughDiagram } from "./RoughDiagram.js";
+import { RoughPencilFrame, RoughPencilPill } from "./RoughSketch.js";
+import type { QBankDataset, QBankPaperQuestionItem, QBankVariant } from "./qbank.types.js";
+
+function PenCircleMark() {
+	return (
+		<svg className="gp-pen-circle-svg" viewBox="0 0 64 42" fill="none" aria-hidden="true">
+			<path
+				d="M33 4 C51 4, 60 12, 58 22 C56 33, 41 38, 25 37 C9 36, 3 27, 5 18 C7 9, 20 5, 36 6"
+				stroke="#1e3a8a"
+				strokeWidth="1.6"
+				strokeLinecap="round"
+				opacity="0.82"
+			/>
+			<path
+				d="M30 6 C49 5, 57 14, 55 24 C53 33, 37 36, 22 35 C8 34, 4 24, 7 15 C10 7, 23 4, 38 7"
+				stroke="#1e3a8a"
+				strokeWidth="1.2"
+				strokeLinecap="round"
+				opacity="0.6"
+			/>
+		</svg>
+	);
+}
+
+interface QBankPaperViewProps {
+	paperDefaults: QBankDataset["paperDefaults"];
+	sessionLabel: string;
+	note?: string;
+	items: QBankPaperQuestionItem[];
+	dualView: { conceptId: string; currentQuestionCode: string; focusedQuestionCode?: string } | null;
+	progressMap: ProgressMap;
+	onToggleProgress: (conceptId: string, patch: { revised?: boolean; bookmarked?: boolean }) => void;
+	onOpenAnswer: (target: { variant: QBankVariant; qNumLabel: string; conceptId: string; conceptTitle: string }) => void;
+	onOpenDualComparison: (conceptId: string, currentQuestionCode: string, focusedQuestionCode?: string) => void;
+}
+
+export function QBankPaperView({
+	paperDefaults: def,
+	sessionLabel,
+	note,
+	items,
+	dualView,
+	progressMap,
+	onToggleProgress,
+	onOpenAnswer,
+	onOpenDualComparison
+}: QBankPaperViewProps) {
+	return (
+		<article className="gp-paper-sheet">
+			<header className="gp-paper-header">
+				<h2>{def.programTitle}</h2>
+				<h3>Term-End Examination: {sessionLabel}</h3>
+				<h4>{def.subjectLine}</h4>
+				<p>
+					<strong>Time:</strong> {def.time} | <strong>Maximum Marks:</strong> {def.maxMarks}
+					{def.weightage ? ` (Weightage: ${def.weightage})` : ""}
+				</p>
+				{note && (
+					<p>
+						<em>Note: {note}</em>
+					</p>
+				)}
+			</header>
+
+			{items.length === 0 ? (
+				<p style={{ textAlign: "center", color: "#64748b", padding: "24px 0" }}>
+					No questions match the selected filters in this paper.
+				</p>
+			) : (
+				items.map((item) => {
+					const v = item.variant;
+					const { textLines, mediaSpecs } = parseQuestionPromptParts(v.questionText, v.media);
+					const marksDisplay = v.marksLabel ?? (v.marks !== undefined ? String(v.marks) : "");
+					const allSessions = [
+						{ questionCode: v.questionCode, session: v.session, qNum: v.qNum, isCurrent: true },
+						...item.otherAppearances.map((o) => ({
+							questionCode: o.questionCode,
+							session: o.session,
+							qNum: o.qNum,
+							isCurrent: false
+						}))
+					];
+					const isActiveDual = dualView?.conceptId === item.conceptId;
+
+					return (
+						<section key={v.questionCode} className="gp-paper-qsection">
+							<div
+								className="gp-paper-qbody clickable"
+								onClick={() =>
+									onOpenAnswer({
+										variant: v,
+										qNumLabel: item.qNum,
+										conceptId: item.conceptId,
+										conceptTitle: item.conceptTitle
+									})
+								}
+								title="Click to open Handwritten Answer Sheet"
+							>
+								<div className="gp-paper-qnum">
+									{isActiveDual && <PenCircleMark />}
+									{formatQNum(item.qNum)}
+								</div>
+								<div className="gp-paper-qtext">
+									{textLines.map((line, i) => (
+										<p key={i} dangerouslySetInnerHTML={{ __html: renderInlineMathHtml(line) }} />
+									))}
+								</div>
+								<div className="gp-paper-qmarks">{marksDisplay}</div>
+							</div>
+
+							{mediaSpecs.length > 0 && (
+								<div className="gp-paper-qmedia">
+									{mediaSpecs.map((ms) => (
+										<RoughDiagram key={ms.key} spec={ms.spec} styleMode="clean" />
+									))}
+								</div>
+							)}
+
+							<RoughPencilFrame className="gp-pencil-margin-box">
+								<div className="gp-pencil-note-head">
+									{item.repeatCount > 1 ? (
+										<RoughPencilPill
+											fill="rgba(253, 224, 71, 0.36)"
+											stroke="rgba(120, 113, 108, 0.72)"
+											onClick={() => onOpenDualComparison(item.conceptId, v.questionCode)}
+											title="Click to see other years on right screen"
+										>
+											Repeated {item.repeatCount} times · {item.dominantMatchType.toLowerCase()}
+										</RoughPencilPill>
+									) : (
+										<RoughPencilPill
+											fill="rgba(203, 213, 225, 0.28)"
+											stroke="rgba(148, 163, 184, 0.7)"
+											isButton={false}
+										>
+											Appeared once · unique
+										</RoughPencilPill>
+									)}
+									<RoughPencilPill
+										fill="rgba(134, 239, 172, 0.28)"
+										stroke="rgba(100, 116, 139, 0.65)"
+										isButton={false}
+									>
+										{item.blockId} · {item.unitName.replace(/^Unit-\d+:\s*/, "")}
+									</RoughPencilPill>
+									<div className="gp-progress-actions">
+										<button
+											type="button"
+											className={`gp-prog-btn ${progressMap[item.conceptId]?.revised ? "revised" : ""}`}
+											onClick={() =>
+												onToggleProgress(item.conceptId, {
+													revised: !progressMap[item.conceptId]?.revised
+												})
+											}
+											title="Mark topic as Revised"
+										>
+											{progressMap[item.conceptId]?.revised ? "✓ Revised" : "○ Revise"}
+										</button>
+										<button
+											type="button"
+											className={`gp-prog-btn ${progressMap[item.conceptId]?.bookmarked ? "bookmarked" : ""}`}
+											onClick={() =>
+												onToggleProgress(item.conceptId, {
+													bookmarked: !progressMap[item.conceptId]?.bookmarked
+												})
+											}
+											title="Bookmark topic for later"
+										>
+											{progressMap[item.conceptId]?.bookmarked ? "★ Saved" : "☆ Save"}
+										</button>
+									</div>
+								</div>
+
+								{item.repeatCount > 1 && (
+									<div className="gp-pencil-years">
+										{allSessions.map((s) => {
+											const isYearSelected =
+												isActiveDual && dualView?.focusedQuestionCode
+													? dualView.focusedQuestionCode === s.questionCode
+													: s.isCurrent;
+											return isYearSelected ? (
+												<RoughPencilPill
+													key={s.questionCode}
+													fill="rgba(147, 197, 253, 0.34)"
+													stroke="rgba(59, 130, 246, 0.65)"
+													onClick={() => onOpenDualComparison(item.conceptId, v.questionCode, s.questionCode)}
+												>
+													{s.session} ({s.qNum})
+												</RoughPencilPill>
+											) : (
+												<button
+													key={s.questionCode}
+													type="button"
+													className="gp-pencil-year-link"
+													onClick={() => onOpenDualComparison(item.conceptId, v.questionCode, s.questionCode)}
+												>
+													{s.session} ({s.qNum})
+												</button>
+											);
+										})}
+									</div>
+								)}
+							</RoughPencilFrame>
+						</section>
+					);
+				})
+			)}
+		</article>
+	);
+}

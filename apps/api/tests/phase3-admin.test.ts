@@ -134,4 +134,20 @@ describe("Phase 3: Split Admin & Editor RBAC, Academic CRUD, Settings & System",
 		assert.equal(logsRes.status, 200);
 		assert.ok(logsRes.body.logs.length >= 3);
 	});
+
+	it("generates academic summary report for ADMIN and denies EDITOR", async () => {
+		const editorReport = await request(app)
+			.get("/api/admin/system/report")
+			.set("Authorization", `Bearer ${editorToken}`);
+		assert.equal(editorReport.status, 403);
+
+		const adminReport = await request(app)
+			.get("/api/admin/system/report")
+			.set("Authorization", `Bearer ${adminToken}`);
+		assert.equal(adminReport.status, 200);
+		assert.ok(adminReport.body.generatedAt);
+		assert.ok(adminReport.body.overview);
+		assert.ok(Array.isArray(adminReport.body.subjectCoverage) && adminReport.body.subjectCoverage.length >= 1);
+		assert.ok(Array.isArray(adminReport.body.repeatedQuestions) && adminReport.body.repeatedQuestions.length >= 1);
+	});
 });

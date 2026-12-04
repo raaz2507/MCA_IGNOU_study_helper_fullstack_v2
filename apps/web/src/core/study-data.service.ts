@@ -7,6 +7,9 @@ export interface ProgramItem {
 	code: string;
 	title: string;
 	totalSemesters: number;
+	programGuidePath?: string | null;
+	visibility?: "ACTIVE" | "COMING_SOON" | "HIDDEN";
+	active?: boolean;
 }
 
 export interface SubjectItem {
@@ -29,7 +32,9 @@ export interface SubjectResourcesData {
 		id: string;
 		title: string;
 		groupName?: string;
+		isBlockBundle?: boolean;
 		preferredVariant: ResourceVariant | null;
+		variants?: Partial<Record<LanguageCode, ResourceVariant>>;
 		availableLanguages: LanguageCode[];
 	}>;
 	papers: Array<{
@@ -37,6 +42,7 @@ export interface SubjectResourcesData {
 		title: string;
 		session: string;
 		preferredVariant: ResourceVariant | null;
+		variants?: Partial<Record<LanguageCode, ResourceVariant>>;
 		availableLanguages: LanguageCode[];
 	}>;
 }
@@ -54,18 +60,26 @@ export interface BannerItem {
 	title: string;
 	description: string;
 	image?: string | null;
+	detailContent?: string | null;
+	detailImage?: string | null;
 	buttonText?: string | null;
 	buttonUrl?: string | null;
+	startDate?: string | null;
+	endDate?: string | null;
 }
 
 export interface LectureItem {
 	id: string;
 	subjectId: string;
 	title: string;
+	description?: string | null;
 	unit?: string | null;
 	teacher?: string | null;
 	language: string;
 	url: string;
+	averageRating?: number | null;
+	ratingCount?: number;
+	userRating?: number | null;
 }
 
 export type QuestionWithProgress = CanonicalQuestion & {
@@ -93,16 +107,47 @@ export class StudyDataService {
 	}
 
 	async getSubjectResources(subjectId: string, lang: LanguageCode): Promise<SubjectResourcesData> {
-		return api.get<SubjectResourcesData>(`/api/catalog/subjects/${encodeURIComponent(subjectId)}/resources?lang=${lang}`);
+		const key = `gp_subj_res_v1_${subjectId}_${lang}`;
+		try {
+			const fresh = await api.get<SubjectResourcesData>(
+				`/api/catalog/subjects/${encodeURIComponent(subjectId)}/resources?lang=${lang}`
+			);
+			try {
+				localStorage.setItem(key, JSON.stringify(fresh));
+			} catch {
+				// ignore quota
+			}
+			return fresh;
+		} catch (err) {
+			try {
+				const raw = localStorage.getItem(key);
+				if (raw) return JSON.parse(raw) as SubjectResourcesData;
+			} catch {
+				// ignore
+			}
+			throw err;
+		}
 	}
 
 	async getSubjectHtmlPapers(subjectId: string): Promise<HtmlPaperItem[]> {
+		const key = `gp_subj_html_v1_${subjectId}`;
 		try {
 			const res = await api.get<{ papers: HtmlPaperItem[] }>(
 				`/api/catalog/subjects/${encodeURIComponent(subjectId)}/html-papers`
 			);
+			try {
+				localStorage.setItem(key, JSON.stringify(res.papers));
+			} catch {
+				// ignore
+			}
 			return res.papers;
 		} catch {
+			try {
+				const raw = localStorage.getItem(key);
+				if (raw) return JSON.parse(raw) as HtmlPaperItem[];
+			} catch {
+				// ignore
+			}
 			return [];
 		}
 	}
@@ -134,6 +179,13 @@ export class StudyDataService {
 		}
 	}
 
+	async rateLecture(lectureId: string, rating: number) {
+		return api.post<{ averageRating: number | null; ratingCount: number; userRating: number }>(
+			`/api/content/lectures/${encodeURIComponent(lectureId)}/rate`,
+			{ rating }
+		);
+	}
+
 	async getBanners(): Promise<BannerItem[]> {
 		try {
 			const res = await api.get<{ banners: BannerItem[] }>("/api/content/banners");
@@ -141,6 +193,18 @@ export class StudyDataService {
 		} catch {
 			return [];
 		}
+	}
+
+	async getPublicBaseUrl(): Promise<string> {
+		try {
+			const res = await api.get<{ publicBaseUrl?: string | null }>("/api/content/site-config");
+			if (res.publicBaseUrl?.trim()) {
+				return res.publicBaseUrl.trim().replace(/\/+$/, "");
+			}
+		} catch {
+			// Fallback to current host
+		}
+		return typeof window !== "undefined" ? window.location.origin : "";
 	}
 }
 

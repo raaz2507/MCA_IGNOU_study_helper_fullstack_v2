@@ -14,7 +14,10 @@ const featureFlagsSchema = z.object({
 const shareSettingsSchema = z.object({
 	title: z.string().trim().min(1).max(80),
 	description: z.string().trim().min(1).max(220),
-	url: z.string().url()
+	url: z
+		.string()
+		.trim()
+		.refine((v) => v === "" || /^https?:\/\/.+/i.test(v), "Must be a valid http(s) URL or empty")
 });
 
 const supportSettingsSchema = z.object({

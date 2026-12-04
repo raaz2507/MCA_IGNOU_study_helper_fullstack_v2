@@ -1,25 +1,8 @@
 import { useEffect, useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { useProgram } from "../../core/program-context.js";
 import { studyDataService, type SubjectItem } from "../../core/study-data.service.js";
 import { BannerCarousel } from "./BannerCarousel.js";
-
-const COMING_SOON_PROGRAMS = [
-	{
-		id: "coming-soon-bca",
-		code: "BCA_NEW",
-		title: "Bachelor of Computer Applications",
-		level: "Graduation",
-		semesters: 6
-	},
-	{
-		id: "coming-soon-pgdca",
-		code: "PGDCA_NEW",
-		title: "Post Graduate Diploma in Computer Applications",
-		level: "Diploma",
-		semesters: 2
-	}
-];
 
 function getProgramLevel(code: string): string {
 	const upper = code.toUpperCase();
@@ -51,11 +34,14 @@ export function HomePage() {
 	const [search, setSearch] = useState("");
 	const [subjectsByProgram, setSubjectsByProgram] = useState<Record<string, SubjectItem[]>>({});
 
+	const livePrograms = programs.filter((p) => (p.visibility ?? "ACTIVE") === "ACTIVE");
+	const comingSoonDbPrograms = programs.filter((p) => p.visibility === "COMING_SOON");
+
 	useEffect(() => {
-		if (programs.length === 0) return;
+		if (livePrograms.length === 0) return;
 		let active = true;
 		void Promise.all(
-			programs.map(async (prog) => {
+			livePrograms.map(async (prog) => {
 				const subs = await studyDataService.getSubjects(prog.id);
 				return [prog.id, subs] as const;
 			})
@@ -68,7 +54,7 @@ export function HomePage() {
 		};
 	}, [programs]);
 
-	const filteredPrograms = programs.filter((p) => {
+	const filteredPrograms = livePrograms.filter((p) => {
 		const q = search.trim().toLowerCase();
 		if (!q) return true;
 		return p.code.toLowerCase().includes(q) || p.title.toLowerCase().includes(q);
@@ -147,24 +133,28 @@ export function HomePage() {
 												<div key={sem} className="gp-program-sem-row" data-sem={sem}>
 													<span className="gp-program-sem-row__label" data-sem={sem}>Sem {sem}</span>
 													<div className="gp-program-sem-row__pills">
-														{subs.map((sub) => (
-															<button
+														{subs.map((sub, idx) => (
+															<span
 																key={sub.id}
-																type="button"
-																className="gp-program-code-pill"
-																data-type={sub.type === "PRACTICAL" ? "practical" : "theory"}
+																className="gp-program-code-tag"
+																data-type={sub.type === "PROJECT" ? "project" : sub.type === "PRACTICAL" ? "practical" : "theory"}
 																title={`${sub.title} (${sub.type})`}
-																onClick={() => {
-																	setSelectedProgramId(prog.id);
-																	navigate(`/subjects/${sub.id}`);
-																}}
 															>
+																{idx > 0 && <span className="gp-program-code-dot">·</span>}
 																{sub.code}
-															</button>
+															</span>
 														))}
 													</div>
 												</div>
 											))
+										)}
+										{prog.programGuidePath && (
+											<Link
+												to={`/pdf-viewer?src=${encodeURIComponent(prog.programGuidePath)}&title=${encodeURIComponent(`${prog.code} Programme Guide`)}`}
+												className="gp-program-guide-row"
+											>
+												Programme Guide
+											</Link>
 										)}
 									</div>
 
@@ -188,27 +178,25 @@ export function HomePage() {
 						})}
 
 						{search.trim() === "" &&
-							COMING_SOON_PROGRAMS.filter(
-								(cs) => !programs.some((p) => p.code.toUpperCase() === cs.code)
-							).map((cs) => (
-								<div key={cs.id} className="gp-program-item is-coming-soon" aria-disabled="true">
+							comingSoonDbPrograms.map((prog) => (
+								<div key={prog.id} className="gp-program-item is-coming-soon" aria-disabled="true">
 									<div className="gp-program-item__head">
 										<div className="gp-program-item__top">
-											<span className="gp-program-item__code">{cs.code}</span>
-											<span className="gp-program-level-pill">{cs.level}</span>
+											<span className="gp-program-item__code">{prog.code}</span>
+											<span className="gp-program-level-pill">{getProgramLevel(prog.code)}</span>
 										</div>
-										<div className="gp-program-item__name">{cs.title}</div>
+										<div className="gp-program-item__name">{prog.title}</div>
 									</div>
 
 									<div className="gp-program-coming-soon-body">
 										<span className="gp-coming-soon-badge">Coming Soon</span>
 										<p>
-											Study materials, previous-year papers, and question bank for {cs.code} are being prepared.
+											Study materials, previous-year papers, and question bank for {prog.code} are being prepared.
 										</p>
 									</div>
 
 									<div className="gp-program-item__meta">
-										<span className="gp-program-item__stats">{cs.semesters} Semesters</span>
+										<span className="gp-program-item__stats">{prog.totalSemesters} Semesters</span>
 										<span className="gp-program-item__soon-label">In Progress</span>
 									</div>
 								</div>

@@ -1,0 +1,287 @@
+/* Standalone Multi-Page A4 IGNOU Answer Booklet CSS (Clean ruled paper, zero double-line texture) */
+.hw-pages-stack {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 22px;
+	padding: 20px 14px 28px;
+	background: #e2e8f0;
+}
+
+.hw-sheet {
+	--hw-pitch: 30px;
+	--hw-paper-bg: #fcfaf5;
+	--hw-rule-color: rgba(65, 125, 180, 0.44);
+	--hw-red-margin: rgba(220, 50, 50, 0.58);
+	--hw-right-guide: rgba(85, 95, 110, 0.34);
+	--hw-q-ink: #111827;
+	--hw-a-ink: #1e3a8a;
+	--hw-h-ink: #15803d;
+
+	position: relative;
+	width: min(100%, 760px);
+	height: 1075px; /* A4 aspect ratio (760 x 1075 ~= 1 : 1.414) */
+	display: flex;
+	flex-direction: column;
+	background-color: var(--hw-paper-bg);
+	color: var(--hw-q-ink);
+	box-shadow: 0 8px 24px rgba(15, 23, 42, 0.16), 0 1px 4px rgba(15, 23, 42, 0.08);
+	overflow: hidden;
+	flex-shrink: 0;
+}
+
+/* 1. Top Unlined Header Zone */
+.hw-header-zone {
+	height: 60px;
+	flex-shrink: 0;
+	padding: 0 24px 0 84px;
+	border-bottom: 1.8px solid var(--hw-red-margin);
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	font-size: 12px;
+	font-weight: 700;
+	color: #475569;
+	letter-spacing: 0.4px;
+	text-transform: uppercase;
+}
+
+.hw-header-hand {
+	font-family: "Caveat", "Kalam", cursive;
+	font-size: 18px;
+	font-weight: 600;
+	text-transform: none;
+	color: var(--hw-a-ink);
+	text-shadow: 0.25px 0.3px 0.5px rgba(30, 58, 138, 0.22);
+}
+
+/* 2. Fixed A4 Ruled Writing Area (32 lines x 30px = 960px) */
+.hw-writing-zone {
+	position: relative;
+	flex: 1;
+	height: 960px;
+	padding: 0 66px 0 86px;
+	overflow: hidden;
+}
+
+.hw-sheet.handwritten .hw-writing-zone {
+	font-family: "Caveat", "Kalam", cursive;
+	font-size: 20px;
+	line-height: var(--hw-pitch);
+	letter-spacing: 0.15px;
+	background-position: 0 3px;
+	background-image:
+		linear-gradient(90deg, transparent 68px, var(--hw-red-margin) 68px, var(--hw-red-margin) 69.5px, transparent 69.5px, transparent 74px, var(--hw-red-margin) 74px, var(--hw-red-margin) 75.5px, transparent 75.5px),
+		linear-gradient(90deg, transparent calc(100% - 54px), var(--hw-right-guide) calc(100% - 54px), var(--hw-right-guide) calc(100% - 53px), transparent calc(100% - 53px)),
+		repeating-linear-gradient(
+			to bottom,
+			transparent 0px,
+			transparent calc(var(--hw-pitch) - 1.3px),
+			var(--hw-rule-color) calc(var(--hw-pitch) - 1.3px),
+			var(--hw-rule-color) var(--hw-pitch)
+		);
+}
+
+.hw-sheet.handwritten .hw-writing-zone math,
+.hw-sheet.handwritten .hw-writing-zone math * {
+	font-family: "Caveat", "Kalam", cursive !important;
+	font-size: 0.96em;
+	line-height: 1;
+}
+
+.hw-sheet.clean .hw-writing-zone {
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 15px;
+	line-height: 1.65;
+	padding: 18px 58px 20px 76px;
+	background-image:
+		linear-gradient(90deg, transparent 58px, rgba(203, 213, 225, 0.7) 58px, rgba(203, 213, 225, 0.7) 59px, transparent 59px);
+}
+
+/* 3. Bottom Unlined Footer Zone */
+.hw-footer-zone {
+	height: 55px;
+	flex-shrink: 0;
+	padding: 0 24px 0 84px;
+	border-top: 1px solid rgba(148, 163, 184, 0.35);
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	font-size: 11.5px;
+	color: #64748b;
+}
+
+.hw-q-block {
+	position: relative;
+	color: var(--hw-q-ink);
+	padding-bottom: 0;
+	margin-bottom: var(--hw-pitch);
+	text-shadow: 0.2px 0.25px 0.45px rgba(17, 24, 39, 0.16);
+}
+
+.hw-margin-label {
+	position: absolute;
+	left: -76px;
+	top: 1px;
+	width: 60px;
+	text-align: right;
+	font-weight: 700;
+}
+
+.hw-sheet.clean .hw-margin-label {
+	left: -66px;
+	width: 52px;
+}
+
+.hw-marks-circle {
+	position: absolute;
+	right: -52px;
+	top: 0;
+	min-width: 32px;
+	height: 30px;
+	padding: 0 6px;
+	border: 1.5px solid rgba(185, 28, 28, 0.75);
+	border-radius: 50%;
+	color: #b91c1c;
+	font-size: 15px;
+	font-weight: 700;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.hw-ans-block {
+	position: relative;
+	color: var(--hw-a-ink);
+	text-shadow: 0.2px 0.3px 0.45px rgba(30, 58, 138, 0.18);
+}
+
+.hw-ans-heading {
+	color: var(--hw-h-ink);
+	font-weight: 700;
+	margin: 0;
+	line-height: var(--hw-pitch);
+}
+
+.hw-code-block {
+	margin: 0;
+	padding: 0 14px;
+	border-left: 2.5px solid var(--hw-h-ink);
+	background: rgba(240, 253, 244, 0.42);
+	color: var(--hw-a-ink);
+	font-family: "Caveat", Consolas, monospace;
+	font-size: 18px;
+	line-height: var(--hw-pitch);
+	white-space: pre-wrap;
+}
+
+.hw-highlight {
+	margin: 0;
+	padding: 0 10px;
+	display: inline-block;
+	line-height: var(--hw-pitch);
+	background: rgba(254, 240, 138, 0.42);
+	border-radius: 6px 2px 8px 3px;
+	color: var(--hw-q-ink);
+	font-weight: 700;
+}
+
+.hw-table-wrap {
+	position: relative;
+	display: inline-block;
+	margin: 0 auto;
+	max-width: 100%;
+	overflow-x: auto;
+}
+
+.hw-table {
+	border-collapse: collapse;
+	background: transparent;
+}
+
+.hw-table th,
+.hw-table td {
+	border: none;
+	padding: 3px 14px;
+	text-align: center;
+	line-height: 24px;
+}
+
+.hw-table th {
+	color: var(--hw-h-ink);
+	font-weight: 700;
+}
+
+.hw-table td {
+	color: var(--hw-a-ink);
+}
+
+.hw-sheet.clean .hw-table th,
+.hw-sheet.clean .hw-table td {
+	border: 1px solid #475569;
+}
+
+.hw-rough-table-overlay {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	pointer-events: none;
+}
+
+.hw-diagram-wrap {
+	margin: 0;
+	height: 300px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.hw-diagram-wrap svg {
+	width: 100%;
+	max-width: 520px;
+	height: 300px;
+	background: transparent;
+	border: none;
+}
+
+@media (max-width: 680px) {
+	.hw-pages-stack {
+		padding: 10px 0;
+	}
+	.hw-sheet {
+		height: auto;
+		min-height: 680px;
+	}
+	.hw-writing-zone {
+		height: auto;
+		min-height: 560px;
+	}
+	.hw-header-zone {
+		padding: 0 14px 0 54px;
+	}
+	.hw-writing-zone,
+	.hw-sheet.handwritten .hw-writing-zone {
+		padding: 6px 46px 24px 56px;
+		background-image:
+			linear-gradient(90deg, transparent 44px, var(--hw-red-margin) 44px, var(--hw-red-margin) 45.5px, transparent 45.5px),
+			repeating-linear-gradient(
+				to bottom,
+				transparent 0px,
+				transparent calc(var(--hw-pitch) - 1.3px),
+				var(--hw-rule-color) calc(var(--hw-pitch) - 1.3px),
+				var(--hw-rule-color) var(--hw-pitch)
+			);
+	}
+	.hw-margin-label {
+		left: -50px;
+		width: 42px;
+	}
+	.hw-marks-circle {
+		right: -38px;
+	}
+	.hw-footer-zone {
+		padding: 0 14px 0 54px;
+	}
+}

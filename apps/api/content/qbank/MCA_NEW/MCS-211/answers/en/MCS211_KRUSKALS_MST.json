@@ -1,0 +1,67 @@
+{
+  "conceptId": "MCS211_KRUSKALS_MST",
+  "variants": {
+    "MCA_MCS211_2026_JUN_SET1_Q1H": {
+      "exam": [
+        {
+          "heading": "1. Kruskal's Algorithm (Principle & Strategy)",
+          "paragraphs": [
+            "Kruskal's algorithm is a Greedy algorithm used to find a Minimum Cost Spanning Tree (MST) for a connected, undirected, weighted graph $G = (V, E)$.",
+            "First, all edges in $E$ are sorted in non-decreasing (ascending) order of their weights. Then, we iterate through the sorted edges and add each edge to the MST if and only if adding it does not form a cycle with the already selected edges (checked efficiently using Disjoint Set / Union-Find). The process stops as soon as $V - 1$ edges are selected."
+          ]
+        },
+        {
+          "heading": "2. Algorithm Steps (Pseudocode)",
+          "code": "Kruskal_MST(G = (V, E)):\n  MST = empty set\n  Sort edges E in ascending order of weight\n  Initialize Disjoint Sets for each vertex v in V\n  for each edge (u, v) in sorted E:\n      if Find(u) != Find(v):\n          MST = MST U {(u, v)}\n          Union(u, v)\n      if |MST| == |V| - 1: break\n  return MST"
+        },
+        {
+          "heading": "3. Sorting Edges & Step-by-Step Selection",
+          "paragraphs": [
+            "The given graph has $|V| = 4$ vertices $\\{A, B, C, D\\}$ and $|E| = 5$ edges. Hence, the Minimum Spanning Tree will contain exactly $|V| - 1 = 3$ edges. Sorting the edges by weight gives: $(B, D): 2$, $(A, D): 4$, $(C, D): 4$, $(A, B): 5$, $(B, C): 7$."
+          ],
+          "diagram": {
+            "kind": "table",
+            "headers": ["Step", "Edge", "Weight", "Forms Cycle?", "Action & Components"],
+            "rows": [
+              ["1", "(B, D)", "2", "No", "Include -> {B,D}, {A}, {C}"],
+              ["2", "(A, D)", "4", "No", "Include -> {A,B,D}, {C}"],
+              ["3", "(C, D)", "4", "No", "Include -> {A,B,C,D} (3 edges = V-1, Stop)"],
+              ["4", "(A, B)", "5", "Yes (A-D-B)", "Skipped (not needed)"],
+              ["5", "(B, C)", "7", "Yes (B-D-C)", "Skipped (not needed)"]
+            ]
+          }
+        },
+        {
+          "heading": "4. Resulting Minimum Spanning Tree (MST)",
+          "paragraphs": [
+            "After selecting 3 edges — $(B, D)$ with weight $2$, $(A, D)$ with weight $4$, and $(C, D)$ with weight $4$ — all 4 vertices are connected without any cycle."
+          ],
+          "diagram": {
+            "kind": "graph",
+            "directed": false,
+            "weighted": true,
+            "nodes": [
+              { "id": "A", "x": 15, "y": 50 },
+              { "id": "B", "x": 50, "y": 16 },
+              { "id": "C", "x": 85, "y": 50 },
+              { "id": "D", "x": 50, "y": 84 }
+            ],
+            "edges": [
+              { "from": "B", "to": "D", "weight": 2 },
+              { "from": "A", "to": "D", "weight": 4 },
+              { "from": "C", "to": "D", "weight": 4 }
+            ]
+          }
+        },
+        {
+          "heading": "5. Total Cost & Time Complexity",
+          "paragraphs": [
+            "Total Minimum Cost = $w(B, D) + w(A, D) + w(C, D) = 2 + 4 + 4 = 10$.",
+            "Time Complexity: Sorting $E$ edges takes $O(E \\log E)$ time and Union-Find operations take $O(E \\alpha(V))$, so overall time complexity is $O(E \\log E)$ (or $O(E \\log V)$)."
+          ],
+          "highlight": "Final Answer: MST Edges = {(B, D), (A, D), (C, D)}, Minimum Cost = 10, Time Complexity = O(E log E)."
+        }
+      ]
+    }
+  }
+}

@@ -27,9 +27,72 @@ function handleTiltLeave(e: MouseEvent<HTMLDivElement>) {
 	e.currentTarget.style.setProperty("--lift-y", "0px");
 }
 
+interface SessionMonthGroup {
+	month: string;
+	kind: "june" | "dec" | "other";
+	sets: Array<{ label: string; num: string }>;
+}
+
+interface SessionYearGroup {
+	year: string;
+	hasSets: boolean;
+	months: SessionMonthGroup[];
+}
+
+function groupSessionsByYear(sessions: string[]): SessionYearGroup[] {
+	const byYear = new Map<string, Map<string, SessionMonthGroup>>();
+	for (const raw of sessions) {
+		const yearMatch = raw.match(/\b(20\d{2})\b/);
+		const year = yearMatch ? yearMatch[1]! : "Other";
+		const rest = yearMatch ? raw.replace(yearMatch[0], "").trim() : raw;
+		const setMatch = rest.match(/\((Set-(\d+))\)/i) ?? rest.match(/\b(Set-(\d+))\b/i);
+		const monthText = (setMatch ? rest.replace(setMatch[0], "") : rest).trim() || raw;
+		const lower = monthText.toLowerCase();
+		const kind: "june" | "dec" | "other" = lower.includes("june") ? "june" : lower.includes("dec") ? "dec" : "other";
+
+		let monthMap = byYear.get(year);
+		if (!monthMap) {
+			monthMap = new Map();
+			byYear.set(year, monthMap);
+		}
+		let mGroup = monthMap.get(monthText);
+		if (!mGroup) {
+			mGroup = { month: monthText, kind, sets: [] };
+			monthMap.set(monthText, mGroup);
+		}
+		if (setMatch) {
+			mGroup.sets.push({ label: setMatch[1]!, num: setMatch[2]! });
+		}
+	}
+	return Array.from(byYear.entries())
+		.sort(([a], [b]) => b.localeCompare(a, undefined, { numeric: true }))
+		.map(([year, monthMap]) => {
+			const months = Array.from(monthMap.values()).map((m) => ({
+				...m,
+				sets: [...m.sets].sort((a, b) => Number(a.num) - Number(b.num))
+			}));
+			return {
+				year,
+				hasSets: months.some((m) => m.sets.length > 0),
+				months
+			};
+		});
+}
+
 export function SubjectCard({ subject, index }: SubjectCardProps) {
+	const isProject = subject.type === "PROJECT";
 	const isPractical = subject.type === "PRACTICAL";
-	const typeColor = isPractical ? "var(--gp-type-practical)" : "var(--gp-type-theory)";
+	const typeColor = isProject
+		? "var(--gp-type-project)"
+		: isPractical
+			? "var(--gp-type-practical)"
+			: "var(--gp-type-theory)";
+	const typeLabel = isProject ? "Project" : isPractical ? "Practical" : "Theory";
+	const typeClass = isProject
+		? "gp-subject-card--project"
+		: isPractical
+			? "gp-subject-card--practical"
+			: "gp-subject-card--theory";
 	const semColor = `var(--gp-sem-${Math.min(subject.semester, 6)})`;
 
 	return (
@@ -39,13 +102,13 @@ export function SubjectCard({ subject, index }: SubjectCardProps) {
 			onMouseMove={handleTiltMove}
 			onMouseLeave={handleTiltLeave}
 		>
-			<Card className={`gp-subject-card ${isPractical ? "gp-subject-card--practical" : "gp-subject-card--theory"}`}>
+			<Card className={`gp-subject-card ${typeClass}`}>
 				<div className="gp-subject-card__head">
 					<div className="gp-subject-card__top">
 						<h3>{subject.code}</h3>
 						<div className="gp-subject-card__badges">
 							<span className="gp-badge gp-badge--filled" style={{ "--gp-pill-color": typeColor } as CSSProperties}>
-								{isPractical ? "Practical" : "Theory"}
+								{typeLabel}
 							</span>
 							<span className="gp-badge gp-badge--filled" style={{ "--gp-pill-color": semColor } as CSSProperties}>
 								Sem {subject.semester}
@@ -59,13 +122,33 @@ export function SubjectCard({ subject, index }: SubjectCardProps) {
 					<div className="gp-between">
 						<strong>📝 {subject.paperCount ?? 0} Question Papers</strong>
 					</div>
-					{(subject.paperSessions?.length ?? 0) > 0 && (
-						<div className="gp-session-pills" aria-label="Available paper sessions">
-							{subject.paperSessions!.map((sess) => (
-								<span key={sess} className="gp-session-pill">{sess}</span>
-							))}
-						</div>
-					)}
+					{(subject.paperSessions?.length ?? 0) > 0 && (() => {
+						const yearGroups = groupSessionsByYear(subject.paperSessions!);
+						const isSingleYear = yearGroups.length === 1;
+						return (
+							<div className="gp-session-grid" aria-label="Available paper sessions">
+								{yearGroups.map(({ year, hasSets, months }) => (
+									<div key={year} className={`gp-session-row ${isSingleYear || hasSets ? "gp-session-row--wide" : ""}`.trim()}>
+										<span className="gp-session-row__year">{year}</span>
+										<span className="gp-session-row__months">
+											{months.map((m, mIdx) => (
+												<span key={`${year}-${m.month}`} className="gp-session-month-group">
+													{mIdx > 0 && <span className="gp-session-dot">·</span>}
+													<span className={`gp-session-tag gp-session-tag--${m.kind}`}>{m.month}</span>
+													{m.sets.map((s) => (
+														<span key={`${year}-${m.month}-${s.label}`} className="gp-session-set" data-set={s.num}>
+															<span className="gp-session-dot">·</span>
+															{s.label}
+														</span>
+													))}
+												</span>
+											))}
+										</span>
+									</div>
+								))}
+							</div>
+						);
+					})()}
 					<div className="gp-subject-card__actions-3">
 						<Link to={`/subjects/${subject.id}?tab=papers&mode=pdf`} className="gp-btn gp-btn--pdf">
 							📄 PDF
@@ -81,23 +164,34 @@ export function SubjectCard({ subject, index }: SubjectCardProps) {
 					</div>
 				</div>
 
-				<div className="gp-subject-card__box">
-					<strong>▶ Video Lectures ({subject.lectureCount ?? 0})</strong>
-					<Link to={`/subjects/${subject.id}?tab=lectures`} className="gp-btn gp-btn--lecture gp-subject-card__full-btn">
-						▶ Watch Lectures
-					</Link>
+				<div className="gp-subject-card__box gp-subject-card__box--row gp-subject-card__box--lecture">
+					<div>
+						<strong>Video Lectures</strong>
+						<p className="gp-muted" style={{ fontSize: "0.82rem", margin: 0 }}>
+							{subject.lectureCount ?? 0} Videos
+						</p>
+					</div>
+					<Link
+						to={`/subjects/${subject.id}?tab=lectures`}
+						className="gp-btn gp-btn--lecture gp-subject-card__circle-btn"
+						aria-label="Watch Video Lectures"
+						title="Watch Video Lectures"
+					/>
 				</div>
 
-				<div className="gp-subject-card__box">
+				<div className="gp-subject-card__box gp-subject-card__box--row gp-subject-card__box--material">
 					<div>
 						<strong>📚 Study Material</strong>
-						<p className="gp-muted" style={{ fontSize: "0.82rem" }}>
+						<p className="gp-muted" style={{ fontSize: "0.82rem", margin: 0 }}>
 							{subject.blockCount ?? 0} Blocks • {subject.materialCount ?? 0} Units
 						</p>
 					</div>
-					<Link to={`/subjects/${subject.id}?tab=materials`} className="gp-btn gp-btn--primary gp-subject-card__full-btn">
-						Open Study Material →
-					</Link>
+					<Link
+						to={`/subjects/${subject.id}?tab=materials`}
+						className="gp-btn gp-btn--primary gp-subject-card__circle-btn"
+						aria-label="Open Study Material"
+						title="Open Study Material"
+					/>
 				</div>
 			</Card>
 		</div>

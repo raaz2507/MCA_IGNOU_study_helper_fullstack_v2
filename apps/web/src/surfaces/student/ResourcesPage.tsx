@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 import { Card } from "@gyanpath/shared/ui";
 import { useProgram } from "../../core/program-context.js";
 import { studyDataService, type SubjectItem } from "../../core/study-data.service.js";
@@ -8,7 +9,7 @@ export function ResourcesPage() {
 	const { selectedProgram, selectedProgramId } = useProgram();
 	const [subjects, setSubjects] = useState<SubjectItem[]>([]);
 	const [activeSem, setActiveSem] = useState<number | "all">("all");
-	const [activeType, setActiveType] = useState<"ALL" | "THEORY" | "PRACTICAL">("ALL");
+	const [activeType, setActiveType] = useState<"ALL" | "THEORY" | "PRACTICAL" | "PROJECT">("ALL");
 
 	useEffect(() => {
 		setActiveSem("all");
@@ -79,11 +80,66 @@ export function ResourcesPage() {
 						>
 							Practical
 						</button>
+						<button
+							type="button"
+							className={`gp-seg-group__item ${activeType === "PROJECT" ? "is-active" : ""}`.trim()}
+							style={{ "--gp-pill-color": "var(--gp-type-project)" } as React.CSSProperties}
+							onClick={() => setActiveType("PROJECT")}
+							aria-pressed={activeType === "PROJECT"}
+						>
+							Project
+						</button>
 					</div>
 				</div>
 			</Card>
 
 			<div className="gp-grid-cards">
+				{selectedProgram?.programGuidePath && (
+					<article className="gp-card gp-subject-card gp-guide-card">
+						<div className="gp-guide-card__frame">
+							<div className="gp-guide-card__top">
+								<span
+									className="gp-badge gp-badge--filled gp-guide-card__badge"
+									style={{ "--gp-pill-color": "var(--gp-primary)" } as React.CSSProperties}
+								>
+									{selectedProgram.code}
+								</span>
+								<span
+									className="gp-badge gp-badge--filled gp-guide-card__badge"
+									style={{ "--gp-pill-color": "var(--gp-type-project)" } as React.CSSProperties}
+								>
+									Programme Guide
+								</span>
+							</div>
+
+							<div className="gp-guide-card__hero">
+								<h3 className="gp-guide-card__3d-title">
+									<span className="gp-guide-card__line gp-guide-card__line--accent">PROGRAMME</span>
+									<span className="gp-guide-card__line">GUIDE &amp;</span>
+									<span className="gp-guide-card__line gp-guide-card__line--sub">SYLLABUS</span>
+								</h3>
+
+								<div className="gp-guide-card__ribbons">
+									<span className="gp-guide-card__ribbon gp-guide-card__ribbon--accent">
+										OFFICIAL {selectedProgram.code} HANDBOOK
+									</span>
+									<span className="gp-guide-card__ribbon gp-guide-card__ribbon--dark">
+										RULES &amp; COURSE STRUCTURE
+									</span>
+								</div>
+							</div>
+
+							<div className="gp-guide-card__actions">
+								<Link
+									to={`/pdf-viewer?src=${encodeURIComponent(selectedProgram.programGuidePath)}&title=${encodeURIComponent(`${selectedProgram.code} Programme Guide`)}`}
+									className="gp-btn gp-btn--primary gp-guide-card__btn"
+								>
+									<span>Open Programme Guide</span>
+								</Link>
+							</div>
+						</div>
+					</article>
+				)}
 				{visibleSubjects.map((subject, idx) => (
 					<SubjectCard key={subject.id} subject={subject} index={idx} />
 				))}

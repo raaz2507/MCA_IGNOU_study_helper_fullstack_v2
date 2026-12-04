@@ -23,13 +23,22 @@ export function ProgramProvider({ children }: { children: ReactNode }) {
 	useEffect(() => {
 		void studyDataService.getPrograms().then((list) => {
 			setPrograms(list);
-			if (list.length > 0 && !list.some((p) => p.id === selectedProgramId)) {
+			const activeList = list.filter((p) => (p.visibility ?? "ACTIVE") === "ACTIVE");
+			if (activeList.length > 0 && !activeList.some((p) => p.id === selectedProgramId)) {
+				setSelectedProgramId(activeList[0]!.id);
+			} else if (list.length > 0 && !list.some((p) => p.id === selectedProgramId)) {
 				setSelectedProgramId(list[0]!.id);
 			}
 		});
 	}, []);
 
-	const selectedProgram = programs.find((p) => p.id === selectedProgramId) ?? programs[0] ?? null;
+	const activePrograms = programs.filter((p) => (p.visibility ?? "ACTIVE") === "ACTIVE");
+	const selectedProgram =
+		activePrograms.find((p) => p.id === selectedProgramId) ??
+		activePrograms[0] ??
+		programs.find((p) => p.id === selectedProgramId) ??
+		programs[0] ??
+		null;
 
 	return (
 		<ProgramContext.Provider

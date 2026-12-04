@@ -1,4 +1,5 @@
-import { integer, sqliteTable, text, uniqueIndex } from "drizzle-orm/sqlite-core";
+import { integer, primaryKey, sqliteTable, text, uniqueIndex } from "drizzle-orm/sqlite-core";
+import { users } from "./users.js";
 
 export const programs = sqliteTable("Program", {
 	id: text("id").primaryKey(),
@@ -6,6 +7,7 @@ export const programs = sqliteTable("Program", {
 	title: text("title").notNull(),
 	totalSemesters: integer("totalSemesters").notNull().default(4),
 	folderName: text("folderName").notNull(),
+	visibility: text("visibility").notNull().default("ACTIVE"),
 	active: integer("active", { mode: "boolean" }).notNull().default(true),
 	createdAt: text("createdAt").notNull().$defaultFn(() => new Date().toISOString()),
 	updatedAt: text("updatedAt").notNull().$defaultFn(() => new Date().toISOString())
@@ -95,3 +97,14 @@ export const lectures = sqliteTable("Lecture", {
 	createdAt: text("createdAt").notNull().$defaultFn(() => new Date().toISOString()),
 	updatedAt: text("updatedAt").notNull().$defaultFn(() => new Date().toISOString())
 });
+
+export const lectureRatings = sqliteTable(
+	"LectureRating",
+	{
+		userId: text("userId").notNull().references(() => users.id, { onDelete: "cascade" }),
+		lectureId: text("lectureId").notNull().references(() => lectures.id, { onDelete: "cascade" }),
+		rating: integer("rating").notNull(),
+		updatedAt: text("updatedAt").notNull().$defaultFn(() => new Date().toISOString())
+	},
+	(table) => [primaryKey({ columns: [table.userId, table.lectureId] })]
+);

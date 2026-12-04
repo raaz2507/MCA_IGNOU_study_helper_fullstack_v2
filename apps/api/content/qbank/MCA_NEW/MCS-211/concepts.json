@@ -1,0 +1,725 @@
+{
+  "schemaVersion": 1,
+  "subjectCode": "MCS-211",
+  "blocks": {
+    "B1": "Block-1: Introduction to Algorithms",
+    "B2": "Block-2: Design Techniques-I",
+    "B3": "Block-3: Design Techniques-II",
+    "B4": "Block-4: NP-Completeness and Approximation Algorithm"
+  },
+  "units": {
+    "B1_U1": {
+      "block": "B1",
+      "name": "Unit-1: Basics of an Algorithm and its Properties"
+    },
+    "B1_U2": {
+      "block": "B1",
+      "name": "Unit-2: Asymptotic Bounds"
+    },
+    "B1_U3": {
+      "block": "B1",
+      "name": "Unit-3: Complexity Analysis of Simple Algorithms"
+    },
+    "B1_U4": {
+      "block": "B1",
+      "name": "Unit-4: Solving Recurrences"
+    },
+    "B2_U1": {
+      "block": "B2",
+      "name": "Unit-1: Greedy Technique"
+    },
+    "B2_U2": {
+      "block": "B2",
+      "name": "Unit-2: Divide and Conquer Technique"
+    },
+    "B2_U3": {
+      "block": "B2",
+      "name": "Unit-3: Graph Algorithms-I"
+    },
+    "B3_U1": {
+      "block": "B3",
+      "name": "Unit-1: Graph Algorithms-II"
+    },
+    "B3_U2": {
+      "block": "B3",
+      "name": "Unit-2: Dynamic Programming Technique"
+    },
+    "B3_U3": {
+      "block": "B3",
+      "name": "Unit-3: String Matching Algorithms"
+    },
+    "B4_U1": {
+      "block": "B4",
+      "name": "Unit-1: Introduction to Complexity Classes"
+    },
+    "B4_U2": {
+      "block": "B4",
+      "name": "Unit-2: NP-Completeness and NP-Hard Problems"
+    },
+    "B4_U3": {
+      "block": "B4",
+      "name": "Unit-3: Handling Intractability"
+    }
+  },
+  "concepts": {
+    "MCS211_EUCLID_GCD": {
+      "title": "Euclid's Algorithm for GCD",
+      "unit": "B1_U1",
+      "tags": [
+        "euclid",
+        "gcd",
+        "number-theory"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS211_2023_DEC_SET1_Q1A": "SIMILAR",
+        "MCA_MCS211_2024_DEC_SET1_Q1A": "SIMILAR",
+        "MCA_MCS211_2026_JUN_SET1_Q1A": "SIMILAR"
+      }
+    },
+    "MCS211_ALGO_BASICS": {
+      "title": "Algorithm Definition, Characteristics & Efficiency",
+      "unit": "B1_U1",
+      "tags": [
+        "algorithm-basics",
+        "efficiency",
+        "building-blocks"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS211_2023_DEC_SET1_Q2A": "SIMILAR",
+        "MCA_MCS211_2023_JUN_SET1_Q1A": "SIMILAR",
+        "MCA_MCS211_2024_JUN_SET1_Q1C": "SIMILAR",
+        "MCA_MCS211_2024_JUN_SET1_Q3A": "SIMILAR",
+        "MCA_MCS211_2025_JUN_SET1_Q1A": "SIMILAR"
+      }
+    },
+    "MCS211_ASYMPTOTIC_NOTATIONS": {
+      "title": "Asymptotic Notations (Big-O, Big-Omega, Big-Theta)",
+      "unit": "B1_U2",
+      "tags": [
+        "asymptotic",
+        "big-o",
+        "omega",
+        "theta"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS211_2021_DEC_SET1_Q1A": "SIMILAR",
+        "MCA_MCS211_2022_DEC_SET1_Q1A": "SIMILAR",
+        "MCA_MCS211_2023_DEC_SET1_Q1B": "SIMILAR",
+        "MCA_MCS211_2023_JUN_SET1_Q1B": "SIMILAR",
+        "MCA_MCS211_2025_JUN_SET1_Q1F": "SIMILAR",
+        "MCA_MCS211_2026_JUN_SET1_Q1C": "SIMILAR"
+      }
+    },
+    "MCS211_GROWTH_RATES": {
+      "title": "Growth Rates & Asymptotic Ordering",
+      "unit": "B1_U2",
+      "tags": [
+        "growth-rates",
+        "complexity-order"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS211_2022_JUN_SET1_Q5B": "SIMILAR",
+        "MCA_MCS211_2024_DEC_SET1_Q1B": "SIMILAR"
+      }
+    },
+    "MCS211_INDUCTION_PROOFS": {
+      "title": "Mathematical Induction Proofs",
+      "unit": "B1_U2",
+      "tags": [
+        "mathematical-induction",
+        "proof"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS211_2023_DEC_SET1_Q2B": "SIMILAR",
+        "MCA_MCS211_2023_JUN_SET1_Q2C": "SIMILAR",
+        "MCA_MCS211_2024_JUN_SET1_Q1A": "SIMILAR"
+      }
+    },
+    "MCS211_LOOP_COMPLEXITY": {
+      "title": "Loop & Program Fragment Complexity Analysis",
+      "unit": "B1_U3",
+      "tags": [
+        "time-complexity",
+        "loops",
+        "big-o"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS211_2022_JUN_SET1_Q1A": "SIMILAR",
+        "MCA_MCS211_2022_JUN_SET1_Q3B": "SIMILAR"
+      }
+    },
+    "MCS211_LINEAR_SEARCH": {
+      "title": "Linear Search & Complexity Analysis",
+      "unit": "B1_U3",
+      "tags": [
+        "linear-search",
+        "searching"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS211_2023_DEC_SET1_Q1C": "SIMILAR",
+        "MCA_MCS211_2025_JUN_SET1_Q1B": "SIMILAR"
+      }
+    },
+    "MCS211_HORNER_RULE": {
+      "title": "Horner's Method for Polynomial Evaluation",
+      "unit": "B1_U3",
+      "tags": [
+        "horner-rule",
+        "polynomial"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS211_2021_DEC_SET1_Q3A": "SIMILAR",
+        "MCA_MCS211_2023_DEC_SET1_Q2C": "SIMILAR",
+        "MCA_MCS211_2023_JUN_SET1_Q2B": "SIMILAR",
+        "MCA_MCS211_2025_DEC_SET1_Q1B": "SIMILAR",
+        "MCA_MCS211_2026_JUN_SET1_Q3B": "SIMILAR"
+      }
+    },
+    "MCS211_SIMPLE_SORTS": {
+      "title": "Bubble Sort & Selection Sort",
+      "unit": "B1_U3",
+      "tags": [
+        "bubble-sort",
+        "selection-sort",
+        "sorting"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS211_2022_JUN_SET1_Q2C": "SIMILAR",
+        "MCA_MCS211_2024_DEC_SET1_Q2B": "SIMILAR",
+        "MCA_MCS211_2024_JUN_SET1_Q3B": "SIMILAR"
+      }
+    },
+    "MCS211_BINARY_EXP_TREE_HEIGHT": {
+      "title": "Binary Tree Height, BST Count & Binary Exponentiation",
+      "unit": "B1_U3",
+      "tags": [
+        "binary-tree",
+        "bst",
+        "exponentiation"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS211_2024_DEC_SET1_Q1C": "SIMILAR",
+        "MCA_MCS211_2024_DEC_SET1_Q1D": "SIMILAR",
+        "MCA_MCS211_2025_DEC_SET1_Q1D": "SIMILAR",
+        "MCA_MCS211_2026_JUN_SET1_Q1F": "SIMILAR"
+      }
+    },
+    "MCS211_RECURRENCE_TREE": {
+      "title": "Recurrence Tree Method",
+      "unit": "B1_U4",
+      "tags": [
+        "recurrence-tree",
+        "recurrence"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS211_2021_DEC_SET1_Q1B": "SIMILAR",
+        "MCA_MCS211_2023_DEC_SET1_Q1F": "SIMILAR",
+        "MCA_MCS211_2026_JUN_SET1_Q1B": "SIMILAR"
+      }
+    },
+    "MCS211_SUBSTITUTION_METHOD": {
+      "title": "Substitution Method for Recurrences",
+      "unit": "B1_U4",
+      "tags": [
+        "substitution-method",
+        "recurrence"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS211_2022_JUN_SET1_Q1D": "SIMILAR",
+        "MCA_MCS211_2023_JUN_SET1_Q1C": "SIMILAR",
+        "MCA_MCS211_2025_JUN_SET1_Q1C": "SIMILAR"
+      }
+    },
+    "MCS211_MASTER_THEOREM": {
+      "title": "Master's Theorem for Recurrence Relations",
+      "unit": "B1_U4",
+      "tags": [
+        "master-theorem",
+        "recurrence"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS211_2021_DEC_SET1_Q5B": "EXACT",
+        "MCA_MCS211_2022_DEC_SET1_Q1C": "SIMILAR",
+        "MCA_MCS211_2023_JUN_SET1_Q2A": "SIMILAR",
+        "MCA_MCS211_2025_JUN_SET1_Q5B": "EXACT"
+      }
+    },
+    "MCS211_GREEDY_CONCEPT": {
+      "title": "Greedy Approach & Activity / Optimization",
+      "unit": "B2_U1",
+      "tags": [
+        "greedy",
+        "optimization"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS211_2023_DEC_SET1_Q3A": "UNIQUE"
+      }
+    },
+    "MCS211_TASK_SCHEDULING": {
+      "title": "Task / Job Scheduling with Deadlines",
+      "unit": "B2_U1",
+      "tags": [
+        "greedy",
+        "task-scheduling",
+        "deadlines"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS211_2021_DEC_SET1_Q1D": "SIMILAR",
+        "MCA_MCS211_2022_DEC_SET1_Q5A": "SIMILAR",
+        "MCA_MCS211_2023_DEC_SET1_Q1E": "SIMILAR"
+      }
+    },
+    "MCS211_FRACTIONAL_KNAPSACK": {
+      "title": "Fractional Knapsack Problem (Greedy)",
+      "unit": "B2_U1",
+      "tags": [
+        "greedy",
+        "fractional-knapsack"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS211_2021_DEC_SET1_Q3B": "SIMILAR",
+        "MCA_MCS211_2022_JUN_SET1_Q3C": "EXACT",
+        "MCA_MCS211_2024_DEC_SET1_Q4B": "SIMILAR",
+        "MCA_MCS211_2025_JUN_SET1_Q4A": "SIMILAR",
+        "MCA_MCS211_2026_JUN_SET1_Q3A": "EXACT",
+        "MCA_MCS211_2025_DEC_SET1_Q2B": "SIMILAR"
+      }
+    },
+    "MCS211_HUFFMAN_CODING": {
+      "title": "Huffman Tree & Optimal Prefix Coding",
+      "unit": "B2_U1",
+      "tags": [
+        "greedy",
+        "huffman",
+        "tree"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS211_2022_DEC_SET1_Q1E": "SIMILAR",
+        "MCA_MCS211_2022_JUN_SET1_Q5C": "EXACT",
+        "MCA_MCS211_2023_JUN_SET1_Q3A": "SIMILAR",
+        "MCA_MCS211_2024_DEC_SET1_Q1G": "SIMILAR",
+        "MCA_MCS211_2025_DEC_SET1_Q1C": "SIMILAR",
+        "MCA_MCS211_2026_JUN_SET1_Q5B": "EXACT"
+      }
+    },
+    "MCS211_BINARY_SEARCH": {
+      "title": "Binary Search (Divide & Conquer)",
+      "unit": "B2_U2",
+      "tags": [
+        "divide-and-conquer",
+        "binary-search"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS211_2022_DEC_SET1_Q4B": "SIMILAR",
+        "MCA_MCS211_2023_JUN_SET1_Q1D": "SIMILAR",
+        "MCA_MCS211_2024_DEC_SET1_Q1E": "SIMILAR",
+        "MCA_MCS211_2024_JUN_SET1_Q1B": "SIMILAR",
+        "MCA_MCS211_2026_JUN_SET1_Q2B": "SIMILAR"
+      }
+    },
+    "MCS211_MERGE_SORT": {
+      "title": "Merge Sort Algorithm & Complexity",
+      "unit": "B2_U2",
+      "tags": [
+        "divide-and-conquer",
+        "merge-sort",
+        "sorting"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS211_2023_DEC_SET1_Q3B": "SIMILAR",
+        "MCA_MCS211_2024_DEC_SET1_Q3A": "SIMILAR",
+        "MCA_MCS211_2025_DEC_SET1_Q1A": "SIMILAR",
+        "MCA_MCS211_2025_JUN_SET1_Q3A": "SIMILAR",
+        "MCA_MCS211_2026_JUN_SET1_Q2A": "SIMILAR"
+      }
+    },
+    "MCS211_QUICK_SORT": {
+      "title": "Quick Sort & Partition Procedure",
+      "unit": "B2_U2",
+      "tags": [
+        "divide-and-conquer",
+        "quick-sort",
+        "sorting"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS211_2022_DEC_SET1_Q3B": "SIMILAR",
+        "MCA_MCS211_2024_JUN_SET1_Q1F": "SIMILAR",
+        "MCA_MCS211_2025_JUN_SET1_Q2B": "SIMILAR",
+        "MCA_MCS211_2023_JUN_SET1_Q3B": "SIMILAR",
+        "MCA_MCS211_2025_DEC_SET1_Q3B": "SIMILAR"
+      }
+    },
+    "MCS211_STRASSEN_MATRIX": {
+      "title": "Strassen's Matrix Multiplication",
+      "unit": "B2_U2",
+      "tags": [
+        "divide-and-conquer",
+        "strassen",
+        "matrix"
+      ],
+      "difficulty": "HARD",
+      "questions": {
+        "MCA_MCS211_2024_JUN_SET1_Q1D": "SIMILAR",
+        "MCA_MCS211_2025_JUN_SET1_Q2A": "SIMILAR"
+      }
+    },
+    "MCS211_KARATSUBA_SELECT": {
+      "title": "Karatsuba Multiplication & i-th Smallest Selection",
+      "unit": "B2_U2",
+      "tags": [
+        "divide-and-conquer",
+        "karatsuba",
+        "order-statistics"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS211_2024_JUN_SET1_Q1G": "SIMILAR",
+        "MCA_MCS211_2024_JUN_SET1_Q4B": "SIMILAR"
+      }
+    },
+    "MCS211_GRAPH_REPRESENTATION": {
+      "title": "Graph Terminologies, Adjacency List & Matrix",
+      "unit": "B2_U3",
+      "tags": [
+        "graph",
+        "adjacency-list",
+        "adjacency-matrix",
+        "scc"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS211_2023_DEC_SET1_Q3C": "SIMILAR",
+        "MCA_MCS211_2023_JUN_SET1_Q3C": "SIMILAR",
+        "MCA_MCS211_2025_DEC_SET1_Q1E": "SIMILAR",
+        "MCA_MCS211_2025_JUN_SET1_Q1E": "SIMILAR"
+      }
+    },
+    "MCS211_BFS": {
+      "title": "Breadth First Search (BFS)",
+      "unit": "B2_U3",
+      "tags": [
+        "graph",
+        "bfs",
+        "traversal"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS211_2023_DEC_SET1_Q1D": "SIMILAR",
+        "MCA_MCS211_2024_DEC_SET1_Q2A": "SIMILAR",
+        "MCA_MCS211_2025_DEC_SET1_Q1H": "SIMILAR"
+      }
+    },
+    "MCS211_DFS": {
+      "title": "Depth First Search (DFS) & BFS Comparison",
+      "unit": "B2_U3",
+      "tags": [
+        "graph",
+        "dfs",
+        "traversal"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS211_2021_DEC_SET1_Q4A": "SIMILAR",
+        "MCA_MCS211_2022_DEC_SET1_Q4A": "SIMILAR",
+        "MCA_MCS211_2023_JUN_SET1_Q1E": "SIMILAR",
+        "MCA_MCS211_2025_DEC_SET1_Q4B": "SIMILAR",
+        "MCA_MCS211_2026_JUN_SET1_Q4A": "SIMILAR"
+      }
+    },
+    "MCS211_TOPOLOGICAL_SORT": {
+      "title": "Topological Sorting of a DAG",
+      "unit": "B2_U3",
+      "tags": [
+        "graph",
+        "dag",
+        "topological-sort"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS211_2022_JUN_SET1_Q1C": "SIMILAR",
+        "MCA_MCS211_2024_DEC_SET1_Q1F": "SIMILAR",
+        "MCA_MCS211_2024_JUN_SET1_Q2B": "SIMILAR",
+        "MCA_MCS211_2026_JUN_SET1_Q4B": "SIMILAR"
+      }
+    },
+    "MCS211_MCST_GENERIC": {
+      "title": "Minimum Cost Spanning Tree (MCST) Concepts",
+      "unit": "B3_U1",
+      "tags": [
+        "graph",
+        "mst",
+        "mcst"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS211_2023_DEC_SET1_Q1H": "UNIQUE"
+      }
+    },
+    "MCS211_PRIMS_MST": {
+      "title": "Prim's Minimum Spanning Tree Algorithm",
+      "unit": "B3_U1",
+      "tags": [
+        "graph",
+        "mst",
+        "prims",
+        "greedy"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS211_2022_DEC_SET1_Q1D": "SIMILAR",
+        "MCA_MCS211_2024_JUN_SET1_Q2A": "SIMILAR",
+        "MCA_MCS211_2025_DEC_SET1_Q4A": "SIMILAR",
+        "MCA_MCS211_2025_JUN_SET1_Q3B": "SIMILAR"
+      }
+    },
+    "MCS211_KRUSKALS_MST": {
+      "title": "Kruskal's Minimum Spanning Tree Algorithm",
+      "unit": "B3_U1",
+      "tags": [
+        "graph",
+        "mst",
+        "kruskal",
+        "greedy"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS211_2022_JUN_SET1_Q1E": "SIMILAR",
+        "MCA_MCS211_2023_JUN_SET1_Q4A": "SIMILAR",
+        "MCA_MCS211_2025_DEC_SET1_Q1F": "SIMILAR",
+        "MCA_MCS211_2026_JUN_SET1_Q1H": "SIMILAR"
+      }
+    },
+    "MCS211_DIJKSTRA": {
+      "title": "Dijkstra's Single Source Shortest Path",
+      "unit": "B3_U1",
+      "tags": [
+        "graph",
+        "dijkstra",
+        "shortest-path",
+        "greedy"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS211_2021_DEC_SET1_Q2B": "SIMILAR",
+        "MCA_MCS211_2022_DEC_SET1_Q2B": "SIMILAR",
+        "MCA_MCS211_2022_JUN_SET1_Q2A": "SIMILAR",
+        "MCA_MCS211_2022_JUN_SET1_Q2B": "SIMILAR",
+        "MCA_MCS211_2023_DEC_SET1_Q4A": "SIMILAR",
+        "MCA_MCS211_2024_DEC_SET1_Q1H": "SIMILAR",
+        "MCA_MCS211_2024_DEC_SET1_Q4A": "SIMILAR",
+        "MCA_MCS211_2024_JUN_SET1_Q5A": "SIMILAR",
+        "MCA_MCS211_2025_JUN_SET1_Q4B": "SIMILAR",
+        "MCA_MCS211_2025_DEC_SET1_Q3A": "SIMILAR"
+      }
+    },
+    "MCS211_FLOYD_WARSHALL": {
+      "title": "Floyd-Warshall All-Pairs Shortest Path",
+      "unit": "B3_U1",
+      "tags": [
+        "graph",
+        "floyd-warshall",
+        "dynamic-programming"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS211_2021_DEC_SET1_Q5A": "SIMILAR",
+        "MCA_MCS211_2022_DEC_SET1_Q4C": "SIMILAR",
+        "MCA_MCS211_2022_JUN_SET1_Q1B": "EXACT",
+        "MCA_MCS211_2023_DEC_SET1_Q4C": "SIMILAR",
+        "MCA_MCS211_2024_DEC_SET1_Q5A": "SIMILAR",
+        "MCA_MCS211_2024_JUN_SET1_Q5B": "SIMILAR",
+        "MCA_MCS211_2025_JUN_SET1_Q1H": "EXACT"
+      }
+    },
+    "MCS211_BIPARTITE_MATCHING": {
+      "title": "Maximum Bipartite Matching & Ford-Fulkerson",
+      "unit": "B3_U1",
+      "tags": [
+        "graph",
+        "bipartite-matching",
+        "ford-fulkerson"
+      ],
+      "difficulty": "HARD",
+      "questions": {
+        "MCA_MCS211_2022_DEC_SET1_Q3A": "SIMILAR",
+        "MCA_MCS211_2022_JUN_SET1_Q3A": "SIMILAR"
+      }
+    },
+    "MCS211_DP_OPTIMALITY": {
+      "title": "Dynamic Programming & Principle of Optimality",
+      "unit": "B3_U2",
+      "tags": [
+        "dynamic-programming",
+        "principle-of-optimality",
+        "binomial"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS211_2022_DEC_SET1_Q1B": "SIMILAR",
+        "MCA_MCS211_2022_JUN_SET1_Q4B": "SIMILAR",
+        "MCA_MCS211_2023_JUN_SET1_Q1F": "SIMILAR",
+        "MCA_MCS211_2024_DEC_SET1_Q5B": "SIMILAR"
+      }
+    },
+    "MCS211_MATRIX_CHAIN": {
+      "title": "Matrix-Chain Multiplication (DP)",
+      "unit": "B3_U2",
+      "tags": [
+        "dynamic-programming",
+        "matrix-chain"
+      ],
+      "difficulty": "HARD",
+      "questions": {
+        "MCA_MCS211_2021_DEC_SET1_Q1E": "SIMILAR",
+        "MCA_MCS211_2023_JUN_SET1_Q4B": "SIMILAR",
+        "MCA_MCS211_2024_DEC_SET1_Q3B": "SIMILAR",
+        "MCA_MCS211_2025_JUN_SET1_Q1G": "SIMILAR",
+        "MCA_MCS211_2026_JUN_SET1_Q1E": "SIMILAR",
+        "MCA_MCS211_2025_DEC_SET1_Q2A": "SIMILAR"
+      }
+    },
+    "MCS211_KNAPSACK_01": {
+      "title": "0/1 Knapsack Problem (Dynamic Programming)",
+      "unit": "B3_U2",
+      "tags": [
+        "dynamic-programming",
+        "0-1-knapsack"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS211_2024_JUN_SET1_Q4A": "UNIQUE"
+      }
+    },
+    "MCS211_NAIVE_STRING_MATCH": {
+      "title": "Naive String Matching Algorithm",
+      "unit": "B3_U3",
+      "tags": [
+        "string-matching",
+        "naive"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS211_2021_DEC_SET1_Q2A": "SIMILAR",
+        "MCA_MCS211_2024_JUN_SET1_Q1H": "SIMILAR"
+      }
+    },
+    "MCS211_RABIN_KARP": {
+      "title": "Rabin-Karp String Matching & Rolling Hash",
+      "unit": "B3_U3",
+      "tags": [
+        "string-matching",
+        "rabin-karp",
+        "rolling-hash"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS211_2022_JUN_SET1_Q4A": "SIMILAR",
+        "MCA_MCS211_2023_JUN_SET1_Q4C": "SIMILAR",
+        "MCA_MCS211_2026_JUN_SET1_Q5A": "SIMILAR"
+      }
+    },
+    "MCS211_KMP_STRING": {
+      "title": "Knuth-Morris-Pratt (KMP) & LPS Array",
+      "unit": "B3_U3",
+      "tags": [
+        "string-matching",
+        "kmp",
+        "lps"
+      ],
+      "difficulty": "HARD",
+      "questions": {
+        "MCA_MCS211_2022_DEC_SET1_Q5B": "SIMILAR",
+        "MCA_MCS211_2023_DEC_SET1_Q4B": "SIMILAR"
+      }
+    },
+    "MCS211_COMPLEXITY_CLASSES": {
+      "title": "P, NP, NP-Complete & NP-Hard Classes",
+      "unit": "B4_U1",
+      "tags": [
+        "complexity-classes",
+        "p-vs-np",
+        "np-complete",
+        "non-deterministic"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS211_2021_DEC_SET1_Q4B": "SIMILAR",
+        "MCA_MCS211_2022_JUN_SET1_Q5A": "SIMILAR",
+        "MCA_MCS211_2023_DEC_SET1_Q1G": "SIMILAR",
+        "MCA_MCS211_2023_DEC_SET1_Q5": "SIMILAR",
+        "MCA_MCS211_2023_JUN_SET1_Q1G": "SIMILAR",
+        "MCA_MCS211_2023_JUN_SET1_Q5": "SIMILAR",
+        "MCA_MCS211_2024_JUN_SET1_Q1E": "SIMILAR",
+        "MCA_MCS211_2025_DEC_SET1_Q5A": "SIMILAR",
+        "MCA_MCS211_2025_JUN_SET1_Q1D": "EXACT",
+        "MCA_MCS211_2025_JUN_SET1_Q5A": "SIMILAR",
+        "MCA_MCS211_2026_JUN_SET1_Q1D": "EXACT"
+      }
+    },
+    "MCS211_SAT_COOK_LEVIN": {
+      "title": "Boolean Satisfiability (SAT) & Cook-Levin Theorem",
+      "unit": "B4_U2",
+      "tags": [
+        "sat",
+        "cook-levin",
+        "np-complete"
+      ],
+      "difficulty": "HARD",
+      "questions": {
+        "MCA_MCS211_2022_DEC_SET1_Q2A": "SIMILAR",
+        "MCA_MCS211_2025_DEC_SET1_Q1G": "SIMILAR"
+      }
+    },
+    "MCS211_COMBINATORIAL_NP": {
+      "title": "Combinatorial, TSP, Graph Coloring & Vertex Cover",
+      "unit": "B4_U2",
+      "tags": [
+        "combinatorial",
+        "tsp",
+        "graph-coloring",
+        "vertex-cover"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS211_2021_DEC_SET1_Q1C": "SIMILAR",
+        "MCA_MCS211_2022_JUN_SET1_Q4C": "SIMILAR",
+        "MCA_MCS211_2026_JUN_SET1_Q1G": "SIMILAR"
+      }
+    },
+    "MCS211_INTRACTABILITY_HANDLING": {
+      "title": "Subset Sum State Space Tree, Backtracking, Branch & Bound, Approximation",
+      "unit": "B4_U3",
+      "tags": [
+        "backtracking",
+        "branch-and-bound",
+        "approximation",
+        "subset-sum"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS211_2023_JUN_SET1_Q1H": "SIMILAR",
+        "MCA_MCS211_2025_DEC_SET1_Q5B": "SIMILAR"
+      }
+    }
+  }
+}

@@ -15,6 +15,18 @@ function enrichVariant(variant: ResourceVariant | null): ResourceVariant | null 
 	};
 }
 
+function enrichVariants(
+	variants: Partial<Record<LanguageCode, ResourceVariant>>
+): Partial<Record<LanguageCode, ResourceVariant>> {
+	const result: Partial<Record<LanguageCode, ResourceVariant>> = {};
+	for (const [lang, variant] of Object.entries(variants)) {
+		if (!variant) continue;
+		const enriched = enrichVariant(variant);
+		if (enriched) result[lang as LanguageCode] = enriched;
+	}
+	return result;
+}
+
 export class CatalogService {
 	async getPrograms(role?: string) {
 		const showAll = role ? adminControlPlane.canViewDrafts(role) : false;
@@ -62,8 +74,9 @@ export class CatalogService {
 				id: m.id,
 				title: m.title,
 				groupName: m.groupName,
+				isBlockBundle: m.isBlockBundle,
 				preferredVariant: enrichVariant(m.getVariant(preferredLang)),
-				variants: m.variants,
+				variants: enrichVariants(m.variants),
 				availableLanguages: m.listLanguages()
 			})),
 			papers: papers.map((p) => ({
@@ -72,7 +85,7 @@ export class CatalogService {
 				session: p.session,
 				previewPath: p.previewPath,
 				preferredVariant: enrichVariant(p.resource.getVariant(preferredLang)),
-				variants: p.resource.variants,
+				variants: enrichVariants(p.resource.variants),
 				availableLanguages: p.resource.listLanguages()
 			}))
 		};

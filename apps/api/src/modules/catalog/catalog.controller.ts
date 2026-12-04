@@ -3,6 +3,7 @@ import { asyncHandler } from "../../shared/middleware/async-handler.js";
 import { catalogRepository } from "./catalog.repository.js";
 import { catalogService } from "./catalog.service.js";
 import { htmlPaperService } from "./html-paper.service.js";
+import { qbankConceptService } from "./qbank-concept.service.js";
 
 export const listPrograms = asyncHandler(async (req, res) => {
 	const items = await catalogService.getPrograms(req.user?.role);
@@ -42,7 +43,25 @@ export const getSubjectHtmlPapers = asyncHandler(async (req, res) => {
 
 export const streamHtmlPaper = asyncHandler(async (req, res) => {
 	const src = typeof req.query.src === "string" ? req.query.src : "";
-	const html = await htmlPaperService.loadHtmlContent(src);
+	const lang = typeof req.query.lang === "string" ? req.query.lang : "en";
+	const html = await htmlPaperService.loadHtmlContent(src, lang);
 	res.setHeader("Content-Type", "text/html; charset=utf-8");
 	res.send(html);
+});
+
+export const getSubjectQBank = asyncHandler(async (req, res) => {
+	const subjectCode = String(req.params.subjectCode);
+	const lang = typeof req.query.lang === "string" ? req.query.lang : "en";
+	const data = qbankConceptService.getSubjectQBank(subjectCode, lang);
+	res.json(data);
+});
+
+export const getSubjectQBankAnswer = asyncHandler(async (req, res) => {
+	const subjectCode = String(req.params.subjectCode);
+	const conceptId = String(req.params.conceptId);
+	const questionCode = typeof req.query.q === "string" ? req.query.q : "";
+	const lang = typeof req.query.lang === "string" ? req.query.lang : "en";
+	const mode = req.query.mode === "simple" ? "simple" : "exam";
+	const sections = qbankConceptService.getConceptAnswer(subjectCode, conceptId, questionCode, lang, mode);
+	res.json({ sections });
 });

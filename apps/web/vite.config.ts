@@ -10,7 +10,7 @@ export default defineConfig(({ mode }) => {
 			__IS_MOBILE_TARGET__: JSON.stringify(isMobile)
 		},
 		build: {
-			outDir: isMobile ? path.resolve(__dirname, "../mobile/www") : "dist",
+			outDir: isMobile ? path.resolve(import.meta.dirname, "../mobile/www") : "dist",
 			emptyOutDir: true,
 			minify: "esbuild",
 			cssMinify: true

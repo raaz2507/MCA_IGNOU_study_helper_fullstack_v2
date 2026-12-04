@@ -1,10 +1,10 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
-import type { LanguageCode } from "@gyanpath/shared";
 import { Badge, Card } from "@gyanpath/shared/ui";
 import { studyDataService, type HtmlPaperItem, type LectureItem, type SubjectResourcesData } from "../../core/study-data.service.js";
 import { PdfResourceCard } from "./PdfResourceCard.js";
 import { StudyMaterialSection } from "./StudyMaterialSection.js";
+import { VideoLectureWorkspace } from "../../components/VideoLecturePlayer.js";
 
 type SubjectTab = "materials" | "papers-pdf" | "papers-html" | "lectures";
 
@@ -25,7 +25,6 @@ export function SubjectResourcesPage() {
 	const [selectedSectionId, setSelectedSectionId] = useState<string>("");
 	const [htmlFrameHeight, setHtmlFrameHeight] = useState<number>(840);
 	const htmlFrameRef = useRef<HTMLIFrameElement | null>(null);
-	const [lang, setLang] = useState<LanguageCode>("en");
 	const [activeTab, setActiveTab] = useState<SubjectTab>(() =>
 		resolveInitialTab(searchParams.get("tab"), searchParams.get("mode"))
 	);
@@ -37,14 +36,14 @@ export function SubjectResourcesPage() {
 
 	useEffect(() => {
 		if (!subjectId) return;
-		studyDataService.getSubjectResources(subjectId, lang).then(setData).catch(() => setData(null));
+		studyDataService.getSubjectResources(subjectId, "en").then(setData).catch(() => setData(null));
 		studyDataService.getLectures(subjectId).then(setLectures).catch(() => setLectures([]));
 		studyDataService.getSubjectHtmlPapers(subjectId).then((list) => {
 			setHtmlPapers(list);
 			setSelectedHtmlPath(list[0]?.path ?? "");
 			setSelectedSectionId(list[0]?.sections[0]?.id ?? "");
 		});
-	}, [subjectId, lang]);
+	}, [subjectId]);
 
 	if (!data) return <Card title="Loading subject...">Fetching resources...</Card>;
 
@@ -56,25 +55,16 @@ export function SubjectResourcesPage() {
 
 	return (
 		<>
-			<Card title={`${data.subject.code} — ${data.subject.title}`}>
-				<div className="gp-between">
-					<div className="gp-row">
-						<Link to="/resources" className="gp-btn">← Back to Resources</Link>
-						<Link to={`/question-bank?subjectId=${data.subject.id}`} className="gp-btn gp-btn--primary">
-							🧠 Open Question Bank →
-						</Link>
-					</div>
-					<div className="gp-row">
-						<span>Language:</span>
-						<select className="gp-select" value={lang} onChange={(e) => setLang(e.target.value as LanguageCode)}>
-							<option value="en">English</option>
-							<option value="hi">Hindi</option>
-						</select>
-					</div>
-				</div>
-			</Card>
+			<nav className="gp-breadcrumb" aria-label="Breadcrumb">
+				<Link to="/resources" className="gp-breadcrumb__link">
+					Resources
+				</Link>
+				<span className="gp-breadcrumb__sep" aria-hidden="true">/</span>
+				<span className="gp-badge gp-badge--primary">{data.subject.code}</span>
+				<span className="gp-breadcrumb__current">{data.subject.title}</span>
+			</nav>
 
-			<div className="gp-seg-group" role="tablist" aria-label="Subject resource sections">
+			<div className="gp-seg-group gp-seg-group--full" role="tablist" aria-label="Subject resource sections">
 				<button
 					type="button"
 					role="tab"
@@ -111,6 +101,10 @@ export function SubjectResourcesPage() {
 				>
 					▶ Video Lectures ({lectures.length})
 				</button>
+
+				<Link to={`/question-bank?subjectId=${data.subject.id}`} className="gp-btn gp-btn--primary gp-seg-group__cta">
+					🧠 Question Bank
+				</Link>
 			</div>
 
 			{activeTab === "materials" && <StudyMaterialSection groupedMaterials={groupedMaterials} />}
@@ -220,30 +214,7 @@ export function SubjectResourcesPage() {
 			)}
 
 			{activeTab === "lectures" && (
-				<div className="gp-grid-cards">
-					{lectures.length === 0 ? (
-						<Card title="Video Lectures">
-							<p className="gp-muted">No video lectures added for this subject yet.</p>
-						</Card>
-					) : (
-						lectures.map((lec) => (
-							<Card key={lec.id} title={lec.title}>
-								<div className="gp-stack">
-									<div className="gp-row">
-										{lec.unit && <Badge>{lec.unit}</Badge>}
-										<Badge tone="primary">{lec.language.toUpperCase()}</Badge>
-									</div>
-									{lec.teacher && <p className="gp-muted">{lec.teacher}</p>}
-									<div>
-										<a href={lec.url} target="_blank" rel="noreferrer" className="gp-btn gp-btn--primary">
-											Watch Video
-										</a>
-									</div>
-								</div>
-							</Card>
-						))
-					)}
-				</div>
+				<VideoLectureWorkspace lectures={lectures} onLecturesChange={setLectures} />
 			)}
 		</>
 	);

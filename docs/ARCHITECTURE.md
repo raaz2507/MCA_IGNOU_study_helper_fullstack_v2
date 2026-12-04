@@ -28,87 +28,90 @@
 
 ---
 
-## 3. UML Class Diagram (4-Pillar + Orchestrator + Question Bank)
+## 3. UML Class Diagram (Actual Codebase — 4-Pillar + Orchestrator + Question Bank)
 
 ```mermaid
 classDiagram
-    class ResourceLoader {
-        <<Unified Storage Engine>>
-        -StorageAdapter localAdapter
-        -GitHubPdfAdapter githubAdapter
-        +loadStudyMaterial(subjectId, lang) MultiLangResource
-        +loadPaperPdfStream(paperId) PdfStream
-        +loadQuestionBundle(subjectId) QuestionBundle
+    class StudyWorkspaceOrchestrator {
+        <<apps/api/src/core/workspace-orchestrator.ts>>
+        +getDashboardView(userId) DashboardViewModel
+        +getSubjectWorkspace(subjectId, userId) SubjectViewModel
     }
 
-    class MultiLangResource {
+    class ResourceLoader {
+        <<apps/api/src/core/resource-loader.ts>>
+        +loadStudyMaterialsBySubject(subjectId, onlyPublished) MultiLangResourceWrapper[]
+        +loadPapersBySubject(subjectId, onlyPublished) PaperViewModel[]
+    }
+
+    class MultiLangResourceWrapper {
         +String id
         +String title
-        +Map~String, ResourceVariant~ variants
+        +String groupName
+        +Partial~Record~ variants
         +getVariant(preferredLang) ResourceVariant
-        +listLanguages() String[]
+        +listLanguages() LanguageCode[]
     }
 
     class QuestionBankEngine {
-        <<Redesigned Q-Bank>>
-        +getCanonicalQuestions(subjectId, filters) CanonicalQuestion[]
-        +getByTag(tagSlug) CanonicalQuestion[]
-        +getRepeatedQuestions(minCount) CanonicalQuestion[]
-        +buildSyncManifest(lastVersion) SyncManifest
+        <<apps/api/src/modules/questions/questions.service.ts>>
+        +getSubjectQuestions(filters, userId, role) CanonicalQuestion[]
+        +getQuestionById(questionId) CanonicalQuestion
     }
 
     class UserContextManager {
-        <<User & Learning State>>
-        +String userId
-        +UserRole role
-        +String selectedProgramId
-        +String preferredLang
-        +getProgressMap(subjectId) Map
-        +updateProgress(questionId, state) void
+        <<apps/api/src/core/user-context.manager.ts>>
+        +getContext(userId) UserContext
+        +getProgressMap(userId) Map
     }
 
     class AdminControlPlane {
-        <<Policies & Feature Flags>>
-        +isProgramVisible(programId) bool
-        +isSubjectPublished(subjectId) bool
+        <<apps/api/src/core/admin-control-plane.ts>>
         +getFeatureFlags() FeatureFlags
-        +getEnabledLanguages() String[]
+        +canViewDrafts(role) boolean
     }
 
-    class StudyWorkspaceOrchestrator {
-        <<Middle Connecting System>>
-        -ResourceLoader resources
-        -QuestionBankEngine qbank
-        -UserContextManager users
-        -AdminControlPlane admin
-        +getStudentDashboard(userId) DashboardViewModel
-        +getSubjectWorkspace(userId, subjectId) SubjectViewModel
-        +getQuestionBankView(userId, subjectId, filters) QBankViewModel
+    class AdminSystemService {
+        <<apps/api/src/modules/admin/system/system.service.ts>>
+        +getOverview() OverviewCounts
+        +getPageTraffic() TrafficSummary
+        +listAuditLogs(limit) AuditLog[]
+        +exportJsonBackup(actorId) JsonBackup
+        +getAcademicSummaryReport(actorId) AcademicReport
     }
 
-    StudyWorkspaceOrchestrator --> ResourceLoader : loads materials & PDFs
-    StudyWorkspaceOrchestrator --> QuestionBankEngine : loads canonical Q&A
-    StudyWorkspaceOrchestrator --> UserContextManager : links user state & progress
-    StudyWorkspaceOrchestrator --> AdminControlPlane : enforces visibility & flags
-    ResourceLoader --> MultiLangResource : returns
+    StudyWorkspaceOrchestrator --> ResourceLoader : loads materials & papers
+    StudyWorkspaceOrchestrator --> UserContextManager : resolves user context
+    StudyWorkspaceOrchestrator --> AdminControlPlane : checks draft visibility & flags
+    QuestionBankEngine --> UserContextManager : attaches question progress
+    QuestionBankEngine --> AdminControlPlane : checks draft visibility
+    ResourceLoader --> MultiLangResourceWrapper : returns
 ```
 
 ---
 
-## 4. Database ER Diagram (V2 — Canonical Question Bank सहित)
+## 4. Database ER Diagram (Actual SQLite Schema — 24 Tables)
 
 ```mermaid
 erDiagram
     PROGRAM ||--o{ SEMESTER : contains
     PROGRAM ||--o{ SUBJECT : offers
+    PROGRAM ||--o{ USER : "selectedProgramId"
     USER ||--o{ SESSION : has
     USER ||--o{ PROGRESS : tracks
+    USER ||--o{ CONCEPT_PROGRESS : tracks
+    USER ||--o{ LECTURE_RATING : rates
     USER ||--o{ AUDIT_LOG : creates
+    USER ||--o{ ANALYTICS_VISIT : logs
+    USER ||--o{ FEEDBACK : submits
 
     SUBJECT ||--o{ STUDY_MATERIAL : has
     STUDY_MATERIAL ||--o{ MATERIAL_VARIANT : "has_lang (en, hi...)"
     SUBJECT ||--o{ PAPER : has
+    PAPER ||--o{ PAPER_VARIANT : "has_lang (en, hi...)"
     SUBJECT ||--o{ LECTURE : has
+    LECTURE ||--o{ LECTURE_RATING : receives
+    SUBJECT ||--o{ CONCEPT_PROGRESS : "subjectCode FK"
 
     SUBJECT ||--o{ QUESTION : contains
     QUESTION ||--o{ QUESTION_APPEARANCE : "appeared_in (no duplicates)"
@@ -122,7 +125,7 @@ erDiagram
 
 ## 5. Data Flow Diagrams (DFD)
 
-### DFD Level 1 — Web & API Request Flow (Orchestrator के साथ)
+### DFD Level 1 — Web & API Request Flow (Actual Implementation)
 
 ```mermaid
 flowchart LR
@@ -130,24 +133,25 @@ flowchart LR
     Editor["Editor (Web Only)"]
     Admin["Admin (Web Only)"]
 
-    subgraph Frontend["apps/web (3 Surfaces + Shared Core)"]
-        S_UI["Student Surface (Minified)"]
-        E_UI["Editor Surface (Minified)"]
-        A_UI["Admin Surface (Minified)"]
+    subgraph Frontend["apps/web (3 Surfaces + Shared Packages)"]
+        S_UI["Student Surface + HandwrittenSheet + Rough.js + Chart.js"]
+        E_UI["Editor Surface"]
+        A_UI["Admin Surface"]
     end
 
-    subgraph Backend["apps/api (4-Pillar + Orchestrator)"]
+    subgraph Backend["apps/api (Express 5 + Drizzle ORM)"]
         AuthMW["Auth & RBAC Middleware"]
         Orch["StudyWorkspaceOrchestrator"]
         Loader["ResourceLoader"]
-        QEngine["QuestionBankEngine"]
-        AdminMod["Admin Domain Services"]
+        QEngine["QuestionBankEngine & QBank JSON"]
+        PdfProxy["PDF Stream Proxy (/api/pdf/stream)"]
+        AdminMod["Admin & System Services"]
     end
 
     subgraph Data["Data & External Storage"]
-        DB[("SQLite / Drizzle DB")]
-        GitHub["GitHub Repo (PDFs & Content)"]
-        LocalFS[("Local Cache / Uploads")]
+        DB[("SQLite via @libsql/client")]
+        GitHub["GitHub Repo (PDFs)"]
+        QJson[("apps/api/content/qbank JSON")]
     end
 
     Student --> S_UI
@@ -159,31 +163,34 @@ flowchart LR
     A_UI -->|"Typed ApiClient (JSON)"| AuthMW
 
     AuthMW --> Orch
+    AuthMW --> QEngine
+    AuthMW --> PdfProxy
     AuthMW --> AdminMod
 
     Orch --> Loader
-    Orch --> QEngine
-    Orch <-->|"User Context & Progress"| DB
-    QEngine <-->|"Canonical Questions & Tags"| DB
-    Loader <-->|"Metadata"| DB
-    Loader <-->|"Stream PDFs"| GitHub
-    Loader <-->|"Preview Cache"| LocalFS
-    AdminMod <-->|"Users, Policies, Backup"| DB
+    Orch <-->|"User Context & Catalog"| DB
+    Loader <-->|"Materials & Papers"| DB
+    QEngine <-->|"Canonical Q&A"| DB
+    QEngine <-->|"Syllabus Q-Bank"| QJson
+    PdfProxy <-->|"Allowlisted Stream"| GitHub
+    AdminMod <-->|"Users, Flags, Analytics, Reports"| DB
 ```
 
-### DFD Level 1B — Android Hybrid Offline Sync & GitHub PDF Flow
+### DFD Level 1B — Android & Web Offline Cache Flow (Actual Implementation)
 
 ```mermaid
 flowchart TD
-    App["Android App (apps/mobile/www - Minified Student UI)"]
-    LocalStore[("On-Device Storage (Catalog + Q-Bank Cache)")]
-    API["Backend API (/api/sync/manifest & /api/pdf-proxy)"]
+    App["Web / Android App (apps/mobile/www)"]
+    LocalStore[("LocalStorage (gyanpath_v2_offline_bundle + Q-Bank + Progress)")]
+    PdfCache[("Browser Cache API (gp-pdf-cache-v1)")]
+    API["Backend API (/api/sync/manifest, /api/sync/bundle, /api/pdf/stream)"]
     GitHub["GitHub Repository (PDF Files)"]
 
-    App -->|"1. First Launch / Version Check"| API
-    API -->|"2. Delta JSON (Changed Subjects & Q-Bank only)"| LocalStore
-    App <-->|"3. Instant Offline Read (Subjects, Q&A, Tags)"| LocalStore
-    App -->|"4. User Opens PDF"| API
-    API -->|"5. Fetch / Stream PDF"| GitHub
-    API -->|"6. Stream PDF Bytes"| App
+    App -->|"1. Version Check"| API
+    API -->|"2. Sync Offline Bundle (Programs, Subjects, Lectures, Q-Bank)"| LocalStore
+    App <-->|"3. Post-Sync Offline Read & Progress"| LocalStore
+    App -->|"4. First Online PDF Open"| API
+    API -->|"5. Stream PDF Bytes"| GitHub
+    API -->|"6. Cache PDF for Offline Read"| PdfCache
+    App <-->|"7. Offline PDF Fallback"| PdfCache
 ```

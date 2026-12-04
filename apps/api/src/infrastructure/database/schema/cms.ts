@@ -7,6 +7,8 @@ export const banners = sqliteTable("Banner", {
 	description: text("description").notNull(),
 	category: text("category").notNull(),
 	image: text("image"),
+	detailContent: text("detailContent"),
+	detailImage: text("detailImage"),
 	buttonText: text("buttonText"),
 	buttonUrl: text("buttonUrl"),
 	startDate: text("startDate"),

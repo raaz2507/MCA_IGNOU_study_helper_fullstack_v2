@@ -19,3 +19,12 @@ export const exportBackup = asyncHandler(async (req, res) => {
 	const backup = await adminSystemService.exportJsonBackup(req.user!.id);
 	res.json(backup);
 });
+
+export const getPageTraffic = asyncHandler(async (_req, res) => {
+	res.json(await adminSystemService.getPageTraffic());
+});
+
+export const getAcademicReport = asyncHandler(async (req, res) => {
+	const report = await adminSystemService.getAcademicSummaryReport(req.user!.id);
+	res.json(report);
+});
