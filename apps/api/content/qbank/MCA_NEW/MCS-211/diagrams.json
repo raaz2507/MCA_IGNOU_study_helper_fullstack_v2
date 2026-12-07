@@ -1274,7 +1274,7 @@
         "from": "e",
         "to": "b",
         "weight": 2,
-        "curve": -45
+        "curve": 130
       }
     ]
   },
@@ -2299,7 +2299,7 @@
         "from": "e",
         "to": "b",
         "weight": 1,
-        "curve": -45
+        "curve": 130
       }
     ]
   },

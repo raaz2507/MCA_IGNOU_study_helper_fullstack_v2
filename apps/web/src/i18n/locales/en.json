@@ -1,0 +1,104 @@
+{
+  "brand": {
+    "tagline": "Your MCA study companion"
+  },
+  "nav": {
+    "home": "Home",
+    "resources": "Resources",
+    "progress": "My Progress",
+    "backup": "Backup & Restore",
+    "about": "About",
+    "mobileProgress": "Progress",
+    "mobileBackup": "Backup",
+    "login": "Login",
+    "logout": "Logout"
+  },
+  "footer": {
+    "summary": "Question papers, practicals and study material in one place.",
+    "disclaimer": "This is an independent study helper, not an official IGNOU application.",
+    "shareTitle": "Share GyanPath",
+    "shareDesc": "Share GyanPath with fellow IGNOU MCA students.",
+    "developedByPrefix": "Developed by",
+    "developedBySuffix": ""
+  },
+  "home": {
+    "open": "Open",
+    "programmeGuide": "Programme Guide",
+    "semestersCount": "{{count}} Semesters",
+    "subjectsCount": "{{count}} Subjects"
+  },
+  "resources": {
+    "studyResources": "Study Resources",
+    "semester": "Semester",
+    "type": "Type",
+    "all": "All",
+    "theory": "Theory",
+    "practical": "Practical",
+    "project": "Project",
+    "semLabel": "Sem {{num}}"
+  },
+  "card": {
+    "questionPapers": "{{count}} Question Papers",
+    "videoLectures": "Video Lectures",
+    "videosCount": "{{count}} Videos",
+    "studyMaterial": "Study Material",
+    "blocksUnits": "{{blocks}} Blocks • {{units}} Units",
+    "pdf": "PDF",
+    "html": "HTML",
+    "qbank": "Q-Bank"
+  },
+  "subjectPage": {
+    "loadingTitle": "Loading subject...",
+    "loadingBody": "Fetching resources...",
+    "tabMaterials": "Study Material ({{count}})",
+    "tabPapersPdf": "Exam Papers PDF ({{count}})",
+    "tabPapersHtml": "Exam Papers HTML ({{count}})",
+    "tabLectures": "Video Lectures ({{count}})",
+    "questionBank": "Question Bank",
+    "fullscreen": "Fullscreen",
+    "loadingHtml": "Loading HTML paper...",
+    "fetchingHtml": "Fetching question paper...",
+    "errorHtml": "Unable to load HTML paper"
+  },
+  "pdfCard": {
+    "openReader": "Open in PDF Reader",
+    "pages": "Pages",
+    "size": "Size",
+    "pagesCount": "{{count}} Pages"
+  },
+  "about": {
+    "section1Title": "1. About GyanPath",
+    "intro": "GyanPath is a student-first IGNOU MCA / BCA study companion built to turn scattered previous-year question papers into a structured, exam-ready workspace.",
+    "feat1Title": "Canonical Question Bank:",
+    "feat1Desc": "Groups repeated PYQs into EXACT, SIMILAR, and UNIQUE patterns with side-by-side year comparison.",
+    "feat2Title": "Handwritten Answer Sheets:",
+    "feat2Desc": "Multi-page A4 notebook layout with rough.js diagrams, tables, and English/Hindi switching.",
+    "feat3Title": "Analytics, Progress & Backup:",
+    "feat3Desc": "Block/Unit marks weightage charts, personal syllabus tracking, and portable JSON Backup & Restore.",
+    "section2Title": "2. Developers",
+    "dev1Role": "Creator & Full-Stack Developer",
+    "dev1Tagline": "MCA Student · Architecture, Handwriting Engine & Q-Bank System",
+    "dev1Bio": "Focused on building clean, fast, exam-oriented study tools that feel like real IGNOU notebooks without clutter.",
+    "dev2Role": "Co-Creator & Content Architect",
+    "dev2Tagline": "Syllabus Mapping, PYQ Curation & UI Experience",
+    "dev2Bio": "Designing structured concept classification, bilingual clarity, and student-first workflows across semesters.",
+    "section3Title": "3. Feedback & Experience Rating",
+    "ratingPrompt": "How is your experience with GyanPath?",
+    "rating1": "Poor",
+    "rating2": "Fair",
+    "rating3": "Okay",
+    "rating4": "Good",
+    "rating5": "Love it",
+    "catSuggestion": "Suggestion",
+    "catBug": "Bug",
+    "catGeneral": "General",
+    "placeholder": "Share a suggestion, missing question paper, or bug report...",
+    "sending": "Sending...",
+    "submit": "Submit Feedback",
+    "minChars": "Please enter at least 3 characters.",
+    "thankYou": "Thank you! Your rating and feedback have been submitted.",
+    "submitError": "Failed to submit feedback.",
+    "disclaimerTitle": "Official Disclaimer:",
+    "disclaimerBody": "GyanPath is an independent student-helper project and is not officially affiliated with IGNOU. Please always verify final exam schedules, syllabi, and official notices at"
+  }
+}

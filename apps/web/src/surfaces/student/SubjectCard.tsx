@@ -1,4 +1,5 @@
 import type { CSSProperties, MouseEvent } from "react";
+import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import { Card } from "@gyanpath/shared/ui";
 import type { SubjectItem } from "../../core/study-data.service.js";
@@ -80,6 +81,7 @@ function groupSessionsByYear(sessions: string[]): SessionYearGroup[] {
 }
 
 export function SubjectCard({ subject, index }: SubjectCardProps) {
+	const { t } = useTranslation();
 	const isProject = subject.type === "PROJECT";
 	const isPractical = subject.type === "PRACTICAL";
 	const typeColor = isProject
@@ -87,7 +89,11 @@ export function SubjectCard({ subject, index }: SubjectCardProps) {
 		: isPractical
 			? "var(--gp-type-practical)"
 			: "var(--gp-type-theory)";
-	const typeLabel = isProject ? "Project" : isPractical ? "Practical" : "Theory";
+	const typeLabel = isProject
+		? t("resources.project")
+		: isPractical
+			? t("resources.practical")
+			: t("resources.theory");
 	const typeClass = isProject
 		? "gp-subject-card--project"
 		: isPractical
@@ -111,7 +117,7 @@ export function SubjectCard({ subject, index }: SubjectCardProps) {
 								{typeLabel}
 							</span>
 							<span className="gp-badge gp-badge--filled" style={{ "--gp-pill-color": semColor } as CSSProperties}>
-								Sem {subject.semester}
+								{t("resources.semLabel", { num: subject.semester })}
 							</span>
 						</div>
 					</div>
@@ -120,7 +126,7 @@ export function SubjectCard({ subject, index }: SubjectCardProps) {
 
 				<div className="gp-subject-card__box">
 					<div className="gp-between">
-						<strong>📝 {subject.paperCount ?? 0} Question Papers</strong>
+						<strong>📝 {t("card.questionPapers", { count: subject.paperCount ?? 0 })}</strong>
 					</div>
 					{(subject.paperSessions?.length ?? 0) > 0 && (() => {
 						const yearGroups = groupSessionsByYear(subject.paperSessions!);
@@ -151,46 +157,57 @@ export function SubjectCard({ subject, index }: SubjectCardProps) {
 					})()}
 					<div className="gp-subject-card__actions-3">
 						<Link to={`/subjects/${subject.id}?tab=papers&mode=pdf`} className="gp-btn gp-btn--pdf">
-							📄 PDF
+							📄 {t("card.pdf")}
 						</Link>
 						<Link to={`/subjects/${subject.id}?tab=papers&mode=html`} className="gp-btn gp-btn--html">
-							🌐 HTML
+							🌐 {t("card.html")}
 						</Link>
-						{subject.questionBankEnabled && (
+						{subject.questionBankEnabled ? (
 							<Link to={`/question-bank?subjectId=${subject.id}`} className="gp-btn gp-btn--qbank">
-								🧠 Q-Bank
+								🧠 {t("card.qbank")}
 							</Link>
+						) : (
+							<button
+								type="button"
+								className="gp-btn gp-btn--qbank"
+								disabled
+								aria-disabled="true"
+								title="Question Bank not available yet"
+								style={{ opacity: 0.45, cursor: "not-allowed", filter: "grayscale(0.6)" }}
+							>
+								🧠 {t("card.qbank")}
+							</button>
 						)}
 					</div>
 				</div>
 
 				<div className="gp-subject-card__box gp-subject-card__box--row gp-subject-card__box--lecture">
 					<div>
-						<strong>Video Lectures</strong>
+						<strong>{t("card.videoLectures")}</strong>
 						<p className="gp-muted" style={{ fontSize: "0.82rem", margin: 0 }}>
-							{subject.lectureCount ?? 0} Videos
+							{t("card.videosCount", { count: subject.lectureCount ?? 0 })}
 						</p>
 					</div>
 					<Link
 						to={`/subjects/${subject.id}?tab=lectures`}
 						className="gp-btn gp-btn--lecture gp-subject-card__circle-btn"
-						aria-label="Watch Video Lectures"
-						title="Watch Video Lectures"
+						aria-label={t("card.videoLectures")}
+						title={t("card.videoLectures")}
 					/>
 				</div>
 
 				<div className="gp-subject-card__box gp-subject-card__box--row gp-subject-card__box--material">
 					<div>
-						<strong>📚 Study Material</strong>
+						<strong>📚 {t("card.studyMaterial")}</strong>
 						<p className="gp-muted" style={{ fontSize: "0.82rem", margin: 0 }}>
-							{subject.blockCount ?? 0} Blocks • {subject.materialCount ?? 0} Units
+							{t("card.blocksUnits", { blocks: subject.blockCount ?? 0, units: subject.materialCount ?? 0 })}
 						</p>
 					</div>
 					<Link
 						to={`/subjects/${subject.id}?tab=materials`}
 						className="gp-btn gp-btn--primary gp-subject-card__circle-btn"
-						aria-label="Open Study Material"
-						title="Open Study Material"
+						aria-label={t("card.studyMaterial")}
+						title={t("card.studyMaterial")}
 					/>
 				</div>
 			</Card>

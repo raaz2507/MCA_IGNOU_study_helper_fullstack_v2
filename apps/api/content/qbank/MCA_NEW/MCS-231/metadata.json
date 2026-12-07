@@ -1,0 +1,848 @@
+{
+  "schemaVersion": 3,
+  "programCode": "MCA_NEW",
+  "subjectCode": "MCS-231",
+  "paperDefaults": {
+    "programTitle": "MASTER OF COMPUTER APPLICATIONS (MCA-NEW)",
+    "subjectLine": "MCS-231 : MOBILE COMPUTING",
+    "time": "3 Hours",
+    "maxMarks": 100,
+    "note": "Question No. 1 is compulsory and carries 40 marks. Attempt any three questions from the rest."
+  },
+  "papers": [
+    {
+      "id": "mcs231_2022_dec",
+      "year": 2022,
+      "session": "Dec, 2022",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCS231_2022_DEC_SET1_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCS231_2022_DEC_SET1_Q1B"
+        },
+        {
+          "qNum": "1c",
+          "questionCode": "MCA_MCS231_2022_DEC_SET1_Q1C"
+        },
+        {
+          "qNum": "1d",
+          "questionCode": "MCA_MCS231_2022_DEC_SET1_Q1D"
+        },
+        {
+          "qNum": "2a",
+          "questionCode": "MCA_MCS231_2022_DEC_SET1_Q2A"
+        },
+        {
+          "qNum": "2b",
+          "questionCode": "MCA_MCS231_2022_DEC_SET1_Q2B"
+        },
+        {
+          "qNum": "3a",
+          "questionCode": "MCA_MCS231_2022_DEC_SET1_Q3A"
+        },
+        {
+          "qNum": "3b",
+          "questionCode": "MCA_MCS231_2022_DEC_SET1_Q3B"
+        },
+        {
+          "qNum": "4a",
+          "questionCode": "MCA_MCS231_2022_DEC_SET1_Q4A"
+        },
+        {
+          "qNum": "4b",
+          "questionCode": "MCA_MCS231_2022_DEC_SET1_Q4B"
+        },
+        {
+          "qNum": "5a",
+          "questionCode": "MCA_MCS231_2022_DEC_SET1_Q5A"
+        },
+        {
+          "qNum": "5b",
+          "questionCode": "MCA_MCS231_2022_DEC_SET1_Q5B"
+        }
+      ],
+      "note": "Question No. 1 is compulsory and carries 40 marks. Attempt any three questions from the rest."
+    },
+    {
+      "id": "mcs231_2023_dec",
+      "year": 2023,
+      "session": "Dec, 2023",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCS231_2023_DEC_SET1_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCS231_2023_DEC_SET1_Q1B"
+        },
+        {
+          "qNum": "1c",
+          "questionCode": "MCA_MCS231_2023_DEC_SET1_Q1C"
+        },
+        {
+          "qNum": "1d",
+          "questionCode": "MCA_MCS231_2023_DEC_SET1_Q1D"
+        },
+        {
+          "qNum": "2a",
+          "questionCode": "MCA_MCS231_2023_DEC_SET1_Q2A"
+        },
+        {
+          "qNum": "2b",
+          "questionCode": "MCA_MCS231_2023_DEC_SET1_Q2B"
+        },
+        {
+          "qNum": "3a",
+          "questionCode": "MCA_MCS231_2023_DEC_SET1_Q3A"
+        },
+        {
+          "qNum": "3b",
+          "questionCode": "MCA_MCS231_2023_DEC_SET1_Q3B"
+        },
+        {
+          "qNum": "4a",
+          "questionCode": "MCA_MCS231_2023_DEC_SET1_Q4A"
+        },
+        {
+          "qNum": "4b",
+          "questionCode": "MCA_MCS231_2023_DEC_SET1_Q4B"
+        },
+        {
+          "qNum": "5a",
+          "questionCode": "MCA_MCS231_2023_DEC_SET1_Q5A"
+        },
+        {
+          "qNum": "5b",
+          "questionCode": "MCA_MCS231_2023_DEC_SET1_Q5B"
+        }
+      ],
+      "note": "Question No. 1 is compulsory and carries 40 marks. Attempt any three questions from the rest."
+    },
+    {
+      "id": "mcs231_2023_jun",
+      "year": 2023,
+      "session": "June, 2023",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCS231_2023_JUN_SET1_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCS231_2023_JUN_SET1_Q1B"
+        },
+        {
+          "qNum": "1c",
+          "questionCode": "MCA_MCS231_2023_JUN_SET1_Q1C"
+        },
+        {
+          "qNum": "1d",
+          "questionCode": "MCA_MCS231_2023_JUN_SET1_Q1D"
+        },
+        {
+          "qNum": "2a",
+          "questionCode": "MCA_MCS231_2023_JUN_SET1_Q2A"
+        },
+        {
+          "qNum": "2b",
+          "questionCode": "MCA_MCS231_2023_JUN_SET1_Q2B"
+        },
+        {
+          "qNum": "3a",
+          "questionCode": "MCA_MCS231_2023_JUN_SET1_Q3A"
+        },
+        {
+          "qNum": "3b",
+          "questionCode": "MCA_MCS231_2023_JUN_SET1_Q3B"
+        },
+        {
+          "qNum": "4a",
+          "questionCode": "MCA_MCS231_2023_JUN_SET1_Q4A"
+        },
+        {
+          "qNum": "4b",
+          "questionCode": "MCA_MCS231_2023_JUN_SET1_Q4B"
+        },
+        {
+          "qNum": "5a",
+          "questionCode": "MCA_MCS231_2023_JUN_SET1_Q5A"
+        },
+        {
+          "qNum": "5b",
+          "questionCode": "MCA_MCS231_2023_JUN_SET1_Q5B"
+        }
+      ],
+      "note": "Question No. 1 is compulsory and carries 40 marks. Attempt any three questions from the rest."
+    },
+    {
+      "id": "mcs231_2024_dec",
+      "year": 2024,
+      "session": "Dec, 2024",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCS231_2024_DEC_SET1_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCS231_2024_DEC_SET1_Q1B"
+        },
+        {
+          "qNum": "1c",
+          "questionCode": "MCA_MCS231_2024_DEC_SET1_Q1C"
+        },
+        {
+          "qNum": "1d",
+          "questionCode": "MCA_MCS231_2024_DEC_SET1_Q1D"
+        },
+        {
+          "qNum": "2a",
+          "questionCode": "MCA_MCS231_2024_DEC_SET1_Q2A"
+        },
+        {
+          "qNum": "2b",
+          "questionCode": "MCA_MCS231_2024_DEC_SET1_Q2B"
+        },
+        {
+          "qNum": "3a",
+          "questionCode": "MCA_MCS231_2024_DEC_SET1_Q3A"
+        },
+        {
+          "qNum": "3b",
+          "questionCode": "MCA_MCS231_2024_DEC_SET1_Q3B"
+        },
+        {
+          "qNum": "4a",
+          "questionCode": "MCA_MCS231_2024_DEC_SET1_Q4A"
+        },
+        {
+          "qNum": "4b",
+          "questionCode": "MCA_MCS231_2024_DEC_SET1_Q4B"
+        },
+        {
+          "qNum": "5a",
+          "questionCode": "MCA_MCS231_2024_DEC_SET1_Q5A"
+        },
+        {
+          "qNum": "5b",
+          "questionCode": "MCA_MCS231_2024_DEC_SET1_Q5B"
+        }
+      ],
+      "note": "Question No. 1 is compulsory and carries 40 marks. Attempt any three questions from the rest."
+    },
+    {
+      "id": "mcs231_2024_jun",
+      "year": 2024,
+      "session": "June, 2024",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCS231_2024_JUN_SET1_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCS231_2024_JUN_SET1_Q1B"
+        },
+        {
+          "qNum": "1c",
+          "questionCode": "MCA_MCS231_2024_JUN_SET1_Q1C"
+        },
+        {
+          "qNum": "1d",
+          "questionCode": "MCA_MCS231_2024_JUN_SET1_Q1D"
+        },
+        {
+          "qNum": "2a",
+          "questionCode": "MCA_MCS231_2024_JUN_SET1_Q2A"
+        },
+        {
+          "qNum": "2b",
+          "questionCode": "MCA_MCS231_2024_JUN_SET1_Q2B"
+        },
+        {
+          "qNum": "3a",
+          "questionCode": "MCA_MCS231_2024_JUN_SET1_Q3A"
+        },
+        {
+          "qNum": "3b",
+          "questionCode": "MCA_MCS231_2024_JUN_SET1_Q3B"
+        },
+        {
+          "qNum": "4a",
+          "questionCode": "MCA_MCS231_2024_JUN_SET1_Q4A"
+        },
+        {
+          "qNum": "4b",
+          "questionCode": "MCA_MCS231_2024_JUN_SET1_Q4B"
+        },
+        {
+          "qNum": "5a",
+          "questionCode": "MCA_MCS231_2024_JUN_SET1_Q5A"
+        },
+        {
+          "qNum": "5b",
+          "questionCode": "MCA_MCS231_2024_JUN_SET1_Q5B"
+        }
+      ],
+      "note": "Question No. 1 is compulsory and carries 40 marks. Attempt any three questions from the rest."
+    },
+    {
+      "id": "mcs231_2025_dec",
+      "year": 2025,
+      "session": "Dec, 2025",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCS231_2025_DEC_SET1_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCS231_2025_DEC_SET1_Q1B"
+        },
+        {
+          "qNum": "1c",
+          "questionCode": "MCA_MCS231_2025_DEC_SET1_Q1C"
+        },
+        {
+          "qNum": "1d",
+          "questionCode": "MCA_MCS231_2025_DEC_SET1_Q1D"
+        },
+        {
+          "qNum": "2a",
+          "questionCode": "MCA_MCS231_2025_DEC_SET1_Q2A"
+        },
+        {
+          "qNum": "2b",
+          "questionCode": "MCA_MCS231_2025_DEC_SET1_Q2B"
+        },
+        {
+          "qNum": "3a",
+          "questionCode": "MCA_MCS231_2025_DEC_SET1_Q3A"
+        },
+        {
+          "qNum": "3b",
+          "questionCode": "MCA_MCS231_2025_DEC_SET1_Q3B"
+        },
+        {
+          "qNum": "4a",
+          "questionCode": "MCA_MCS231_2025_DEC_SET1_Q4A"
+        },
+        {
+          "qNum": "4b",
+          "questionCode": "MCA_MCS231_2025_DEC_SET1_Q4B"
+        },
+        {
+          "qNum": "5a",
+          "questionCode": "MCA_MCS231_2025_DEC_SET1_Q5A"
+        },
+        {
+          "qNum": "5b",
+          "questionCode": "MCA_MCS231_2025_DEC_SET1_Q5B"
+        }
+      ],
+      "note": "Question No. 1 is compulsory and carries 40 marks. Attempt any three questions from the rest."
+    },
+    {
+      "id": "mcs231_2025_jun",
+      "year": 2025,
+      "session": "June, 2025",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCS231_2025_JUN_SET1_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCS231_2025_JUN_SET1_Q1B"
+        },
+        {
+          "qNum": "1c",
+          "questionCode": "MCA_MCS231_2025_JUN_SET1_Q1C"
+        },
+        {
+          "qNum": "1d",
+          "questionCode": "MCA_MCS231_2025_JUN_SET1_Q1D"
+        },
+        {
+          "qNum": "2a",
+          "questionCode": "MCA_MCS231_2025_JUN_SET1_Q2A"
+        },
+        {
+          "qNum": "2b",
+          "questionCode": "MCA_MCS231_2025_JUN_SET1_Q2B"
+        },
+        {
+          "qNum": "3a",
+          "questionCode": "MCA_MCS231_2025_JUN_SET1_Q3A"
+        },
+        {
+          "qNum": "3b",
+          "questionCode": "MCA_MCS231_2025_JUN_SET1_Q3B"
+        },
+        {
+          "qNum": "4a",
+          "questionCode": "MCA_MCS231_2025_JUN_SET1_Q4A"
+        },
+        {
+          "qNum": "4b",
+          "questionCode": "MCA_MCS231_2025_JUN_SET1_Q4B"
+        },
+        {
+          "qNum": "5a",
+          "questionCode": "MCA_MCS231_2025_JUN_SET1_Q5A"
+        },
+        {
+          "qNum": "5b",
+          "questionCode": "MCA_MCS231_2025_JUN_SET1_Q5B"
+        }
+      ],
+      "note": "Question No. 1 is compulsory and carries 40 marks. Attempt any three questions from the rest."
+    },
+    {
+      "id": "mcs231_2026_jun",
+      "year": 2026,
+      "session": "June, 2026",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCS231_2026_JUN_SET1_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCS231_2026_JUN_SET1_Q1B"
+        },
+        {
+          "qNum": "1c",
+          "questionCode": "MCA_MCS231_2026_JUN_SET1_Q1C"
+        },
+        {
+          "qNum": "1d",
+          "questionCode": "MCA_MCS231_2026_JUN_SET1_Q1D"
+        },
+        {
+          "qNum": "2a",
+          "questionCode": "MCA_MCS231_2026_JUN_SET1_Q2A"
+        },
+        {
+          "qNum": "2b",
+          "questionCode": "MCA_MCS231_2026_JUN_SET1_Q2B"
+        },
+        {
+          "qNum": "3a",
+          "questionCode": "MCA_MCS231_2026_JUN_SET1_Q3A"
+        },
+        {
+          "qNum": "3b",
+          "questionCode": "MCA_MCS231_2026_JUN_SET1_Q3B"
+        },
+        {
+          "qNum": "4a",
+          "questionCode": "MCA_MCS231_2026_JUN_SET1_Q4A"
+        },
+        {
+          "qNum": "4b",
+          "questionCode": "MCA_MCS231_2026_JUN_SET1_Q4B"
+        },
+        {
+          "qNum": "5a",
+          "questionCode": "MCA_MCS231_2026_JUN_SET1_Q5A"
+        },
+        {
+          "qNum": "5b",
+          "questionCode": "MCA_MCS231_2026_JUN_SET1_Q5B"
+        }
+      ],
+      "note": "(i) Question No. 1 is compulsory and carries 40 marks. (ii) Attempt any three questions from the rest."
+    }
+  ],
+  "questions": {
+    "MCA_MCS231_2022_DEC_SET1_Q1A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2022_DEC_SET1_Q1B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2022_DEC_SET1_Q1C": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2022_DEC_SET1_Q1D": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2022_DEC_SET1_Q2A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2022_DEC_SET1_Q2B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2022_DEC_SET1_Q3A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2022_DEC_SET1_Q3B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2022_DEC_SET1_Q4A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2022_DEC_SET1_Q4B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2022_DEC_SET1_Q5A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2022_DEC_SET1_Q5B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2023_DEC_SET1_Q1A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2023_DEC_SET1_Q1B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2023_DEC_SET1_Q1C": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2023_DEC_SET1_Q1D": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2023_DEC_SET1_Q2A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2023_DEC_SET1_Q2B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2023_DEC_SET1_Q3A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2023_DEC_SET1_Q3B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2023_DEC_SET1_Q4A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2023_DEC_SET1_Q4B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2023_DEC_SET1_Q5A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2023_DEC_SET1_Q5B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2023_JUN_SET1_Q1A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2023_JUN_SET1_Q1B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2023_JUN_SET1_Q1C": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2023_JUN_SET1_Q1D": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2023_JUN_SET1_Q2A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2023_JUN_SET1_Q2B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2023_JUN_SET1_Q3A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2023_JUN_SET1_Q3B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2023_JUN_SET1_Q4A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2023_JUN_SET1_Q4B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2023_JUN_SET1_Q5A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2023_JUN_SET1_Q5B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2024_DEC_SET1_Q1A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2024_DEC_SET1_Q1B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2024_DEC_SET1_Q1C": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2024_DEC_SET1_Q1D": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2024_DEC_SET1_Q2A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2024_DEC_SET1_Q2B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2024_DEC_SET1_Q3A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2024_DEC_SET1_Q3B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2024_DEC_SET1_Q4A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2024_DEC_SET1_Q4B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2024_DEC_SET1_Q5A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2024_DEC_SET1_Q5B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2024_JUN_SET1_Q1A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2024_JUN_SET1_Q1B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2024_JUN_SET1_Q1C": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2024_JUN_SET1_Q1D": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2024_JUN_SET1_Q2A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2024_JUN_SET1_Q2B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2024_JUN_SET1_Q3A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2024_JUN_SET1_Q3B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2024_JUN_SET1_Q4A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2024_JUN_SET1_Q4B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2024_JUN_SET1_Q5A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2024_JUN_SET1_Q5B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2025_DEC_SET1_Q1A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2025_DEC_SET1_Q1B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2025_DEC_SET1_Q1C": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2025_DEC_SET1_Q1D": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2025_DEC_SET1_Q2A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2025_DEC_SET1_Q2B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2025_DEC_SET1_Q3A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2025_DEC_SET1_Q3B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2025_DEC_SET1_Q4A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2025_DEC_SET1_Q4B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2025_DEC_SET1_Q5A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2025_DEC_SET1_Q5B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2025_JUN_SET1_Q1A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2025_JUN_SET1_Q1B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2025_JUN_SET1_Q1C": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2025_JUN_SET1_Q1D": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2025_JUN_SET1_Q2A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2025_JUN_SET1_Q2B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2025_JUN_SET1_Q3A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2025_JUN_SET1_Q3B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2025_JUN_SET1_Q4A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2025_JUN_SET1_Q4B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2025_JUN_SET1_Q5A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2025_JUN_SET1_Q5B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2026_JUN_SET1_Q1A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2026_JUN_SET1_Q1B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2026_JUN_SET1_Q1C": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2026_JUN_SET1_Q1D": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2026_JUN_SET1_Q2A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2026_JUN_SET1_Q2B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2026_JUN_SET1_Q3A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2026_JUN_SET1_Q3B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2026_JUN_SET1_Q4A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2026_JUN_SET1_Q4B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2026_JUN_SET1_Q5A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS231_2026_JUN_SET1_Q5B": {
+      "marks": 10,
+      "marksLabel": "10"
+    }
+  }
+}

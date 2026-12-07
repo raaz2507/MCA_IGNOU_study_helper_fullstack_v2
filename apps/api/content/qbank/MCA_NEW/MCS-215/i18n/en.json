@@ -1,0 +1,308 @@
+{
+  "MCA_MCS215_2021_DEC_SET1_Q1": {
+    "question": "Explain the following in brief :"
+  },
+  "MCA_MCS215_2021_DEC_SET1_Q1A": {
+    "question": "The concept and need for cyber security"
+  },
+  "MCA_MCS215_2021_DEC_SET1_Q1B": {
+    "question": "Types of conventional ciphers"
+  },
+  "MCA_MCS215_2021_DEC_SET1_Q1C": {
+    "question": "Filtering devices and rating systems"
+  },
+  "MCA_MCS215_2021_DEC_SET1_Q1D": {
+    "question": "Difference between cyber crimes and traditional crimes"
+  },
+  "MCA_MCS215_2021_DEC_SET1_Q2": {
+    "question": "Discuss the core elements of data security."
+  },
+  "MCA_MCS215_2021_DEC_SET1_Q3": {
+    "question": "Critically examine the copyright issues in digital medium."
+  },
+  "MCA_MCS215_2021_DEC_SET1_Q4": {
+    "question": "Discuss the law in United States for regulation of cyberspace."
+  },
+  "MCA_MCS215_2021_DEC_SET1_Q5": {
+    "question": "What is meant by Cryptography ? Discuss RSA algorithm."
+  },
+  "MCA_MCS215_2022_DEC_SET1_Q1": {
+    "question": "Explain the following in brief :"
+  },
+  "MCA_MCS215_2022_DEC_SET1_Q1A": {
+    "question": "Data Management"
+  },
+  "MCA_MCS215_2022_DEC_SET1_Q1B": {
+    "question": "Copyright and Related Rights"
+  },
+  "MCA_MCS215_2022_DEC_SET1_Q1C": {
+    "question": "Advantages of Public Key Cryptography"
+  },
+  "MCA_MCS215_2022_DEC_SET1_Q1D": {
+    "question": "Need for Regulation of Cyberspace"
+  },
+  "MCA_MCS215_2022_DEC_SET1_Q2": {
+    "question": "Discuss security issues in Cyberspace."
+  },
+  "MCA_MCS215_2022_DEC_SET1_Q3": {
+    "question": "Write a note on Cyber Forensics."
+  },
+  "MCA_MCS215_2022_DEC_SET1_Q4": {
+    "question": "Give an overview of Cyberspace regulation in India."
+  },
+  "MCA_MCS215_2022_DEC_SET1_Q5": {
+    "question": "Discuss the six principles of Security Management."
+  },
+  "MCA_MCS215_2022_JUN_SET1_Q1": {
+    "question": "Explain the following in brief :"
+  },
+  "MCA_MCS215_2022_JUN_SET1_Q1A": {
+    "question": "Digital Signature"
+  },
+  "MCA_MCS215_2022_JUN_SET1_Q1B": {
+    "question": "Pros and Cons of Digital Security"
+  },
+  "MCA_MCS215_2022_JUN_SET1_Q1C": {
+    "question": "Cyber Security Threats"
+  },
+  "MCA_MCS215_2022_JUN_SET1_Q1D": {
+    "question": "UNCITRAL Model Law"
+  },
+  "MCA_MCS215_2022_JUN_SET1_Q2": {
+    "question": "Discuss the issues arising due to Linking, Inlining and Framing."
+  },
+  "MCA_MCS215_2022_JUN_SET1_Q3": {
+    "question": "Discuss the conditions under which a person is liable to pay damages for violating the provisions of the Information Technology Act, 2000."
+  },
+  "MCA_MCS215_2022_JUN_SET1_Q4": {
+    "question": "‘‘Authentication is one of the most important of all information security objectives.’’ Critically examine the statement."
+  },
+  "MCA_MCS215_2022_JUN_SET1_Q5": {
+    "question": "Discuss in brief the various data security measures."
+  },
+  "MCA_MCS215_2023_DEC_SET1_Q1A": {
+    "question": "What is a transposition cipher ? Explain with the help of an example."
+  },
+  "MCA_MCS215_2023_DEC_SET1_Q1B": {
+    "question": "What is confidentiality and availability of data in the context of data security ? Explain, how confidentiality can be maintained and availability can be ensured in a data management system."
+  },
+  "MCA_MCS215_2023_DEC_SET1_Q1C": {
+    "question": "What are the liabilities of network service providers, in the context of cyber crimes ? Explain."
+  },
+  "MCA_MCS215_2023_DEC_SET1_Q1D": {
+    "question": "What are the possible trademark infringements related search engines ? Explain."
+  },
+  "MCA_MCS215_2023_DEC_SET1_Q2": {
+    "question": "Describe the following issues related to cyberspace :"
+  },
+  "MCA_MCS215_2023_DEC_SET1_Q2A": {
+    "question": "Distributed denial of service attack"
+  },
+  "MCA_MCS215_2023_DEC_SET1_Q2B": {
+    "question": "Malwares"
+  },
+  "MCA_MCS215_2023_DEC_SET1_Q2C": {
+    "question": "Crypto jacking"
+  },
+  "MCA_MCS215_2023_DEC_SET1_Q2D": {
+    "question": "Cyber physical attack"
+  },
+  "MCA_MCS215_2023_DEC_SET1_Q2E": {
+    "question": "Phishing"
+  },
+  "MCA_MCS215_2023_DEC_SET1_Q3A": {
+    "question": "What are the advantages and disadvantages .......... of .......... symmetric-key cryptography ?"
+  },
+  "MCA_MCS215_2023_DEC_SET1_Q3B": {
+    "question": "Explain the following security measures :\n(i) E-mail security\n(ii) Anti-virus protection\n(iii) Access security"
+  },
+  "MCA_MCS215_2023_DEC_SET1_Q4A": {
+    "question": "What are the needs of regulating the cyber-space ? Explain."
+  },
+  "MCA_MCS215_2023_DEC_SET1_Q4B": {
+    "question": "Explain the role of filtering devices and rating systems in the context of legal and self regulatory framework of cyberspace."
+  },
+  "MCA_MCS215_2023_DEC_SET1_Q5": {
+    "question": "Explain the following terms in the context of cyber crimes and cyber laws and JPR issues :\n(i) Cyber Forensics\n(ii) Classification of cyber crimes\n(iii) Domain name disputes\n(iv) Framing"
+  },
+  "MCA_MCS215_2023_JUN_SET1_Q1A": {
+    "question": "Explain any five security issues in cyberspace."
+  },
+  "MCA_MCS215_2023_JUN_SET1_Q1B": {
+    "question": "What are the three governing principles of data security ? Explain how these three principles can be implemented."
+  },
+  "MCA_MCS215_2023_JUN_SET1_Q1C": {
+    "question": "Explain any two strategies of regulating the Internet."
+  },
+  "MCA_MCS215_2023_JUN_SET1_Q1D": {
+    "question": "What is the meaning of Intellectual Property ? Explain the following forms of intellectual property :\n(i) Copyright and related rights\n(ii) Patents"
+  },
+  "MCA_MCS215_2023_JUN_SET1_Q2A": {
+    "question": "How can technology be used to answer the following security issues ?\n(i) Unauthorized access\n(ii) Malwares\n(iii) Phishing"
+  },
+  "MCA_MCS215_2023_JUN_SET1_Q2B": {
+    "question": "What is the use of cryptography ? Explain the concept of substitution cipher with the help of an example."
+  },
+  "MCA_MCS215_2023_JUN_SET1_Q3A": {
+    "question": "Explain the concept and uses of digital signature and digital certificates."
+  },
+  "MCA_MCS215_2023_JUN_SET1_Q3B": {
+    "question": "Explain the following terms :\n(i) Security audit\n(ii) Security policy"
+  },
+  "MCA_MCS215_2023_JUN_SET1_Q4A": {
+    "question": "What is the purpose of using filtering devices and rating system on the Internet ? Discuss the offences in the context of regulation of cyber law content in India."
+  },
+  "MCA_MCS215_2023_JUN_SET1_Q4B": {
+    "question": "List the four categories of cyber crimes. List various cyber crimes of each category. How is cyber crime different from traditional crime ?"
+  },
+  "MCA_MCS215_2023_JUN_SET1_Q5A": {
+    "question": "What is cyber forensics ? Explain with the help of an example."
+  },
+  "MCA_MCS215_2023_JUN_SET1_Q5B": {
+    "question": "What is Trademark ? What are the different types of remedies available against infringement of trademark ?"
+  },
+  "MCA_MCS215_2024_DEC_SET1_Q1": {
+    "question": "Explain the following in brief :"
+  },
+  "MCA_MCS215_2024_DEC_SET1_Q1A": {
+    "question": "Trademark issues"
+  },
+  "MCA_MCS215_2024_DEC_SET1_Q1B": {
+    "question": "Remedies for infringement of IPR"
+  },
+  "MCA_MCS215_2024_DEC_SET1_Q1C": {
+    "question": "Liability of service providers"
+  },
+  "MCA_MCS215_2024_DEC_SET1_Q1D": {
+    "question": "Regulation of Cyberspace in United Kingdom"
+  },
+  "MCA_MCS215_2024_DEC_SET1_Q2": {
+    "question": "What are different challenges to cyber security ? How technology can provide solution to cyber-attacks ? Explain."
+  },
+  "MCA_MCS215_2024_DEC_SET1_Q3": {
+    "question": "What do you mean by Encryption ? Describe RSA algorithm with example."
+  },
+  "MCA_MCS215_2024_DEC_SET1_Q4": {
+    "question": "Discuss the core elements of data security."
+  },
+  "MCA_MCS215_2024_DEC_SET1_Q5": {
+    "question": "Write a note on Cyber Forensics."
+  },
+  "MCA_MCS215_2024_JUN_SET1_Q1": {
+    "question": "Explain the following in brief :"
+  },
+  "MCA_MCS215_2024_JUN_SET1_Q1A": {
+    "question": "Benefits of digital security"
+  },
+  "MCA_MCS215_2024_JUN_SET1_Q1B": {
+    "question": "Key functions of cryptography"
+  },
+  "MCA_MCS215_2024_JUN_SET1_Q1C": {
+    "question": "Patent misuse"
+  },
+  "MCA_MCS215_2024_JUN_SET1_Q1D": {
+    "question": "UNCITRAL Model Law,"
+  },
+  "MCA_MCS215_2024_JUN_SET1_Q2": {
+    "question": "Discuss security issues emerging in Cyberspace."
+  },
+  "MCA_MCS215_2024_JUN_SET1_Q3": {
+    "question": "What is Encryption ? Distinguish between Symmetric key and Public key encryption schemes."
+  },
+  "MCA_MCS215_2024_JUN_SET1_Q4": {
+    "question": "Explain the six principles of security management."
+  },
+  "MCA_MCS215_2024_JUN_SET1_Q5": {
+    "question": "Discuss the acts for which a person is liable to pay damages under Section 43 of Information Technology Act."
+  },
+  "MCA_MCS215_2025_DEC_SET1_Q1A": {
+    "question": "Describe copyright issues in digital medium."
+  },
+  "MCA_MCS215_2025_DEC_SET1_Q1B": {
+    "question": "What is framing ? Explain the liability for framing with the help of case laws."
+  },
+  "MCA_MCS215_2025_DEC_SET1_Q1C": {
+    "question": "Explain five key functions of cryptography."
+  },
+  "MCA_MCS215_2025_DEC_SET1_Q1D": {
+    "question": "Discuss any five common security issues in cyberspace."
+  },
+  "MCA_MCS215_2025_DEC_SET1_Q2": {
+    "question": "Write notes on the following :"
+  },
+  "MCA_MCS215_2025_DEC_SET1_Q2A": {
+    "question": "Intrusion Detection System"
+  },
+  "MCA_MCS215_2025_DEC_SET1_Q2B": {
+    "question": "Malwares"
+  },
+  "MCA_MCS215_2025_DEC_SET1_Q3A": {
+    "question": "What is steganography ? Give any two examples where steganography technique is used."
+  },
+  "MCA_MCS215_2025_DEC_SET1_Q3B": {
+    "question": "Briefly explain any four advantages of Symmetric-Key Cryptography."
+  },
+  "MCA_MCS215_2025_DEC_SET1_Q4": {
+    "question": "What is the need of security management ?\n\nExplain any five principles of security management."
+  },
+  "MCA_MCS215_2025_DEC_SET1_Q5": {
+    "question": "Discuss the circumstances under which a wrongdoer is liable to pay compensation under Information Technology Act."
+  },
+  "MCA_MCS215_2025_JUN_SET1_Q1A": {
+    "question": "Explain two types of ciphers with the help of example."
+  },
+  "MCA_MCS215_2025_JUN_SET1_Q1B": {
+    "question": "List four advantages and four disadvantages of digital security."
+  },
+  "MCA_MCS215_2025_JUN_SET1_Q1C": {
+    "question": "Explain any three cyber security threats creating issues related to data privacy."
+  },
+  "MCA_MCS215_2025_JUN_SET1_Q1D": {
+    "question": "Write a short note on filtering devices and rating systems."
+  },
+  "MCA_MCS215_2025_JUN_SET1_Q2": {
+    "question": "Discuss the provisions of Information Technology Act to regulate cyberspace."
+  },
+  "MCA_MCS215_2025_JUN_SET1_Q3A": {
+    "question": "Explain the liability of ‘Network Service Providers’."
+  },
+  "MCA_MCS215_2025_JUN_SET1_Q3B": {
+    "question": "Write a short note on Cyber Forensic Investigation tools."
+  },
+  "MCA_MCS215_2025_JUN_SET1_Q4A": {
+    "question": "Define the term ‘Cyber Forensic’.\n\nExplain the need and importance of preservation of Digital Evidence."
+  },
+  "MCA_MCS215_2025_JUN_SET1_Q4B": {
+    "question": "Briefly explain the Universal Copyright Convension."
+  },
+  "MCA_MCS215_2025_JUN_SET1_Q5": {
+    "question": "Describe in brief any five forms of Intellectual Property."
+  },
+  "MCA_MCS215_2026_JUN_SET1_Q1": {
+    "question": "Explain the following in brief :"
+  },
+  "MCA_MCS215_2026_JUN_SET1_Q1A": {
+    "question": "Three pillars of digital security"
+  },
+  "MCA_MCS215_2026_JUN_SET1_Q1B": {
+    "question": "Phishing"
+  },
+  "MCA_MCS215_2026_JUN_SET1_Q1C": {
+    "question": "Types of Ciphers"
+  },
+  "MCA_MCS215_2026_JUN_SET1_Q1D": {
+    "question": "The Digital Millennium Copyright Act (DMCA),"
+  },
+  "MCA_MCS215_2026_JUN_SET1_Q2": {
+    "question": "Discuss the advantages and disadvantages of symmetric-key cryptography."
+  },
+  "MCA_MCS215_2026_JUN_SET1_Q3": {
+    "question": "What are the International initiatives for regulation of cyberspace ? Discuss."
+  },
+  "MCA_MCS215_2026_JUN_SET1_Q4": {
+    "question": "Discuss any two cyber security software to fight against cyber attacks."
+  },
+  "MCA_MCS215_2026_JUN_SET1_Q5": {
+    "question": "Explain the principles of security management."
+  }
+}

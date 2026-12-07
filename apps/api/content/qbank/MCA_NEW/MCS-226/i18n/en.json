@@ -1,0 +1,575 @@
+{
+  "MCA_MCS226_2022_DEC_SET1_Q1A": {
+    "question": "Explain the following types of data :\n(i) Semi-structured data\n(ii) Unstructured data\n(iii) Qualitative data\n(iv) Quantitative data"
+  },
+  "MCA_MCS226_2022_DEC_SET1_Q1B": {
+    "question": "What is meant by \"Probability distribution of continuous random variable\" ? Explain with the help of a diagram. Also explain the normal distribution."
+  },
+  "MCA_MCS226_2022_DEC_SET1_Q1C": {
+    "question": "What are the characteristics of Hadoop Distributed File System (HDFS) ? Why is it used for Big data processing ?"
+  },
+  "MCA_MCS226_2022_DEC_SET1_Q1D": {
+    "question": "Explain the characteristics of data streams."
+  },
+  "MCA_MCS226_2022_DEC_SET1_Q1E": {
+    "question": "What are NoSQL databases ? Why are they used ?"
+  },
+  "MCA_MCS226_2022_DEC_SET1_Q1F": {
+    "question": "Explain any one mechanism of filtering of data streams."
+  },
+  "MCA_MCS226_2022_DEC_SET1_Q1G": {
+    "question": "Explain the following, with the help of an example, in the context of R programming :\n(i) Dataframe\n(ii) List\n(iii) Vector"
+  },
+  "MCA_MCS226_2022_DEC_SET1_Q1H": {
+    "question": "What is logistic regression ? Which function of R programming can be used to implement logistic regression ?"
+  },
+  "MCA_MCS226_2022_DEC_SET1_Q2A": {
+    "question": "Explain the characteristics of measurement scales of data. Use these characteristics to define various measurement scales of data."
+  },
+  "MCA_MCS226_2022_DEC_SET1_Q2B": {
+    "question": "Explain the steps of significance testing, with the help of an example."
+  },
+  "MCA_MCS226_2022_DEC_SET1_Q2C": {
+    "question": "Explain the following terms with the help of an example :\n(i) Data pre-processing\n(ii) Data curation\n(iii) Data cleaning"
+  },
+  "MCA_MCS226_2022_DEC_SET1_Q3A": {
+    "question": "Explain the characteristics of Big data. How does Big data differ from relational data ?"
+  },
+  "MCA_MCS226_2022_DEC_SET1_Q3B": {
+    "question": "Explain the steps of map-reduce paradigm using the example of word counting."
+  },
+  "MCA_MCS226_2022_DEC_SET1_Q3C": {
+    "question": "List the features of any two of the following :\n(i) Apache Spark\n(ii) Hive\n(iii) Column-based databases\n(iv) Graph-based databases"
+  },
+  "MCA_MCS226_2022_DEC_SET1_Q4A": {
+    "question": "How can link analysis be used to compute PageRank ?"
+  },
+  "MCA_MCS226_2022_DEC_SET1_Q4B": {
+    "question": "Explain the concept of Recommendation System."
+  },
+  "MCA_MCS226_2022_DEC_SET1_Q4C": {
+    "question": "Explain how the similarity between two documents can be found."
+  },
+  "MCA_MCS226_2022_DEC_SET1_Q4D": {
+    "question": "Explain how the social networks can be represented using a graph."
+  },
+  "MCA_MCS226_2022_DEC_SET1_Q5A": {
+    "question": "Write an R program to create two 3 × 3 matrices and multiply them. How is this program different from a similar C program ?"
+  },
+  "MCA_MCS226_2022_DEC_SET1_Q5B": {
+    "question": "What is a box plot ? List the commands of R programming that can be used to create a box plot."
+  },
+  "MCA_MCS226_2022_DEC_SET1_Q5C": {
+    "question": "What is multiple regression ? Write steps about how R programming can be used to create multiple regression model."
+  },
+  "MCA_MCS226_2022_DEC_SET1_Q5D": {
+    "question": "What is a decision tree ? Write steps on how R programming can be used for making decision tree."
+  },
+  "MCA_MCS226_2022_JUN_SET1_Q1A": {
+    "question": "What is the Data Science ? What are its applications ? Explain the terms categorical and quantitative data with the help of an example for each."
+  },
+  "MCA_MCS226_2022_JUN_SET1_Q1B": {
+    "question": "Assume that a fair coin is tossed 4 times. What would be the probability distribution of a variable X, which represents the number of tails in four tosses of coin ? What kind of probability distribution is this ? Justify."
+  },
+  "MCA_MCS226_2022_JUN_SET1_Q1C": {
+    "question": "What is Big data ? Explain the characteristics of Big data."
+  },
+  "MCA_MCS226_2022_JUN_SET1_Q1D": {
+    "question": "What is the map-reduce paradigm ? Explain with the help of an example."
+  },
+  "MCA_MCS226_2022_JUN_SET1_Q1E": {
+    "question": "Define the term similarity. Explain the Jaccard similarity of sets with the help of an example."
+  },
+  "MCA_MCS226_2022_JUN_SET1_Q1F": {
+    "question": "What is a data stream ? How is data stream processing different from transaction processing ?"
+  },
+  "MCA_MCS226_2022_JUN_SET1_Q1G": {
+    "question": "Write a program using R to add and subtract two matrices."
+  },
+  "MCA_MCS226_2022_JUN_SET1_Q1H": {
+    "question": "Define the term classification. Write the steps about how R programming can be used to perform classification."
+  },
+  "MCA_MCS226_2022_JUN_SET1_Q2A": {
+    "question": "What are the different measures for defining the spread of a quantitative variable ? Explain."
+  },
+  "MCA_MCS226_2022_JUN_SET1_Q2B": {
+    "question": "What is meant by 'Sampling Distribution' ? Explain with the help of an example."
+  },
+  "MCA_MCS226_2022_JUN_SET1_Q2C": {
+    "question": "Explain the concept of data pre-processing and data cleaning with the help of an example for each."
+  },
+  "MCA_MCS226_2022_JUN_SET1_Q2D": {
+    "question": "What is a box plot ? Draw a sample box plot and explain it."
+  },
+  "MCA_MCS226_2022_JUN_SET1_Q3A": {
+    "question": "Explain the characteristics of HDFS. What are the advantages of HDFS over file allocation table (FAT) based system ?"
+  },
+  "MCA_MCS226_2022_JUN_SET1_Q3B": {
+    "question": "What is the role of shuffling and sorting in map-reduce ? Explain with the help of an example."
+  },
+  "MCA_MCS226_2022_JUN_SET1_Q3C": {
+    "question": "What are the features of SPARK architecture ? Explain."
+  },
+  "MCA_MCS226_2022_JUN_SET1_Q3D": {
+    "question": "What are NoSQL databases ? How are they different from relational database system ?"
+  },
+  "MCA_MCS226_2022_JUN_SET1_Q4A": {
+    "question": "What is collaborative filtering ? Explain with the help of an example."
+  },
+  "MCA_MCS226_2022_JUN_SET1_Q4B": {
+    "question": "What is the use of Bloom filtering ? Explain with the help of an example."
+  },
+  "MCA_MCS226_2022_JUN_SET1_Q4C": {
+    "question": "Explain any page ranking algorithm with the help of an example."
+  },
+  "MCA_MCS226_2022_JUN_SET1_Q4D": {
+    "question": "Explain the issues related to mining of social networks."
+  },
+  "MCA_MCS226_2022_JUN_SET1_Q5A": {
+    "question": "Define the following in the context of R programming, with the help of an example :\n(i) Complex data type\n(ii) %% operator\n(iii) ← or <<- operator\n(iv) Vectors\n(v) Strings"
+  },
+  "MCA_MCS226_2022_JUN_SET1_Q5B": {
+    "question": "What is the use of bar chart ? How can you draw a bar chart using R programming language ? Explain."
+  },
+  "MCA_MCS226_2022_JUN_SET1_Q5C": {
+    "question": "What is linear regression ? Explain how R programming can be used to perform linear regression."
+  },
+  "MCA_MCS226_2022_JUN_SET1_Q5D": {
+    "question": "What is clustering ? Write the steps of how R-programming can be used to perform K-mean clustering. What is confusion matrix in this context ?"
+  },
+  "MCA_MCS226_2023_DEC_SET1_Q1A": {
+    "question": "How does sampling differ from population? Also, discuss the relation of the terms 'statistic' and 'parameter', with sampling and population, respectively."
+  },
+  "MCA_MCS226_2023_DEC_SET1_Q1B": {
+    "question": "What is conditional probability ? Write the equation for conditional probability and describe its components with a suitable example."
+  },
+  "MCA_MCS226_2023_DEC_SET1_Q1C": {
+    "question": "What is a BoxPlot ? What are whiskers in any BoxPlot ? Briefly discuss the utility of BoxPlots in Data Science."
+  },
+  "MCA_MCS226_2023_DEC_SET1_Q1D": {
+    "question": "What is MapReduce ? Explain the Map function and Reduce function in the Map-Reduce architecture with a suitable block diagram."
+  },
+  "MCA_MCS226_2023_DEC_SET1_Q1E": {
+    "question": "What is Apache Spark ? Give main features of Apache Spark framework."
+  },
+  "MCA_MCS226_2023_DEC_SET1_Q1F": {
+    "question": "Differentiate between Data Stream Management System (DSMS) and Data Base Management System (DBMS)."
+  },
+  "MCA_MCS226_2023_DEC_SET1_Q1G": {
+    "question": "Explain the term ‘Link Analysis’. Briefly discuss the purpose of link analysis in data science. How link analysis can be used for World Wide Web (WWW) ?"
+  },
+  "MCA_MCS226_2023_DEC_SET1_Q1H": {
+    "question": "Briefly describe the following data structures of ‘R’ programming with the help of an example for each :\n(i) Vector\n(ii) List"
+  },
+  "MCA_MCS226_2023_DEC_SET1_Q2A": {
+    "question": "What is Data Cleaning ? List and briefly discuss the best practices used for data cleaning and data preparation."
+  },
+  "MCA_MCS226_2023_DEC_SET1_Q2B": {
+    "question": "What is Logistic Regression ? Give its utility. Also, write and discuss the function of ‘R’ used to construct the model for logistic regression."
+  },
+  "MCA_MCS226_2023_DEC_SET1_Q2C": {
+    "question": "What is a Random Forest ? How does it differ from Decision tree ? Explain the role of partitioning, pruning and tree selection process in the working of decision tree."
+  },
+  "MCA_MCS226_2023_DEC_SET1_Q3A": {
+    "question": "Explain the following types of data, used in data science. Give suitable example for each :\n(i) Structured data\n(ii) Semi-structured data\n(iii) Unstructured data\n(iv) Data streams"
+  },
+  "MCA_MCS226_2023_DEC_SET1_Q3B": {
+    "question": "What is Binomial Distribution ? Write the formula for binomial probability distribution and use it to produce the probability distribution for the case of three tosses of the coin."
+  },
+  "MCA_MCS226_2023_DEC_SET1_Q3C": {
+    "question": "What is a scatter plot ? Give uses and best practices for scatter plot."
+  },
+  "MCA_MCS226_2023_DEC_SET1_Q4A": {
+    "question": "Explain word count problem with suitable example. Give pseudo-code for word count problem in MapReduce."
+  },
+  "MCA_MCS226_2023_DEC_SET1_Q4B": {
+    "question": "Briefly discuss the purpose of the following components of Apache Spark :\n(i) Spark core\n(ii) Spark SQL\n(iii) Spark Streaming\n(iv) MLib\n(v) Graph X"
+  },
+  "MCA_MCS226_2023_DEC_SET1_Q4C": {
+    "question": "Compare Ad-hoc Queries and Standing Queries of data streams. Give example for each."
+  },
+  "MCA_MCS226_2023_DEC_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS226_2023_DEC_SET1_Q5A": {
+    "question": "Sensitive PageRank"
+  },
+  "MCA_MCS226_2023_DEC_SET1_Q5B": {
+    "question": "Time series analysis"
+  },
+  "MCA_MCS226_2023_DEC_SET1_Q5C": {
+    "question": "Clustering and its types in 'R' programming"
+  },
+  "MCA_MCS226_2023_DEC_SET1_Q5D": {
+    "question": "Data Science life cycle"
+  },
+  "MCA_MCS226_2023_DEC_SET1_Q5E": {
+    "question": "HBase and its utility in Data Science"
+  },
+  "MCA_MCS226_2023_JUN_SET1_Q1A": {
+    "question": "Define Data Science. Give advantages of Data Science in an organization."
+  },
+  "MCA_MCS226_2023_JUN_SET1_Q1B": {
+    "question": "Explain Bayes' Theorem with suitable equation and example."
+  },
+  "MCA_MCS226_2023_JUN_SET1_Q1C": {
+    "question": "What is a Histogram ? How does Histogram differ from Bargraph ? Briefly discuss the utility of Histogram in Data Science."
+  },
+  "MCA_MCS226_2023_JUN_SET1_Q1D": {
+    "question": "What is Hadoop MapReduce ? Give its advantages. Also, discuss how <key-value> pair mechanism facilitates MapReduce programming."
+  },
+  "MCA_MCS226_2023_JUN_SET1_Q1E": {
+    "question": "In context of Data Science, what is Apache SPARK ? How does Apache SPARK differ from Hadoop ?"
+  },
+  "MCA_MCS226_2023_JUN_SET1_Q1F": {
+    "question": "What are Data Streams ? How do Data Streams differ from Databases ? Why mining of data streams is considered as a challenging process in Data Science ?"
+  },
+  "MCA_MCS226_2023_JUN_SET1_Q1G": {
+    "question": "Explain PageRank algorithm, with suitable example."
+  },
+  "MCA_MCS226_2023_JUN_SET1_Q1H": {
+    "question": "What are Dataframes in „R‟ programming ? Give characteristics of Dataframes."
+  },
+  "MCA_MCS226_2023_JUN_SET1_Q2A": {
+    "question": "Write the syntax to create the following plots in „R‟ : \n(i) Bar charts \n(ii) Box plots \n(iii) Histogram \n(iv) Line graphs \n(v) Scatter plots"
+  },
+  "MCA_MCS226_2023_JUN_SET1_Q2B": {
+    "question": "Differentiate between Linear Regression and Multiple Regression, with suitable example for each."
+  },
+  "MCA_MCS226_2023_JUN_SET1_Q2C": {
+    "question": "What are Decision Trees ? What are categorical variables and continuous variables ? How do these two variables relate to decision trees ? Explain the role of entropy and information gain in decision trees."
+  },
+  "MCA_MCS226_2023_JUN_SET1_Q3A": {
+    "question": "Compare qualitative data with quantitative data. What do you understand by the term “Measurement scale of data” ? Give characteristics of measurement scales of data. List various measurement scales with suitable example for each."
+  },
+  "MCA_MCS226_2023_JUN_SET1_Q3B": {
+    "question": "What is a Random Variable ? Differentiate between Discrete Random Variable and Continuous Random Variable."
+  },
+  "MCA_MCS226_2023_JUN_SET1_Q3C": {
+    "question": "What is a Heat Map ? Give uses and best practices for Heat Maps."
+  },
+  "MCA_MCS226_2023_JUN_SET1_Q4A": {
+    "question": "Explain the following operations of map-reduce with suitable example and supporting block diagram : \n\n(i) Splitting \n\n(ii) Mapping \n\n(iii) Shuffling \n\n(iv) Reducing"
+  },
+  "MCA_MCS226_2023_JUN_SET1_Q4B": {
+    "question": "Explain the term Data lake. Briefly discuss the key capabilities of data lake."
+  },
+  "MCA_MCS226_2023_JUN_SET1_Q4C": {
+    "question": "Compare Land Mark Model and Sliding Windows Model for data stream processing."
+  },
+  "MCA_MCS226_2023_JUN_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS226_2023_JUN_SET1_Q5A": {
+    "question": "Different mechanisms of finding PageRank"
+  },
+  "MCA_MCS226_2023_JUN_SET1_Q5B": {
+    "question": "Chi-square test"
+  },
+  "MCA_MCS226_2023_JUN_SET1_Q5C": {
+    "question": "Association Rules"
+  },
+  "MCA_MCS226_2023_JUN_SET1_Q5D": {
+    "question": "Predictive Analysis"
+  },
+  "MCA_MCS226_2023_JUN_SET1_Q5E": {
+    "question": "HIVE and its utility in Data Science"
+  },
+  "MCA_MCS226_2024_DEC_SET1_Q1A": {
+    "question": "Explain data science with the help of its applications. Also, discuss how structured data is different from semi-structured data."
+  },
+  "MCA_MCS226_2024_DEC_SET1_Q1B": {
+    "question": "What is Bayes theorem ? Explain Bayes theorem with the help of an example."
+  },
+  "MCA_MCS226_2024_DEC_SET1_Q1C": {
+    "question": "What do you mean by ‘Big Data Analysis’ ? Explain big data processing using spark ecosystem."
+  },
+  "MCA_MCS226_2024_DEC_SET1_Q1D": {
+    "question": "Discuss why data preprocessing is important in data science and big data applications with the help of suitable diagram. Also discuss different phases of data preprocessing."
+  },
+  "MCA_MCS226_2024_DEC_SET1_Q1E": {
+    "question": "Explain the term ‘Distributed File System’ in the context of big data. Also explain the different features of distributed file system."
+  },
+  "MCA_MCS226_2024_DEC_SET1_Q1F": {
+    "question": "Explain different types of data structures in R-language. Which function of R-programming can be used to implement linear regression ? Explain linear regression using R-language."
+  },
+  "MCA_MCS226_2024_DEC_SET1_Q1G": {
+    "question": "What is the use of scatter plot ? How can you draw a scatter plot using R-programming language ?"
+  },
+  "MCA_MCS226_2024_DEC_SET1_Q2A": {
+    "question": "What are the two measures to define the central tendencies of quantitative data ? Explain with the help of an example. Also, discuss different measures to define the spread or variability of observed quantitative data with the help of examples."
+  },
+  "MCA_MCS226_2024_DEC_SET1_Q2B": {
+    "question": "Explain the following terms with the help of an example :\n(i) Sampling\n(ii) Dredging\n(iii) Simpson’s paradox\n(iv) Histograms"
+  },
+  "MCA_MCS226_2024_DEC_SET1_Q2C": {
+    "question": "What is the use of pair plot ? Explain how do you read a pair plot."
+  },
+  "MCA_MCS226_2024_DEC_SET1_Q3A": {
+    "question": "Explain, how Master/Slave process works in HDFS architecture. Also, differentiate between Apache Hadoop-1 and Hadoop-2 using suitable diagram."
+  },
+  "MCA_MCS226_2024_DEC_SET1_Q3B": {
+    "question": "What is key-value pair based NoSQL ? List the benefits of key-value pair based NoSQL. Explain when to use key-value NoSQL database with the help of an example."
+  },
+  "MCA_MCS226_2024_DEC_SET1_Q3C": {
+    "question": "Explain the spider trap and dead-end problem in PageRank. Discuss the solutions for the spider trap and dead-end problem."
+  },
+  "MCA_MCS226_2024_DEC_SET1_Q4A": {
+    "question": "What is the purpose of a distance measure ? Differentiate between cosine distance and edit distance with the help of an example."
+  },
+  "MCA_MCS226_2024_DEC_SET1_Q4B": {
+    "question": "What is a recommander system ? Discuss the process of content-based recommendations using suitable diagram."
+  },
+  "MCA_MCS226_2024_DEC_SET1_Q4C": {
+    "question": "What do you mean by data stream processing ? Which model of data stream processing is useful in finding stock market trends ? Justify your answer."
+  },
+  "MCA_MCS226_2024_DEC_SET1_Q5A": {
+    "question": "Explain the following types of graphs used (using syntax) for visualization in R-programming language : \n(i) Bar-charts \n(ii) Box-plots \n(iii) Line-graphs"
+  },
+  "MCA_MCS226_2024_DEC_SET1_Q5B": {
+    "question": "What is Logistic Regression ? Write steps about how R-programming can be used to create logistic regression model."
+  },
+  "MCA_MCS226_2024_DEC_SET1_Q5C": {
+    "question": "Explain, where do we use random forests algorithm. Write the pseudo-code for random forests algorithm. Also, write steps on how R-programming can be used making a decision tree."
+  },
+  "MCA_MCS226_2024_JUN_SET1_Q1A": {
+    "question": "Explain the following types of data analysis :\n(i) Descriptive Analysis\n(ii) Exploratory Analysis\n(iii) Inferential Analysis\n(iv) Predictive Analysis"
+  },
+  "MCA_MCS226_2024_JUN_SET1_Q1B": {
+    "question": "What is meant by 'Conditional Probability' ? Explain with the help of a diagram. Also, explain the Bayes theorem."
+  },
+  "MCA_MCS226_2024_JUN_SET1_Q1C": {
+    "question": "What is NoSQL ? Explain the features of NoSQL databases."
+  },
+  "MCA_MCS226_2024_JUN_SET1_Q1D": {
+    "question": "Define the term similarity. Explain the similarity of documents with the help of an example."
+  },
+  "MCA_MCS226_2024_JUN_SET1_Q1E": {
+    "question": "What is meant by Link Analysis ? Explain the rank computation using MapReduce."
+  },
+  "MCA_MCS226_2024_JUN_SET1_Q1F": {
+    "question": "Explain the following, with the help of an example, in the context of R-programming :\n(i) Strings\n(ii) Matrices\n(iii) Bar charts\n(iv) Scatter plots"
+  },
+  "MCA_MCS226_2024_JUN_SET1_Q2A": {
+    "question": "What are the common misconceptions of data science ? Explain the different stages of data science life cycle with the help of a diagram."
+  },
+  "MCA_MCS226_2024_JUN_SET1_Q2B": {
+    "question": "What is the concept of random variable ? Explain the characteristics of binomial and normal distribution."
+  },
+  "MCA_MCS226_2024_JUN_SET1_Q2C": {
+    "question": "List the key characteristics of various types of plots for data visualization. Also, define the different methods for collecting, analysing and interpreting the numerical information."
+  },
+  "MCA_MCS226_2024_JUN_SET1_Q3A": {
+    "question": "Explain four V’s in the context of big data with the help of an example."
+  },
+  "MCA_MCS226_2024_JUN_SET1_Q3B": {
+    "question": "Explain shuffling and sorting using the example of word count."
+  },
+  "MCA_MCS226_2024_JUN_SET1_Q3C": {
+    "question": "What is Graph based NoSQL ? Explain when do we need graph database with the help of an example."
+  },
+  "MCA_MCS226_2024_JUN_SET1_Q4A": {
+    "question": "What is meant by Page Rank ? Explain the use of page rank in search engines with the help of an example."
+  },
+  "MCA_MCS226_2024_JUN_SET1_Q4B": {
+    "question": "Differentiate between database management system and data stream management system with the help of a diagram. Also, discuss the issues and challenges of data stream."
+  },
+  "MCA_MCS226_2024_JUN_SET1_Q4C": {
+    "question": "Explain the use of Bloom filtering with the help of an example."
+  },
+  "MCA_MCS226_2024_JUN_SET1_Q4D": {
+    "question": "What is Web Analytics ? Explain the issues in online advertising."
+  },
+  "MCA_MCS226_2024_JUN_SET1_Q5": {
+    "question": "Explain and write the steps of how R-programming can be used for the following :\n(i) Logistic Regression\n(ii) K-mean Clustering\n(iii) Random Forest\n(iv) Association Rules\n(v) Time Series Analysis"
+  },
+  "MCA_MCS226_2025_DEC_SET1_Q1A": {
+    "question": "What are the basic methods of data analysis in a Data Science ? Briefly explain each type."
+  },
+  "MCA_MCS226_2025_DEC_SET1_Q1B": {
+    "question": "Explain Binomial Distribution with suitable equation and example."
+  },
+  "MCA_MCS226_2025_DEC_SET1_Q1C": {
+    "question": "What is a data curation ? Explain the different steps of data curation."
+  },
+  "MCA_MCS226_2025_DEC_SET1_Q1D": {
+    "question": "Explain Graph Database. What are the differences between the graph databases–Neo4j and OrientDB ?"
+  },
+  "MCA_MCS226_2025_DEC_SET1_Q1E": {
+    "question": "What is a Hamming distance measure ? How does it differ from cosine measure ?"
+  },
+  "MCA_MCS226_2025_DEC_SET1_Q1F": {
+    "question": "Explain PageRank. Justify the statement, “PageRank is trustworthy to retrieve legitimate Webpages”."
+  },
+  "MCA_MCS226_2025_DEC_SET1_Q1G": {
+    "question": "What are the lists in R programming ? Give characteristics of lists."
+  },
+  "MCA_MCS226_2025_DEC_SET1_Q1H": {
+    "question": "What is the purpose of RMySQL package in R ? What are the packages in R that can scrape date from the web ?"
+  },
+  "MCA_MCS226_2025_DEC_SET1_Q2A": {
+    "question": "What is Data Reduction ? What are the methods of Data Reduction ?"
+  },
+  "MCA_MCS226_2025_DEC_SET1_Q2B": {
+    "question": "What is Heat Map ? How does Heat map differ from Scatter Plot ? Explain the utility of Heat Map in the Data Science."
+  },
+  "MCA_MCS226_2025_DEC_SET1_Q2C": {
+    "question": "Differentiate between Apache Hadoop1 and Apache Hadoop2, with suitable explanation for each."
+  },
+  "MCA_MCS226_2025_DEC_SET1_Q3A": {
+    "question": "What is a Big Data System ? What are the components of Big Data System ?"
+  },
+  "MCA_MCS226_2025_DEC_SET1_Q3B": {
+    "question": "What is MapReduce ? Write the steps for execution of MapPhase and ReducePhase."
+  },
+  "MCA_MCS226_2025_DEC_SET1_Q3C": {
+    "question": "What do you understand by Predictive Analysis ? List down the various techniques for the Predictive Analysis. Compare supervised learning and unsupervised learning for predictive analysis, with suitable illustrations."
+  },
+  "MCA_MCS226_2025_DEC_SET1_Q4A": {
+    "question": "Write down the syntax in R to print the multiplication table of 2."
+  },
+  "MCA_MCS226_2025_DEC_SET1_Q4B": {
+    "question": "What is HBase ? Explain the components in H-Base with diagram."
+  },
+  "MCA_MCS226_2025_DEC_SET1_Q4C": {
+    "question": "What is the Bloom Filter ? What is the need for Bloom Filter ? Discuss the working of Bloom Filter. Explain an illustrative example of Bloom Filter."
+  },
+  "MCA_MCS226_2025_DEC_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS226_2025_DEC_SET1_Q5A": {
+    "question": "Logistic Regression"
+  },
+  "MCA_MCS226_2025_DEC_SET1_Q5B": {
+    "question": "K-means clustering"
+  },
+  "MCA_MCS226_2025_DEC_SET1_Q5C": {
+    "question": "Matrices in R"
+  },
+  "MCA_MCS226_2025_DEC_SET1_Q5D": {
+    "question": "Histogram"
+  },
+  "MCA_MCS226_2025_DEC_SET1_Q5E": {
+    "question": "Entropy vs. Information Gain"
+  },
+  "MCA_MCS226_2025_JUN_SET1_Q1A": {
+    "question": "What are the different types of data in Data Science ? Briefly explain each type."
+  },
+  "MCA_MCS226_2025_JUN_SET1_Q1B": {
+    "question": "Explain conditional probability with equation and suitable example."
+  },
+  "MCA_MCS226_2025_JUN_SET1_Q1C": {
+    "question": "What is a Euclidean distance measure ? How does it differ from cosine distance ?"
+  },
+  "MCA_MCS226_2025_JUN_SET1_Q1D": {
+    "question": "Explain Data Streams. Justify the statement, “Data Stream is a challenging task in Data Science”."
+  },
+  "MCA_MCS226_2025_JUN_SET1_Q1E": {
+    "question": "What is Apache Spark ? What are the features of Apache Spark that differ from Hadoop ?"
+  },
+  "MCA_MCS226_2025_JUN_SET1_Q1F": {
+    "question": "Explain NoSQL. What are the differences between RDBMS and NoSQL."
+  },
+  "MCA_MCS226_2025_JUN_SET1_Q1G": {
+    "question": "What are the factors in R programming ? Give characteristics of factors."
+  },
+  "MCA_MCS226_2025_JUN_SET1_Q1H": {
+    "question": "What is JSON File in R ? How to convert JSON into a data frame ?"
+  },
+  "MCA_MCS226_2025_JUN_SET1_Q2A": {
+    "question": "Differentiate between Big Data and Data Warehouse, with suitable explanation for each."
+  },
+  "MCA_MCS226_2025_JUN_SET1_Q2B": {
+    "question": "What is data cleaning ? What are the methods of data cleaning ?"
+  },
+  "MCA_MCS226_2025_JUN_SET1_Q2C": {
+    "question": "What do you mean by Box Plot ? Explain clearly how the Box plot differs from Scatter plot. What is the utility of Box Plot in Data Science ? Explain in detail."
+  },
+  "MCA_MCS226_2025_JUN_SET1_Q3A": {
+    "question": "What is Big Data ? What are the characteristics of Big Data ?"
+  },
+  "MCA_MCS226_2025_JUN_SET1_Q3B": {
+    "question": "What is HDFS ? Write steps to load data into HDFS format."
+  },
+  "MCA_MCS226_2025_JUN_SET1_Q3C": {
+    "question": "What do you understand by the term ‘Finding Similar Documents’ ? What are the various concepts of document similarity analysis ? Compare Minhashing and locality sensitive hashing for document similarity with suitable illustrations."
+  },
+  "MCA_MCS226_2025_JUN_SET1_Q4A": {
+    "question": "Write a code in R programming to perform concatenation of the following three strings :\n\n“Helo”, “,” “Learning is Fun”"
+  },
+  "MCA_MCS226_2025_JUN_SET1_Q4B": {
+    "question": "What do you understand by HIVE ? Explain the components of HIVE architecture with diagram."
+  },
+  "MCA_MCS226_2025_JUN_SET1_Q4C": {
+    "question": "What is Link Spamming ? Illustrate link spam with a suitable example. What are the possible solutions to combat link spamming ?"
+  },
+  "MCA_MCS226_2025_JUN_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS226_2025_JUN_SET1_Q5A": {
+    "question": "Linear Regression"
+  },
+  "MCA_MCS226_2025_JUN_SET1_Q5B": {
+    "question": "Support Vector Machines"
+  },
+  "MCA_MCS226_2025_JUN_SET1_Q5C": {
+    "question": "Vector in R programming"
+  },
+  "MCA_MCS226_2025_JUN_SET1_Q5D": {
+    "question": "Time Series Analysis"
+  },
+  "MCA_MCS226_2025_JUN_SET1_Q5E": {
+    "question": "Partitioning vs. Pruning"
+  },
+  "MCA_MCS226_2026_JUN_SET1_Q1A": {
+    "question": "Explain the following types of data in the context of data science : \n(i) Structured Data (ii) Semi-Structured Data\n(iii) Unstructured Data\n(iv) Data Streams"
+  },
+  "MCA_MCS226_2026_JUN_SET1_Q1B": {
+    "question": "What is data curation ? Explain the steps of data curation."
+  },
+  "MCA_MCS226_2026_JUN_SET1_Q1C": {
+    "question": "What is Big Data ? Explain the five characteristics of big data."
+  },
+  "MCA_MCS226_2026_JUN_SET1_Q1D": {
+    "question": "What is a random variable ? Explain the types of random variables. Also, draw the probability distribution graph of a discrete random variable, which represents the number of head in tossing a fair coin three times."
+  },
+  "MCA_MCS226_2026_JUN_SET1_Q1E": {
+    "question": "What is meant by link spam ? Explain the strategy to combat the link spam."
+  },
+  "MCA_MCS226_2026_JUN_SET1_Q1F": {
+    "question": "Explain the following with the help of an example in context of R programming :\n(i) Vectors (ii) Lists\n(iii) Box Plots\n(iv) Line Graph"
+  },
+  "MCA_MCS226_2026_JUN_SET1_Q2A": {
+    "question": "What is Distributed File System (DFS) ? Explain the components of DFS. Also, write the features of DFS in details."
+  },
+  "MCA_MCS226_2026_JUN_SET1_Q2B": {
+    "question": "What is MapReduce ? Explain the advantages of MapReduce. Also, write about <key-value> pair mechanism in MapReduce."
+  },
+  "MCA_MCS226_2026_JUN_SET1_Q2C": {
+    "question": "What do you mean by HBase ? Explain the features of HBase. Also briefly write about the Write Ahead Log (WAL) in HBase."
+  },
+  "MCA_MCS226_2026_JUN_SET1_Q3A": {
+    "question": "What is Document similarity ? Explain Jaccard similarity with suitable example."
+  },
+  "MCA_MCS226_2026_JUN_SET1_Q3B": {
+    "question": "Explain how data stream differs from database."
+  },
+  "MCA_MCS226_2026_JUN_SET1_Q3C": {
+    "question": "What is page rank ? Explain different mechanisms of finding PageRank with suitable example."
+  },
+  "MCA_MCS226_2026_JUN_SET1_Q4A": {
+    "question": "What is Recommendation System ? Explain the process of content based recommendation system."
+  },
+  "MCA_MCS226_2026_JUN_SET1_Q4B": {
+    "question": "What are the different types of social media networks ? Explain the utility of graphs to represent the social media networks."
+  },
+  "MCA_MCS226_2026_JUN_SET1_Q4C": {
+    "question": "What is a Heat Map ? Explain the best practices for Heat Map."
+  },
+  "MCA_MCS226_2026_JUN_SET1_Q4D": {
+    "question": "What is Data Clearing in Data Science ? Explain the various steps of Data cleaning process."
+  },
+  "MCA_MCS226_2026_JUN_SET1_Q5": {
+    "question": "Explain and write the steps of how R-Programming can be used for the following :\n(i) Time Series Analysis\n(ii) Linear regression\n(iii) Decision Tree\n(iv) Chi-square Test"
+  }
+}

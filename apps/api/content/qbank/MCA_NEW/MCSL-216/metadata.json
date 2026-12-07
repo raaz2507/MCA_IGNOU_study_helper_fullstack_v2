@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 3,
+  "programCode": "MCA_NEW",
+  "subjectCode": "MCSL-216",
+  "paperDefaults": {
+    "programTitle": "MASTER OF COMPUTER APPLICATIONS (MCA-NEW)",
+    "subjectLine": "DAA and Web Design Lab",
+    "time": "2 hours",
+    "maxMarks": 50,
+    "note": "1. This question paper comprises of two Compulsory Questions, each of 20 marks.\n2. Rest 10 marks are for viva-voce."
+  },
+  "papers": [
+    {
+      "id": "mcsl216_2023_jun_set1",
+      "year": 2023,
+      "session": "June, 2023",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET1_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET1_Q1B"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET1_Q2"
+        },
+        {
+          "qNum": "2a",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET1_Q2A"
+        },
+        {
+          "qNum": "2b",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET1_Q2B"
+        },
+        {
+          "qNum": "2c",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET1_Q2C"
+        },
+        {
+          "qNum": "2d",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET1_Q2D"
+        }
+      ],
+      "note": "1. This question paper comprises of two Compulsory Questions, each of 20 marks.\n2. Rest 10 marks are for viva-voce."
+    },
+    {
+      "id": "mcsl216_2023_jun_set2",
+      "year": 2023,
+      "session": "June, 2023",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET2_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET2_Q1B"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET2_Q2"
+        },
+        {
+          "qNum": "2a",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET2_Q2A"
+        },
+        {
+          "qNum": "2b",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET2_Q2B"
+        },
+        {
+          "qNum": "2c",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET2_Q2C"
+        },
+        {
+          "qNum": "2d",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET2_Q2D"
+        }
+      ],
+      "note": "1. This question paper comprises of two Compulsory Questions, each of 20 marks.\n2. Rest 10 marks are for viva-voce."
+    },
+    {
+      "id": "mcsl216_2023_jun_set3",
+      "year": 2023,
+      "session": "June, 2023",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET3_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET3_Q1B"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET3_Q2"
+        },
+        {
+          "qNum": "2a",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET3_Q2A"
+        },
+        {
+          "qNum": "2b",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET3_Q2B"
+        },
+        {
+          "qNum": "2c",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET3_Q2C"
+        },
+        {
+          "qNum": "2d",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET3_Q2D"
+        }
+      ],
+      "note": "1. This question paper comprises of two Compulsory Questions, each of 20 marks.\n2. Rest 10 marks are for viva-voce."
+    },
+    {
+      "id": "mcsl216_2023_jun_set4",
+      "year": 2023,
+      "session": "June, 2023",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET4_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET4_Q1B"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET4_Q2"
+        },
+        {
+          "qNum": "2a",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET4_Q2A"
+        },
+        {
+          "qNum": "2b",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET4_Q2B"
+        },
+        {
+          "qNum": "2c",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET4_Q2C"
+        },
+        {
+          "qNum": "2d",
+          "questionCode": "MCA_MCSL216_2023_JUN_SET4_Q2D"
+        }
+      ],
+      "note": "1. This question paper comprises of two Compulsory Questions, each of 20 marks.\n2. Rest 10 marks are for viva-voce."
+    }
+  ],
+  "questions": {
+    "MCA_MCSL216_2023_JUN_SET1_Q1A": {
+      "nature": "CODING",
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCSL216_2023_JUN_SET1_Q1B": {
+      "nature": "CODING",
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCSL216_2023_JUN_SET1_Q2": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCSL216_2023_JUN_SET1_Q2A": {
+      "nature": "CODING"
+    },
+    "MCA_MCSL216_2023_JUN_SET1_Q2B": {},
+    "MCA_MCSL216_2023_JUN_SET1_Q2C": {},
+    "MCA_MCSL216_2023_JUN_SET1_Q2D": {},
+    "MCA_MCSL216_2023_JUN_SET2_Q1A": {
+      "nature": "CODING",
+      "marks": 10,
+      "marksLabel": "10",
+      "media": [
+        {
+          "id": "m1",
+          "diagramId": "DIAG_001"
+        }
+      ]
+    },
+    "MCA_MCSL216_2023_JUN_SET2_Q1B": {
+      "nature": "CODING",
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCSL216_2023_JUN_SET2_Q2": {
+      "nature": "CODING",
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCSL216_2023_JUN_SET2_Q2A": {
+      "nature": "CODING"
+    },
+    "MCA_MCSL216_2023_JUN_SET2_Q2B": {
+      "nature": "CODING"
+    },
+    "MCA_MCSL216_2023_JUN_SET2_Q2C": {
+      "nature": "CODING"
+    },
+    "MCA_MCSL216_2023_JUN_SET2_Q2D": {
+      "nature": "CODING"
+    },
+    "MCA_MCSL216_2023_JUN_SET3_Q1A": {
+      "nature": "CODING",
+      "marks": 10,
+      "marksLabel": "10",
+      "media": [
+        {
+          "id": "m1",
+          "diagramId": "DIAG_002"
+        }
+      ]
+    },
+    "MCA_MCSL216_2023_JUN_SET3_Q1B": {
+      "nature": "CODING",
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCSL216_2023_JUN_SET3_Q2": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCSL216_2023_JUN_SET3_Q2A": {
+      "nature": "CODING"
+    },
+    "MCA_MCSL216_2023_JUN_SET3_Q2B": {
+      "nature": "CODING"
+    },
+    "MCA_MCSL216_2023_JUN_SET3_Q2C": {
+      "nature": "CODING"
+    },
+    "MCA_MCSL216_2023_JUN_SET3_Q2D": {
+      "nature": "CODING"
+    },
+    "MCA_MCSL216_2023_JUN_SET4_Q1A": {
+      "nature": "CODING",
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCSL216_2023_JUN_SET4_Q1B": {
+      "nature": "CODING",
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCSL216_2023_JUN_SET4_Q2": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCSL216_2023_JUN_SET4_Q2A": {
+      "nature": "CODING"
+    },
+    "MCA_MCSL216_2023_JUN_SET4_Q2B": {
+      "nature": "CODING"
+    },
+    "MCA_MCSL216_2023_JUN_SET4_Q2C": {},
+    "MCA_MCSL216_2023_JUN_SET4_Q2D": {}
+  }
+}

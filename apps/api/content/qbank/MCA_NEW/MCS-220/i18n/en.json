@@ -1,0 +1,494 @@
+{
+  "MCA_MCS220_2021_DEC_SET1_Q1A": {
+    "question": "What is design pattern ? What are the advantages of using patterns ? Explain UML diagram of Factory Design Pattern."
+  },
+  "MCA_MCS220_2021_DEC_SET1_Q1B": {
+    "question": "What is Servlet Programming ? Briefly explain servlet life cycle. Also write a servlet which displays “welcome to web programming.”"
+  },
+  "MCA_MCS220_2021_DEC_SET1_Q1C": {
+    "question": "What is JSP ? What are JSP directives ? Explain the use of any two JSP directives with the help of a program."
+  },
+  "MCA_MCS220_2021_DEC_SET1_Q1D": {
+    "question": "Explain process of setting up database using Hibernate."
+  },
+  "MCA_MCS220_2021_DEC_SET1_Q2A": {
+    "question": "Explain process of creating records using Spring Boot and Hibernate."
+  },
+  "MCA_MCS220_2021_DEC_SET1_Q2B": {
+    "question": "Explain how testing of custom login form can be performed with the help of an example."
+  },
+  "MCA_MCS220_2021_DEC_SET1_Q3A": {
+    "question": "Explain issues and challenges of web security."
+  },
+  "MCA_MCS220_2021_DEC_SET1_Q3B": {
+    "question": "What is Spring Boot DevTools ? Briefly explain its features."
+  },
+  "MCA_MCS220_2021_DEC_SET1_Q4A": {
+    "question": "Briefly explain Crud Repository of Spring Boot."
+  },
+  "MCA_MCS220_2021_DEC_SET1_Q4B": {
+    "question": "Explain Spring MVC configuration process."
+  },
+  "MCA_MCS220_2021_DEC_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS220_2021_DEC_SET1_Q5A": {
+    "question": "JSP implicit objects"
+  },
+  "MCA_MCS220_2021_DEC_SET1_Q5B": {
+    "question": "Role based login"
+  },
+  "MCA_MCS220_2021_DEC_SET1_Q5C": {
+    "question": "Session management"
+  },
+  "MCA_MCS220_2021_DEC_SET1_Q5D": {
+    "question": "J2EE Architecture"
+  },
+  "MCA_MCS220_2022_DEC_SET1_Q1A": {
+    "question": "What is web application ? Explain the use of web server for development of web applications. Also, describe the differences between web server and web container."
+  },
+  "MCA_MCS220_2022_DEC_SET1_Q1B": {
+    "question": "What is design pattern ? Explain the use of Singleton design pattern, with the help of an example."
+  },
+  "MCA_MCS220_2022_DEC_SET1_Q1C": {
+    "question": "What is Servlet ? Explain the use of HTTP protocol in servlet programming. Explain the use of GET and POST methods, with the help of examples."
+  },
+  "MCA_MCS220_2022_DEC_SET1_Q1D": {
+    "question": "What is Struts 2 ? Explain the core components of Struts 2."
+  },
+  "MCA_MCS220_2022_DEC_SET1_Q2A": {
+    "question": "What are JSP implicit objects ? Explain theuse of any four implicit objects."
+  },
+  "MCA_MCS220_2022_DEC_SET1_Q2B": {
+    "question": "Explain the use of Authorize Tag for providing view layer security, with the help of program code."
+  },
+  "MCA_MCS220_2022_DEC_SET1_Q3A": {
+    "question": "What is Session Management ? Write a servlet program to demonstrate the use of HttpSession and its methods setAttribute and getAttribute."
+  },
+  "MCA_MCS220_2022_DEC_SET1_Q3B": {
+    "question": "Explain how Java Secure Socket Extension (JSSE) is used in web security."
+  },
+  "MCA_MCS220_2022_DEC_SET1_Q4A": {
+    "question": "Explain core container and its components in Spring Framework."
+  },
+  "MCA_MCS220_2022_DEC_SET1_Q4B": {
+    "question": "Explain how CRUD is mapped to SQL statement, with example."
+  },
+  "MCA_MCS220_2022_DEC_SET1_Q5A": {
+    "question": "What is Role-based Login ? Explain how user’s access can be restricted usingRole-based Login."
+  },
+  "MCA_MCS220_2022_DEC_SET1_Q5B": {
+    "question": "Write short notes on the following :\n(i) Servlet Collaboration\n(ii) JSP Life Cycle"
+  },
+  "MCA_MCS220_2022_JUN_SET1_Q1A": {
+    "question": "What is J2EE ? Briefly explain J2EE architecture."
+  },
+  "MCA_MCS220_2022_JUN_SET1_Q1B": {
+    "question": "Explain servlet architecture. Also briefly explain the use of servlet with the help of an example."
+  },
+  "MCA_MCS220_2022_JUN_SET1_Q1C": {
+    "question": "Explain JSP scripting elements with the help of a program."
+  },
+  "MCA_MCS220_2022_JUN_SET1_Q1D": {
+    "question": "What is Spring Boot ? Briefly explain Spring Boot application properties."
+  },
+  "MCA_MCS220_2022_JUN_SET1_Q2A": {
+    "question": "What is a design pattern ? Explain the advantages of using a design pattern in enterprise applications development, with the help of an example."
+  },
+  "MCA_MCS220_2022_JUN_SET1_Q2B": {
+    "question": "Explain Hibernate configuration with annotations."
+  },
+  "MCA_MCS220_2022_JUN_SET1_Q3A": {
+    "question": "Explain Spring MVC framework with the help of a suitable diagram."
+  },
+  "MCA_MCS220_2022_JUN_SET1_Q3B": {
+    "question": "Explain the working and flow of Struts 2."
+  },
+  "MCA_MCS220_2022_JUN_SET1_Q4A": {
+    "question": "Explain the steps of database connection using JSP and JDBC, with the help of a program."
+  },
+  "MCA_MCS220_2022_JUN_SET1_Q4B": {
+    "question": "Explain the use of load( ) and get( ) methods of Hibernate session, with the help of an example."
+  },
+  "MCA_MCS220_2022_JUN_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS220_2022_JUN_SET1_Q5A": {
+    "question": "Java Cryptography Architecture (JCA)"
+  },
+  "MCA_MCS220_2022_JUN_SET1_Q5B": {
+    "question": "JSP Standard Tag Library (JSTL)"
+  },
+  "MCA_MCS220_2022_JUN_SET1_Q5C": {
+    "question": "JSP Life Cycle"
+  },
+  "MCA_MCS220_2022_JUN_SET1_Q5D": {
+    "question": "Factory Design Pattern"
+  },
+  "MCA_MCS220_2023_DEC_SET1_Q1A": {
+    "question": "What is J2EE ? Briefly discuss the components of J2EE."
+  },
+  "MCA_MCS220_2023_DEC_SET1_Q1B": {
+    "question": "What is a servlet ? Briefly discuss the lifecycle of servlet."
+  },
+  "MCA_MCS220_2023_DEC_SET1_Q1C": {
+    "question": "Differentiate between session and cookie. Give suitable example for each."
+  },
+  "MCA_MCS220_2023_DEC_SET1_Q1D": {
+    "question": "Write JSP program for Fibonacci series. Support your code with suitable comments."
+  },
+  "MCA_MCS220_2023_DEC_SET1_Q1E": {
+    "question": "What are Interceptors in struts2 ? Briefly discuss the role of Interceptors in struts2."
+  },
+  "MCA_MCS220_2023_DEC_SET1_Q1F": {
+    "question": "Differentiate between spring boot and spring MVC."
+  },
+  "MCA_MCS220_2023_DEC_SET1_Q1G": {
+    "question": "Briefly discuss the term “Inversion of Control (IoC)”. Also, draw block diagram for IoC flow."
+  },
+  "MCA_MCS220_2023_DEC_SET1_Q1H": {
+    "question": "What is Custom CSS ? How custom CSS can be included in to JSP ? Discuss."
+  },
+  "MCA_MCS220_2023_DEC_SET1_Q2A": {
+    "question": "What is the need of application properties in spring boot ? Explain how application properties of spring boot can be set though properties files, command-line arguments and environment variables."
+  },
+  "MCA_MCS220_2023_DEC_SET1_Q2B": {
+    "question": "What is Hibernate ? Briefly discuss the various states of Hibernate Entity Life Cycle. Also, draw block diagram for the same."
+  },
+  "MCA_MCS220_2023_DEC_SET1_Q3A": {
+    "question": "What is the relationship between JPA, spring data JPA and Hibernate ? Explain Eager and Lazy loading in Hibernate. How does the Eager and Lazy loading improves the performance of Hibernate applications ?"
+  },
+  "MCA_MCS220_2023_DEC_SET1_Q3B": {
+    "question": "What is Message Digest ? How does message digest differ from message authentication code ? Give characteristics of both."
+  },
+  "MCA_MCS220_2023_DEC_SET1_Q4A": {
+    "question": "Briefly discuss the following security vulnerabilities of any web app :\n(i) Cross Site Scripting (XSS)\n(ii) Cross-Site Request Forgery (CSRF)\n(iii) SQL Injection (SQLi)\n(iv) Denial-of-Service (DoS)\n(v) Insecure Direct Object References (IDOR)"
+  },
+  "MCA_MCS220_2023_DEC_SET1_Q4B": {
+    "question": "Describe role-based login. Write the sample code to configure the role-based login."
+  },
+  "MCA_MCS220_2023_DEC_SET1_Q4C": {
+    "question": "What is role based access control ? Write the simple configuration code to restrict the URL access based on role."
+  },
+  "MCA_MCS220_2023_DEC_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS220_2023_DEC_SET1_Q5I": {
+    "question": "Design Patterns"
+  },
+  "MCA_MCS220_2023_DEC_SET1_Q5II": {
+    "question": "Servlet Collaboration"
+  },
+  "MCA_MCS220_2023_DEC_SET1_Q5III": {
+    "question": "Components of JSP"
+  },
+  "MCA_MCS220_2023_DEC_SET1_Q5IV": {
+    "question": "Spring Framework"
+  },
+  "MCA_MCS220_2023_JUN_SET1_Q1A": {
+    "question": "Differentiate between web server and web container. Give example for each."
+  },
+  "MCA_MCS220_2023_JUN_SET1_Q1B": {
+    "question": "Compare GenericServlet with HttpServlet."
+  },
+  "MCA_MCS220_2023_JUN_SET1_Q1C": {
+    "question": "What is session management ? Explain how cookies can be used to session management."
+  },
+  "MCA_MCS220_2023_JUN_SET1_Q1D": {
+    "question": "Write JSP program using scriptlets that adds numbers from 1 to 10 and prints the results. Support your code with suitable comments."
+  },
+  "MCA_MCS220_2023_JUN_SET1_Q1E": {
+    "question": "What is a ValueStack in struts ? How ValueStack is related to OGNL (Object Graph Navigation Language) ?"
+  },
+  "MCA_MCS220_2023_JUN_SET1_Q1F": {
+    "question": "Differentiate between Spring and Hibernate."
+  },
+  "MCA_MCS220_2023_JUN_SET1_Q1G": {
+    "question": "What is Dependency Injection in spring framework ? Name the ways through which Dependency Injection can be performed."
+  },
+  "MCA_MCS220_2023_JUN_SET1_Q1H": {
+    "question": "What is Bootstrap ? Briefly discuss the factors that makes Bootstrap a popular choice for the development of web applications."
+  },
+  "MCA_MCS220_2023_JUN_SET1_Q2A": {
+    "question": "What is Spring Boot ? Write the steps to deploy Spring Boot web application as JAR and WAR files ?"
+  },
+  "MCA_MCS220_2023_JUN_SET1_Q2B": {
+    "question": "What is Hibernate Query Language (HQL) ? How does HQL differ from SQL ? Write HQL queries for Select, Update, Delete and Insert (make suitable assumptions)."
+  },
+  "MCA_MCS220_2023_JUN_SET1_Q3A": {
+    "question": "Briefly discuss the term “Spring Data Repository”. Also .......... explain .......... the CrudRepository, PagingAndSorting Repository, and JpaRepository interfaces of Spring DataRepository."
+  },
+  "MCA_MCS220_2023_JUN_SET1_Q3B": {
+    "question": "Explain the following :\n(i) Java Cryptography Architecture (JCA)\n(ii) Java Secure Socket Extension (JSSE)"
+  },
+  "MCA_MCS220_2023_JUN_SET1_Q4A": {
+    "question": "What is Spring Security ? Discuss the terms “Authentication” and “Authorization” in context of Spring Security. Also mention methods for both."
+  },
+  "MCA_MCS220_2023_JUN_SET1_Q4B": {
+    "question": "Why login form customization is required in an application ? Explain the customized login form configuration with a simple code. Also, discuss loginPage() and loginProcessing Url() in Spring Boot Security Configuration."
+  },
+  "MCA_MCS220_2023_JUN_SET1_Q5": {
+    "question": "Write short notes on the following :\n(i) Servlet Architecture\n(ii) JSP life cycle\n(iii) Annotations and its types\n(iv) Aspect-oriented programming"
+  },
+  "MCA_MCS220_2024_DEC_SET1_Q1A": {
+    "question": "What is J2EE ? Discuss the basic parts of the J2EE application model."
+  },
+  "MCA_MCS220_2024_DEC_SET1_Q1B": {
+    "question": "Differentiate between Structural design patterns and Behavioral design patterns."
+  },
+  "MCA_MCS220_2024_DEC_SET1_Q1C": {
+    "question": "What is Spring Boot ? Discuss the essential components of Spring Boot."
+  },
+  "MCA_MCS220_2024_DEC_SET1_Q1D": {
+    "question": "Differentiate between save( ) and persist( ) method."
+  },
+  "MCA_MCS220_2024_DEC_SET1_Q1E": {
+    "question": "Discuss the term Dependency Injection with a suitable example."
+  },
+  "MCA_MCS220_2024_DEC_SET1_Q1F": {
+    "question": "What are Annotations in Java ? Discuss the applications of Java Annotations."
+  },
+  "MCA_MCS220_2024_DEC_SET1_Q1G": {
+    "question": "How does Crud Repository differ from JPA Repository ? Under what conditions it’s better to choose JPA Repository over Crud Repository ?"
+  },
+  "MCA_MCS220_2024_DEC_SET1_Q1H": {
+    "question": "Explain the encryption of data in-transit and at-rest. Give utility of each."
+  },
+  "MCA_MCS220_2024_DEC_SET1_Q2A": {
+    "question": "What are design patterns in Java ? Explain the repository design pattern with suitable diagram."
+  },
+  "MCA_MCS220_2024_DEC_SET1_Q2B": {
+    "question": "What is WAR packaging ? How does it differ from JAR packaging ? Describe the creation, deployment and extraction of WAR file."
+  },
+  "MCA_MCS220_2024_DEC_SET1_Q2C": {
+    "question": "Discuss the architecture of servlet with a suitable block diagram."
+  },
+  "MCA_MCS220_2024_DEC_SET1_Q3A": {
+    "question": "Discuss spring framework. Explain the role of Dependency Injection (DI), Inversion of control (IoC) and Aspect Oriented Programming (AOP) in spring framework."
+  },
+  "MCA_MCS220_2024_DEC_SET1_Q3B": {
+    "question": "What is Object Relational Mapping (ORM) ? Give its utility and also, explain the various types of ORM."
+  },
+  "MCA_MCS220_2024_DEC_SET1_Q3C": {
+    "question": "What is Maven ? Draw the block diagram to exhibit the execution flow of Maven."
+  },
+  "MCA_MCS220_2024_DEC_SET1_Q4A": {
+    "question": "What is Bootstrap ? Briefly discuss the different ways to configure Bootstrap into JSP or HTML."
+  },
+  "MCA_MCS220_2024_DEC_SET1_Q4B": {
+    "question": "Differentiate between the following :\n(i) Model-I (MVC) and Model-2 (MVC) Architecture of web application development.\n(ii) Struts and Spring architecture\n(iii) Spring Boot and Spring MVC\n(iv) Spring and Hibernate"
+  },
+  "MCA_MCS220_2024_DEC_SET1_Q5": {
+    "question": "Write short notes on the following :\n(i) Java Cryptography Architecture (JCA)\n(ii) Servlet filters\n(iii) Role Based Login\n(iv) Spring Boot Actuator and its advantages\n(v) Hibernate Entity life cycle"
+  },
+  "MCA_MCS220_2024_JUN_SET1_Q1A": {
+    "question": "Differentiate between web server and web container."
+  },
+  "MCA_MCS220_2024_JUN_SET1_Q1B": {
+    "question": "What are \"Creational Design Patterns\" ? Write their utility."
+  },
+  "MCA_MCS220_2024_JUN_SET1_Q1C": {
+    "question": "How struts 2 differs from struts 1 ? List the various features of struts 1."
+  },
+  "MCA_MCS220_2024_JUN_SET1_Q1D": {
+    "question": "What is Hibernate framework in Java ? What is the utility of Hibernate ? Give advantages of Hibenate framework."
+  },
+  "MCA_MCS220_2024_JUN_SET1_Q1E": {
+    "question": "Differentiate between load( ) and get( ) methods."
+  },
+  "MCA_MCS220_2024_JUN_SET1_Q1F": {
+    "question": "Explain the term Aspect Oriented Programming with suitable example."
+  },
+  "MCA_MCS220_2024_JUN_SET1_Q1G": {
+    "question": "Compare spring boot and spring MVC."
+  },
+  "MCA_MCS220_2024_JUN_SET1_Q1H": {
+    "question": "What is message digest ? Write the steps to send encrypted data with message digest and for the validation of encrypted data."
+  },
+  "MCA_MCS220_2024_JUN_SET1_Q2A": {
+    "question": "Explain the various components of J2EE architecture with suitable block diagram."
+  },
+  "MCA_MCS220_2024_JUN_SET1_Q2B": {
+    "question": "Explain the servlet life cycle. Also compare the generic servlet with HTTP servlet."
+  },
+  "MCA_MCS220_2024_JUN_SET1_Q2C": {
+    "question": "Discuss the role of cookies in session management. How does persistent cookies differ from non-persistent cookies ?"
+  },
+  "MCA_MCS220_2024_JUN_SET1_Q3A": {
+    "question": "Explain the cooking and flow of struts 2 with suitable block diagram."
+  },
+  "MCA_MCS220_2024_JUN_SET1_Q3B": {
+    "question": "How does Built-in Java Annotation differ from Java Custom Annotation ? Briefly discuss the various annotations classified under each."
+  },
+  "MCA_MCS220_2024_JUN_SET1_Q4A": {
+    "question": "What is spring boot ? Explain the need of spring boot. Describe the working of spring boot with suitable block diagram."
+  },
+  "MCA_MCS220_2024_JUN_SET1_Q4B": {
+    "question": "Explain any four of the following web application security vulnerabilities :\n(i) Cross site scripting\n(ii) Cross site request forgery\n(iii) SQL injection\n(iv) Denial of Service\n(v) Insecure direct object reference"
+  },
+  "MCA_MCS220_2024_JUN_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS220_2024_JUN_SET1_Q5A": {
+    "question": "Java Secure Socket Extension (JSSE)"
+  },
+  "MCA_MCS220_2024_JUN_SET1_Q5B": {
+    "question": "Spring security modules"
+  },
+  "MCA_MCS220_2024_JUN_SET1_Q5C": {
+    "question": "Role Based Access Control (RBAC)"
+  },
+  "MCA_MCS220_2024_JUN_SET1_Q5D": {
+    "question": "Cross Site Request Foregery (CSRF)"
+  },
+  "MCA_MCS220_2024_JUN_SET1_Q5E": {
+    "question": "Hibernate Query Language (HQL) and Insert, Delete, Update, Select queries in HQL"
+  },
+  "MCA_MCS220_2025_DEC_SET1_Q1A": {
+    "question": "What is design pattern ? Explain singleton design pattern with the help of suitable class diagram and code."
+  },
+  "MCA_MCS220_2025_DEC_SET1_Q1B": {
+    "question": "What is JSP ? Explain JSP life cycle and methods that control the JSP life cycle."
+  },
+  "MCA_MCS220_2025_DEC_SET1_Q1C": {
+    "question": "Explain Hibernate architecture with the help of a diagram."
+  },
+  "MCA_MCS220_2025_DEC_SET1_Q1D": {
+    "question": "What is Role-Based Login ? Explain how to restrict access based on roles in a web application."
+  },
+  "MCA_MCS220_2025_DEC_SET1_Q2A": {
+    "question": "Explain CRUD (Create, Read, Update and Delete) operations. Also, explain how to map CRUD to SQL statements."
+  },
+  "MCA_MCS220_2025_DEC_SET1_Q2B": {
+    "question": "What is SpringMVC ? What is the use of DispatchServlet in SpringMVC ? Explain with example code."
+  },
+  "MCA_MCS220_2025_DEC_SET1_Q3A": {
+    "question": "What is Cascading Operation ? Explain different cascade type in JPA."
+  },
+  "MCA_MCS220_2025_DEC_SET1_Q3B": {
+    "question": "What is Maven ? Describe Maven build phases."
+  },
+  "MCA_MCS220_2025_DEC_SET1_Q4A": {
+    "question": "What is the need of ORM ? Explain different types of ORM mapping with example."
+  },
+  "MCA_MCS220_2025_DEC_SET1_Q4B": {
+    "question": "What is the need of session tracking ?\n\nExplain the use of cookies in session management in servlet programming."
+  },
+  "MCA_MCS220_2025_DEC_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS220_2025_DEC_SET1_Q5A": {
+    "question": "Repository Design Pattern"
+  },
+  "MCA_MCS220_2025_DEC_SET1_Q5B": {
+    "question": "JSP Implicit Objects"
+  },
+  "MCA_MCS220_2025_DEC_SET1_Q5C": {
+    "question": "Java Custom Annotations"
+  },
+  "MCA_MCS220_2025_DEC_SET1_Q5D": {
+    "question": "Java Crytography Architecture"
+  },
+  "MCA_MCS220_2025_JUN_SET1_Q1": {
+    "question": "Answer the following questions :"
+  },
+  "MCA_MCS220_2025_JUN_SET1_Q1A": {
+    "question": "Explain J2EE, with the help of a diagram."
+  },
+  "MCA_MCS220_2025_JUN_SET1_Q1B": {
+    "question": "Discuss the significance of servlets in J2EE architecture. How do they facilitate the development of web applications ?"
+  },
+  "MCA_MCS220_2025_JUN_SET1_Q1C": {
+    "question": "What is ‘‘Session’’ in web development ?\n\nExplain its importance. Differentiate between httpsession and cookie."
+  },
+  "MCA_MCS220_2025_JUN_SET1_Q1D": {
+    "question": "Write a JSP program that allows users to convert temperature between Celsius and Fahrenheit. Indude user input validation and display the results."
+  },
+  "MCA_MCS220_2025_JUN_SET1_Q1E": {
+    "question": "Explain the role of interceptors in a struts-2 framework. How do they intercept and manipulate requests in the request processing lifecycle ?"
+  },
+  "MCA_MCS220_2025_JUN_SET1_Q1F": {
+    "question": "What is the primary goal of Spring Boot ? Compare and contrast with spring MVC."
+  },
+  "MCA_MCS220_2025_JUN_SET1_Q1G": {
+    "question": "Explain the principle of Inversion of Control (IoC). How does IoC differ from traditional procedural programming in web development ?"
+  },
+  "MCA_MCS220_2025_JUN_SET1_Q1H": {
+    "question": "What is custom CSS ? Describe the process of defining custom CSS rules with in a JSP file."
+  },
+  "MCA_MCS220_2025_JUN_SET1_Q2A": {
+    "question": "Explain the concept of a ‘design pattern’ in your own words. How does it relate to software development ? How do design patterns promote code reusability and maintainability ?"
+  },
+  "MCA_MCS220_2025_JUN_SET1_Q2B": {
+    "question": "Explain Hibernate configuration using annotations and their benefits over XML configuration. How does Hibernate simplify the process of database configuration ?"
+  },
+  "MCA_MCS220_2025_JUN_SET1_Q3A": {
+    "question": "What is a message digest ? Explain the purpose of using message digests in cryptographic .......... protocols .......... and applications and give the properties of a secure message digest algorithm."
+  },
+  "MCA_MCS220_2025_JUN_SET1_Q3B": {
+    "question": "What are the key features of Hibernate that make it suitable for web development ? Discuss the benefits of using Hibernate .......... for Object Relational Mapping (ORM) in web applications."
+  },
+  "MCA_MCS220_2025_JUN_SET1_Q4A": {
+    "question": "Discuss the advantages of using Spring-Boot for building microservices architecture. How does Spring Boot simplify web development ? Explain a real-world scenario where Spring Boot would be beneficial in developing a web application."
+  },
+  "MCA_MCS220_2025_JUN_SET1_Q4B": {
+    "question": "What is lazy loading in Hibernate and how does it optimize database performance ? How does Hibernate support transaction management in Java applications ?"
+  },
+  "MCA_MCS220_2025_JUN_SET1_Q5A": {
+    "question": "Discuss the following security vulnerabilities in web application :\n(i) SQL Injection\n(ii) Session Management Vulnerabilities\n(iii) Cross Site Request Forgery (CSRF)\n(iv) Cross Site Scripting (XSS)"
+  },
+  "MCA_MCS220_2025_JUN_SET1_Q5B": {
+    "question": "Explain the difference between role-based authentication and permission-based authentication. Describe the advantages of using role-based authentication .......... over .......... other authentication methods. How does role-based login contribute in industry ?"
+  },
+  "MCA_MCS220_2026_JUN_SET1_Q1A": {
+    "question": "What is J2EE ? Briefly explain J2EE architecture."
+  },
+  "MCA_MCS220_2026_JUN_SET1_Q1B": {
+    "question": "What is a servlet ? Explain the uses of Http ServletRequest and HttpServlet-Response interfaces in servlet programming with the help of an example program."
+  },
+  "MCA_MCS220_2026_JUN_SET1_Q1C": {
+    "question": "What is STRUTS 2·X framework ? Briefly explain its features."
+  },
+  "MCA_MCS220_2026_JUN_SET1_Q1D": {
+    "question": "What is Spring-4 security ? Explain."
+  },
+  "MCA_MCS220_2026_JUN_SET1_Q1E": {
+    "question": "What is ORM ? Explain."
+  },
+  "MCA_MCS220_2026_JUN_SET1_Q2A": {
+    "question": "What is SecurityFilterChain in Spring Security ?"
+  },
+  "MCA_MCS220_2026_JUN_SET1_Q2B": {
+    "question": "Explain the annotation@OneToMany and its attributes."
+  },
+  "MCA_MCS220_2026_JUN_SET1_Q2C": {
+    "question": "What is Hibernate ? Explain Hibernate caching ? Explain Hibernate first level cache."
+  },
+  "MCA_MCS220_2026_JUN_SET1_Q3A": {
+    "question": "Write a simple “Hello Word” Spring Boot rest application and explain it."
+  },
+  "MCA_MCS220_2026_JUN_SET1_Q3B": {
+    "question": "Explain Inversion of Control (IoC) Dependency Injection with the help of a diagram."
+  },
+  "MCA_MCS220_2026_JUN_SET1_Q4A": {
+    "question": "What is Model-2 MVC architecture ?\n\nBriefly explain its advantages and disadvantages."
+  },
+  "MCA_MCS220_2026_JUN_SET1_Q4B": {
+    "question": "Write a JSP program using JDBC to create a database of MCA fifth semester students of IGNOU and display their details such as Name, Rollnumber, Studycentre code etc. Make necessary assumptions. Design appropriate form for taking input and display result."
+  },
+  "MCA_MCS220_2026_JUN_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS220_2026_JUN_SET1_Q5A": {
+    "question": "Session Management"
+  },
+  "MCA_MCS220_2026_JUN_SET1_Q5B": {
+    "question": "Exception Handling in JSP"
+  },
+  "MCA_MCS220_2026_JUN_SET1_Q5C": {
+    "question": "Maven"
+  },
+  "MCA_MCS220_2026_JUN_SET1_Q5D": {
+    "question": "Cross Site Request Forgery"
+  }
+}

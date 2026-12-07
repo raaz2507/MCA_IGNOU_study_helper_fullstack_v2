@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import { Card } from "@gyanpath/shared/ui";
 import { useProgram } from "../../core/program-context.js";
@@ -6,6 +7,7 @@ import { studyDataService, type SubjectItem } from "../../core/study-data.servic
 import { SubjectCard } from "./SubjectCard.js";
 
 export function ResourcesPage() {
+	const { t } = useTranslation();
 	const { selectedProgram, selectedProgramId } = useProgram();
 	const [subjects, setSubjects] = useState<SubjectItem[]>([]);
 	const [activeSem, setActiveSem] = useState<number | "all">("all");
@@ -27,17 +29,17 @@ export function ResourcesPage() {
 
 	return (
 		<>
-			<Card title={selectedProgram ? `${selectedProgram.code} — Study Resources` : "Study Resources"}>
+			<Card title={selectedProgram ? `${selectedProgram.code} — ${t("resources.studyResources")}` : t("resources.studyResources")}>
 				<div className="gp-between">
 					<div className="gp-seg-group" role="group" aria-label="Filter by semester">
-						<span className="gp-seg-group__label">Semester</span>
+						<span className="gp-seg-group__label">{t("resources.semester")}</span>
 						<button
 							type="button"
 							className={`gp-seg-group__item ${activeSem === "all" ? "is-active" : ""}`.trim()}
 							onClick={() => setActiveSem("all")}
 							aria-pressed={activeSem === "all"}
 						>
-							All
+							{t("resources.all")}
 						</button>
 						{semesters.map((sem) => (
 							<button
@@ -48,19 +50,19 @@ export function ResourcesPage() {
 								onClick={() => setActiveSem(sem)}
 								aria-pressed={activeSem === sem}
 							>
-								Sem {sem}
+								{t("resources.semLabel", { num: sem })}
 							</button>
 						))}
 					</div>
 					<div className="gp-seg-group" role="group" aria-label="Filter by subject type">
-						<span className="gp-seg-group__label">Type</span>
+						<span className="gp-seg-group__label">{t("resources.type")}</span>
 						<button
 							type="button"
 							className={`gp-seg-group__item ${activeType === "ALL" ? "is-active" : ""}`.trim()}
 							onClick={() => setActiveType("ALL")}
 							aria-pressed={activeType === "ALL"}
 						>
-							All
+							{t("resources.all")}
 						</button>
 						<button
 							type="button"
@@ -69,7 +71,7 @@ export function ResourcesPage() {
 							onClick={() => setActiveType("THEORY")}
 							aria-pressed={activeType === "THEORY"}
 						>
-							Theory
+							{t("resources.theory")}
 						</button>
 						<button
 							type="button"
@@ -78,7 +80,7 @@ export function ResourcesPage() {
 							onClick={() => setActiveType("PRACTICAL")}
 							aria-pressed={activeType === "PRACTICAL"}
 						>
-							Practical
+							{t("resources.practical")}
 						</button>
 						<button
 							type="button"
@@ -87,7 +89,7 @@ export function ResourcesPage() {
 							onClick={() => setActiveType("PROJECT")}
 							aria-pressed={activeType === "PROJECT"}
 						>
-							Project
+							{t("resources.project")}
 						</button>
 					</div>
 				</div>

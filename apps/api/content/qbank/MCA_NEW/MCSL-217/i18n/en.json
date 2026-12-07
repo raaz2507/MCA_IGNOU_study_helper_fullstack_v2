@@ -1,0 +1,26 @@
+{
+  "MCA_MCSL217_2023_JUN_SET1_Q1": {
+    "question": "Write a program that is correct but of not good quality. Justify your answer."
+  },
+  "MCA_MCSL217_2023_JUN_SET1_Q2": {
+    "question": "Draw DFD's (Upto Third Level) for Railway Reservation System. Make necessary assumptions."
+  },
+  "MCA_MCSL217_2023_JUN_SET2_Q1": {
+    "question": "Write a program in 'C' language for the addition of two matrices."
+  },
+  "MCA_MCSL217_2023_JUN_SET2_Q2": {
+    "question": "Develop a set of test cases that will test the program given in Ques. No. 1."
+  },
+  "MCA_MCSL217_2023_JUN_SET3_Q1": {
+    "question": "Write a program in ‘C’ language for the multiplication of two matrices."
+  },
+  "MCA_MCSL217_2023_JUN_SET3_Q2": {
+    "question": "Develop a set of test cases that will test the program given in Question Number_1."
+  },
+  "MCA_MCSL217_2023_JUN_SET4_Q1": {
+    "question": "Write a program in 'C' language for computing the factorial of an input \ninteger less than 10."
+  },
+  "MCA_MCSL217_2023_JUN_SET4_Q2": {
+    "question": "Develop a set of test cases that will test the program given in Question  \nNumber 1."
+  }
+}

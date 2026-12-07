@@ -106,6 +106,11 @@ export function findQBankSubjectDir(subjectCode: string): { programCode: string;
 	return null;
 }
 
+export function hasQBankConceptsForSubject(subjectCode: string): boolean {
+	const found = findQBankSubjectDir(subjectCode);
+	return Boolean(found && fs.existsSync(path.join(found.dir, "concepts.json")));
+}
+
 export function loadQBankCached(
 	subjDir: string,
 	safeLang: string

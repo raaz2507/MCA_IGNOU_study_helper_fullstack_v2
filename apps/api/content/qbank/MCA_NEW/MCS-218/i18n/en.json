@@ -1,0 +1,653 @@
+{
+  "MCA_MCS218_2021_DEC_SET1_Q1A": {
+    "question": "Find the CRC for the data polynomial $x^9 + x^7 + x^5 + x^2 + 1$, with the generator polynomial $x^3 + x + 1$."
+  },
+  "MCA_MCS218_2021_DEC_SET1_Q1B": {
+    "question": "What is a Local Area Network (LAN) ? What are the typical characteristics of a LAN ?"
+  },
+  "MCA_MCS218_2021_DEC_SET1_Q1C": {
+    "question": "Write the characteristics of transmission and propagation delays."
+  },
+  "MCA_MCS218_2021_DEC_SET1_Q1D": {
+    "question": "Differentiate between congestion control and flow control."
+  },
+  "MCA_MCS218_2021_DEC_SET1_Q1E": {
+    "question": "Compare layer 2 and layer 3 switches."
+  },
+  "MCA_MCS218_2021_DEC_SET1_Q1F": {
+    "question": "Explain key generation algorithm for RSA. Explain its process with an example."
+  },
+  "MCA_MCS218_2021_DEC_SET1_Q1G": {
+    "question": "Discuss the QAM (Quadrature Amplitude Modulation) technique. Draw 8-QAM constellation diagram."
+  },
+  "MCA_MCS218_2021_DEC_SET1_Q1H": {
+    "question": "Draw IPv4 header structure and explain the significance of flags."
+  },
+  "MCA_MCS218_2021_DEC_SET1_Q2A": {
+    "question": "Which frequency bands are used for AM, FM and Radar bands ? Write the relationship between tower height and distance between repeaters."
+  },
+  "MCA_MCS218_2021_DEC_SET1_Q2B": {
+    "question": "Explain why PAM is a necessary pre-requisite to PCM ? What would be the minimum sampling interval needed for reconstructing a signal with highest frequency of $1$ kHz ?"
+  },
+  "MCA_MCS218_2021_DEC_SET1_Q2C": {
+    "question": "Explain the concept of circuit and packet switching, with a suitable example."
+  },
+  "MCA_MCS218_2021_DEC_SET1_Q2D": {
+    "question": "Compare star and tree topology in detail with a suitable diagram."
+  },
+  "MCA_MCS218_2021_DEC_SET1_Q3A": {
+    "question": "What is a Hamming Code ? How many redundant bits are required to identify errors in a character of 7 bits. Also mention the specified positions for inserting these redundant bits."
+  },
+  "MCA_MCS218_2021_DEC_SET1_Q3B": {
+    "question": "What is meant by pure ALOHA ? Calculate the throughput of slotted ALOHA protocol."
+  },
+  "MCA_MCS218_2021_DEC_SET1_Q3C": {
+    "question": "Discuss IEEE 802.11 protocol in detail with a suitable diagram."
+  },
+  "MCA_MCS218_2021_DEC_SET1_Q4A": {
+    "question": "With reference to connection oriented services, what are the steps in connection establishment and termination ?"
+  },
+  "MCA_MCS218_2021_DEC_SET1_Q4B": {
+    "question": "What is Dijkstra's algorithm for shortest path ? Find the best route between points 'A' and 'E' using Dijkstra's algorithm. {{MEDIA:m1}}"
+  },
+  "MCA_MCS218_2021_DEC_SET1_Q4C": {
+    "question": "What are the classes in IP addressing ? Explain the rules to determine the address class."
+  },
+  "MCA_MCS218_2021_DEC_SET1_Q5A": {
+    "question": "What is Multiplexing ? Show the upward multiplexing with the help of a diagram."
+  },
+  "MCA_MCS218_2021_DEC_SET1_Q5B": {
+    "question": "Discuss the contents of a digital certificate. Explain the importance of digital certificate."
+  },
+  "MCA_MCS218_2021_DEC_SET1_Q5C": {
+    "question": "Explain the concept of RPC in detail. Draw a diagram to explain RPC."
+  },
+  "MCA_MCS218_2022_DEC_SET1_Q1A": {
+    "question": "Why bit stuffing is advantageous over character stuffing ? Write the bit sequence after bit stuffing for the data stream \"110001111111100001111100\"."
+  },
+  "MCA_MCS218_2022_DEC_SET1_Q1B": {
+    "question": "Differentiate between simplex, half duplex and full duplex modes of data transmission."
+  },
+  "MCA_MCS218_2022_DEC_SET1_Q1C": {
+    "question": "What is data encoding ? Explain three different ways in which encoding of analog signal with analog information is performed."
+  },
+  "MCA_MCS218_2022_DEC_SET1_Q1D": {
+    "question": "What is Pipelining ? Explain selective repeat ARQ."
+  },
+  "MCA_MCS218_2022_DEC_SET1_Q1E": {
+    "question": "Write short notes on hidden station and exposed station problem."
+  },
+  "MCA_MCS218_2022_DEC_SET1_Q1F": {
+    "question": "Explain shortest path routing algorithm with a suitable example."
+  },
+  "MCA_MCS218_2022_DEC_SET1_Q1G": {
+    "question": "What is remote procedure call ? Mention some important features of UDP."
+  },
+  "MCA_MCS218_2022_DEC_SET1_Q1H": {
+    "question": "Define a cyber threat. List some common threats in a user's system."
+  },
+  "MCA_MCS218_2022_DEC_SET1_Q2A": {
+    "question": "What are synchronous, asynchronous and isochronous communication techniques ?"
+  },
+  "MCA_MCS218_2022_DEC_SET1_Q2B": {
+    "question": "What is Phase Modulation ? Why is Amplitude Modulation (AM) the most susceptible to noise ?"
+  },
+  "MCA_MCS218_2022_DEC_SET1_Q2C": {
+    "question": "Define multiplexing and switching. What are the differences between ADSL and cable ?"
+  },
+  "MCA_MCS218_2022_DEC_SET1_Q2D": {
+    "question": "What is Internetworking ? Differentiate between star and ring topologies of networking."
+  },
+  "MCA_MCS218_2022_DEC_SET1_Q3A": {
+    "question": "Find the CRC for the data polynomial $x^4 + x^2 + x + 1$, where generator polynomial is $x^3 + 1$."
+  },
+  "MCA_MCS218_2022_DEC_SET1_Q3B": {
+    "question": "Explain stop and wait ARQ in normal operation and when frame is lost."
+  },
+  "MCA_MCS218_2022_DEC_SET1_Q3C": {
+    "question": "What is slotted ALOHA protocol ? Explain its throughput calculation."
+  },
+  "MCA_MCS218_2022_DEC_SET1_Q3D": {
+    "question": "Explain 802.11 protocol stack. What are source routing bridges ?"
+  },
+  "MCA_MCS218_2022_DEC_SET1_Q4A": {
+    "question": "Compute the end to end delay for circuit switching for a network having 5 hops to switch a message of 1200 bits. Here all the links have a data rate of 4800 bps. Size of packet is 1024 bits with a header of 32 bits. Assume 0.5 sec as a call setup time and hop delay as 0.2 sec and there is no processing delay."
+  },
+  "MCA_MCS218_2022_DEC_SET1_Q4B": {
+    "question": "What is distance vector routing ? Explain the count to infinity problem."
+  },
+  "MCA_MCS218_2022_DEC_SET1_Q4C": {
+    "question": "Differentiate between congestion control and flow control. Explain congestion control in packet switched networks."
+  },
+  "MCA_MCS218_2022_DEC_SET1_Q5A": {
+    "question": "Explain the connectionless and connection oriented services provided by the transport layer."
+  },
+  "MCA_MCS218_2022_DEC_SET1_Q5B": {
+    "question": "What are important features of UDP ? Why is it not considered as a reliable service ?"
+  },
+  "MCA_MCS218_2022_DEC_SET1_Q5C": {
+    "question": "What is a digital signature algorithm ? Explain the basis of ElGaml public key cryptosystem."
+  },
+  "MCA_MCS218_2022_DEC_SET1_Q5D": {
+    "question": "What is a Firewall ? Explain the working of intrusion detection system."
+  },
+  "MCA_MCS218_2022_JUN_SET1_Q1A": {
+    "question": "What is meant by CRC ? Write the following bitstring in polynomial representation : \"1100010\""
+  },
+  "MCA_MCS218_2022_JUN_SET1_Q1B": {
+    "question": "What are Wireless LANs ? Discuss the disadvantages of using radio transmitters."
+  },
+  "MCA_MCS218_2022_JUN_SET1_Q1C": {
+    "question": "What is Transmission Media ? Compare optical fiber with copper wire."
+  },
+  "MCA_MCS218_2022_JUN_SET1_Q1D": {
+    "question": "What is meant by burst error ? How can burst errors be corrected ?"
+  },
+  "MCA_MCS218_2022_JUN_SET1_Q1E": {
+    "question": "Explain the three types of internetwork addresses with a suitable example for each."
+  },
+  "MCA_MCS218_2022_JUN_SET1_Q1F": {
+    "question": "Explain the concept of Diffie-Hellman key generation. Generate public and private key pairs using RSA algorithm using 7 and 11 as two prime numbers."
+  },
+  "MCA_MCS218_2022_JUN_SET1_Q1G": {
+    "question": "Differentiate between PSK and FSK modulation techniques. Explain the term ''Quantization''."
+  },
+  "MCA_MCS218_2022_JUN_SET1_Q1H": {
+    "question": "Draw IPv4 header structure and explain the significance of Fragment offset."
+  },
+  "MCA_MCS218_2022_JUN_SET1_Q2A": {
+    "question": "What is encoding ? Explain digital-to-digital encoding with an example."
+  },
+  "MCA_MCS218_2022_JUN_SET1_Q2B": {
+    "question": "Explain the characteristics of Wide Area Network (WAN). Differentiate between client-server and peer-to-peer architecture."
+  },
+  "MCA_MCS218_2022_JUN_SET1_Q2C": {
+    "question": "Discuss the importance of multiplexing. List the basic multiplexing techniques."
+  },
+  "MCA_MCS218_2022_JUN_SET1_Q3A": {
+    "question": "What is checksum ? Explain the features of sliding window protocol."
+  },
+  "MCA_MCS218_2022_JUN_SET1_Q3B": {
+    "question": "What is pipelining ? Explain stop and wait ARQ when 'ACK' is lost, with the help of a diagram."
+  },
+  "MCA_MCS218_2022_JUN_SET1_Q3C": {
+    "question": "Briefly discuss the terms CSMA and CSMA/CD. Explain Ethernet frame format IEEE 802.3."
+  },
+  "MCA_MCS218_2022_JUN_SET1_Q3D": {
+    "question": "Explain the utility of Spanning Tree and Source Routing Bridges in computer networks."
+  },
+  "MCA_MCS218_2022_JUN_SET1_Q4A": {
+    "question": "What is a MAC address ? Compare virtual circuit and datagram subnets."
+  },
+  "MCA_MCS218_2022_JUN_SET1_Q4B": {
+    "question": "Find the shortest route between points 'A' and 'E' in the graph given below :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS218_2022_JUN_SET1_Q4C": {
+    "question": "Explain Token Bucket Traffic Shaper with a suitable diagram."
+  },
+  "MCA_MCS218_2022_JUN_SET1_Q4D": {
+    "question": "What is meant by fragmentation ? Compare Interior and Exterior gateway routing protocols."
+  },
+  "MCA_MCS218_2022_JUN_SET1_Q5A": {
+    "question": "Define handshaking protocol. What are the types of services provided by the transport layer ?"
+  },
+  "MCA_MCS218_2022_JUN_SET1_Q5B": {
+    "question": "What is Nagle's Algorithm ? Explain TCP connection establishment in normal operation."
+  },
+  "MCA_MCS218_2022_JUN_SET1_Q5C": {
+    "question": "What is a Feistel network ? Write short notes on Modes of Operation (CBC and OFB)."
+  },
+  "MCA_MCS218_2022_JUN_SET1_Q5D": {
+    "question": "What is a Virtual Private Network (VPN) ? Write the salient features of X.509 certificates."
+  },
+  "MCA_MCS218_2023_DEC_SET1_Q1A": {
+    "question": "Define Network Topology. Compare Star and Bus topologies."
+  },
+  "MCA_MCS218_2023_DEC_SET1_Q1B": {
+    "question": "Define Hamming Code. Write the bit stream generated by Hamming code for 001100."
+  },
+  "MCA_MCS218_2023_DEC_SET1_Q1C": {
+    "question": "Explain the process of piggybacking with the help of an appropriate diagram."
+  },
+  "MCA_MCS218_2023_DEC_SET1_Q1D": {
+    "question": "How does CSMA/CD differ from CSMA/CA ?"
+  },
+  "MCA_MCS218_2023_DEC_SET1_Q1E": {
+    "question": "Compare connection oriented with connectionless services."
+  },
+  "MCA_MCS218_2023_DEC_SET1_Q1F": {
+    "question": "Define the term network congestion problem. Explain the methods to deal with it."
+  },
+  "MCA_MCS218_2023_DEC_SET1_Q1G": {
+    "question": "Differentiate leaky bucket and token bucket traffic shaper mechanisms."
+  },
+  "MCA_MCS218_2023_DEC_SET1_Q1H": {
+    "question": "Describe three-way handshake mechanism with the help of a diagram."
+  },
+  "MCA_MCS218_2023_DEC_SET1_Q2A": {
+    "question": "Explain ATM network technology. Write its advantages and disadvantages."
+  },
+  "MCA_MCS218_2023_DEC_SET1_Q2B": {
+    "question": "Discuss the issues faced by the signal when it is transmitted over the transmission lines."
+  },
+  "MCA_MCS218_2023_DEC_SET1_Q2C": {
+    "question": "Define modulation. Why is it required ? Discuss the types of modulation. Why is Amplitude Modulation (AM) most susceptible to noise ?"
+  },
+  "MCA_MCS218_2023_DEC_SET1_Q3A": {
+    "question": "State the functionality of data link layer. Name different methods for framing. Give an example for each type of framing."
+  },
+  "MCA_MCS218_2023_DEC_SET1_Q3B": {
+    "question": "What are the limitations of stop and wait flow control mechanism ? Discuss how sliding window protocol deals with their issues."
+  },
+  "MCA_MCS218_2023_DEC_SET1_Q3C": {
+    "question": "Define vulnerable period. Draw throughput vs. load graph for pure ALOHA and slotted ALOHA. Give an expression for throughput with an assumption of no collision."
+  },
+  "MCA_MCS218_2023_DEC_SET1_Q4A": {
+    "question": "Define IP address. Compare virtual circuit with datagram subnet."
+  },
+  "MCA_MCS218_2023_DEC_SET1_Q4B": {
+    "question": "Explain Adaptive and Non-adaptive routing algorithms. Describe the concept of flooding."
+  },
+  "MCA_MCS218_2023_DEC_SET1_Q4C": {
+    "question": "Define Count to Infinity problem. How does link state routing overcome with it ? Explain the link state routing operations."
+  },
+  "MCA_MCS218_2023_DEC_SET1_Q4D": {
+    "question": "How Border Gateway Protocol (BGP) solve count to infinity problem ? Name the routers identified by OSPF."
+  },
+  "MCA_MCS218_2023_DEC_SET1_Q5A": {
+    "question": "Explain Quality of Services provided by the transport layer."
+  },
+  "MCA_MCS218_2023_DEC_SET1_Q5B": {
+    "question": "Compare and contrast the flow control. Explain the flow-control and buffering mechanism at the transport-layer."
+  },
+  "MCA_MCS218_2023_DEC_SET1_Q5C": {
+    "question": "Explain Nagle’s algorithm. How does it overcome the problem of wastage of bandwidth ?"
+  },
+  "MCA_MCS218_2023_DEC_SET1_Q5D": {
+    "question": "Discuss Virtual Private Network (VPN) standard. Explain its types."
+  },
+  "MCA_MCS218_2023_JUN_SET1_Q1A": {
+    "question": "Given a signal whose amplitude varies from + 6.4 V to – 6.4 V. If we want to quantise it into 64 levels, what would be the quantised values corresponding to signals of – 3.6 V and + 0.88 V ?"
+  },
+  "MCA_MCS218_2023_JUN_SET1_Q1B": {
+    "question": "What is the minimum and maximum length of the IEEE 802.3 Ethernet frame ? Differentiate between 10 Base 2 and 10 Base T ethernet cables."
+  },
+  "MCA_MCS218_2023_JUN_SET1_Q1C": {
+    "question": "List and explain policies that can be used to avoid congestion."
+  },
+  "MCA_MCS218_2023_JUN_SET1_Q1D": {
+    "question": "What is meant by public key cryptography ? Explain RSA key generation with an example."
+  },
+  "MCA_MCS218_2023_JUN_SET1_Q1E": {
+    "question": "Explain the terms Virus, Worm, Trojan and Malware."
+  },
+  "MCA_MCS218_2023_JUN_SET1_Q1F": {
+    "question": "What is noise in a signal ? Explain any three types of noise in transmission."
+  },
+  "MCA_MCS218_2023_JUN_SET1_Q1G": {
+    "question": "What is multiplexing ? Explain synchronous time division multiplexing."
+  },
+  "MCA_MCS218_2023_JUN_SET1_Q1H": {
+    "question": "Explain Bellman–Ford algorithm with a suitable example."
+  },
+  "MCA_MCS218_2023_JUN_SET1_Q2A": {
+    "question": "Define transmission and propagation delays. Explain the working of fiber optic cable."
+  },
+  "MCA_MCS218_2023_JUN_SET1_Q2B": {
+    "question": "What is PCM ? Why is PAM a necessary pre-requisite to PCM ?"
+  },
+  "MCA_MCS218_2023_JUN_SET1_Q2C": {
+    "question": "Differentiate between circuit switching and packet switching."
+  },
+  "MCA_MCS218_2023_JUN_SET1_Q2D": {
+    "question": "List and explain the functionality of layers in OSI reference model."
+  },
+  "MCA_MCS218_2023_JUN_SET1_Q3A": {
+    "question": "Explain the terms : CRC, Error detection, Checksum, Forward error correction and Parity check."
+  },
+  "MCA_MCS218_2023_JUN_SET1_Q3B": {
+    "question": "What is Piggybacking ? Explain stop and wait ARQ with timing diagram, when ACK is lost."
+  },
+  "MCA_MCS218_2023_JUN_SET1_Q3C": {
+    "question": "What is p-persistent CSMA ? Calculate the throughput of slotted ALOHA protocol."
+  },
+  "MCA_MCS218_2023_JUN_SET1_Q3D": {
+    "question": "Explain the features of a transparent bridge. Discuss the operation of bridges in different LAN environments."
+  },
+  "MCA_MCS218_2023_JUN_SET1_Q4A": {
+    "question": "What are the important services provided by the network layer ? Compare virtual circuit and datagram approach."
+  },
+  "MCA_MCS218_2023_JUN_SET1_Q4B": {
+    "question": "What is IP addressing ? Describe the address representations according to address range."
+  },
+  "MCA_MCS218_2023_JUN_SET1_Q4C": {
+    "question": "Explain the features of M2M communication. Differentiate between leaky bucket and token bucket shaper."
+  },
+  "MCA_MCS218_2023_JUN_SET1_Q5A": {
+    "question": "List the three types of services provided by Transport layer to Application layer."
+  },
+  "MCA_MCS218_2023_JUN_SET1_Q5B": {
+    "question": "How is a TCP connection established ? Explain typical three way handshake operation with a diagram."
+  },
+  "MCA_MCS218_2023_JUN_SET1_Q5C": {
+    "question": "What is a Modulo Function ? Explain the principle of Elliptic curve cryptography."
+  },
+  "MCA_MCS218_2023_JUN_SET1_Q5D": {
+    "question": "What is vulnerability ? List and explain Browser and Operating system related vulnerabilities."
+  },
+  "MCA_MCS218_2024_DEC_SET1_Q1A": {
+    "question": "What is the Internet backbone and how does it facilitate data transmission ?"
+  },
+  "MCA_MCS218_2024_DEC_SET1_Q1B": {
+    "question": "Define Internet Services. Explain its major categories."
+  },
+  "MCA_MCS218_2024_DEC_SET1_Q1C": {
+    "question": "Describe star topology and discuss its advantages and disadvantages."
+  },
+  "MCA_MCS218_2024_DEC_SET1_Q1D": {
+    "question": "Define data rate and signal rate. An analog signal carries 4 bits per signal and 1000 signal elements are sent per sec. Compute the bit rate."
+  },
+  "MCA_MCS218_2024_DEC_SET1_Q1E": {
+    "question": "Draw constellation diagram for 4 PSK and 4 QAM."
+  },
+  "MCA_MCS218_2024_DEC_SET1_Q1F": {
+    "question": "Draw Manchester and Differential Manchester encoding for the bit sequence 001100110011."
+  },
+  "MCA_MCS218_2024_DEC_SET1_Q1G": {
+    "question": "Data link protocol almost always put CRC in trailer rather than in header. Why ?"
+  },
+  "MCA_MCS218_2024_DEC_SET1_Q1H": {
+    "question": "Illustrate the process of PCM with the help of a diagram."
+  },
+  "MCA_MCS218_2024_DEC_SET1_Q2A": {
+    "question": "Differentiate between 10 Base T and 10 Base F. What is the minimum and maximum length of IEEE 802.3 Ethernet frame ?"
+  },
+  "MCA_MCS218_2024_DEC_SET1_Q2B": {
+    "question": "Explain hidden station and exposed station problem."
+  },
+  "MCA_MCS218_2024_DEC_SET1_Q2C": {
+    "question": "Describe the operations of bridges in different LAN environment."
+  },
+  "MCA_MCS218_2024_DEC_SET1_Q2D": {
+    "question": "Explain the services of Network layer."
+  },
+  "MCA_MCS218_2024_DEC_SET1_Q3A": {
+    "question": "Discuss the format of an IP datagram and the process of IP datagram fragmentation."
+  },
+  "MCA_MCS218_2024_DEC_SET1_Q3B": {
+    "question": "Discuss the concept of Quality of Service in transport services."
+  },
+  "MCA_MCS218_2024_DEC_SET1_Q3C": {
+    "question": "Define cryptography. Why is it important in Network security ?"
+  },
+  "MCA_MCS218_2024_DEC_SET1_Q3D": {
+    "question": "Explain some of recent cyber attacks and their impacts."
+  },
+  "MCA_MCS218_2024_DEC_SET1_Q4A": {
+    "question": "Describe stop and wait flow control mechanism. What is the limitation of it ? Which flow control protocol is used to overcome these limitations ?"
+  },
+  "MCA_MCS218_2024_DEC_SET1_Q4B": {
+    "question": "Compare and contrast the virtual circuit approach with datagram approach in packet switching."
+  },
+  "MCA_MCS218_2024_DEC_SET1_Q4C": {
+    "question": "Explain different applications of WSN."
+  },
+  "MCA_MCS218_2024_DEC_SET1_Q5A": {
+    "question": "Define routing problem. Explain shortest path routing algorithm."
+  },
+  "MCA_MCS218_2024_DEC_SET1_Q5B": {
+    "question": "Differentiate between Traffic Policy and Traffic Shaping."
+  },
+  "MCA_MCS218_2024_DEC_SET1_Q5C": {
+    "question": "Describe the usecases of IoT in home automation, smart cities, environment and health."
+  },
+  "MCA_MCS218_2024_JUN_SET1_Q1A": {
+    "question": "Differentiate between Analog and Digital signals. Draw the diagrams for both."
+  },
+  "MCA_MCS218_2024_JUN_SET1_Q1B": {
+    "question": "Define vulnerable period. Give an expression of throughput in pure ALOHA. Also differentiate pure ALOHA with slotted ALOHA."
+  },
+  "MCA_MCS218_2024_JUN_SET1_Q1C": {
+    "question": "Define bridge. In which scenario bridge should be used ? What are the characteristics of it ?"
+  },
+  "MCA_MCS218_2024_JUN_SET1_Q1D": {
+    "question": "Describe transmission and propagation delays. Explain the working of a fibre-optic cable."
+  },
+  "MCA_MCS218_2024_JUN_SET1_Q1E": {
+    "question": "List and explain the functionalities of various layers in OSI reference model."
+  },
+  "MCA_MCS218_2024_JUN_SET1_Q1F": {
+    "question": "Explain count to infinity problem with the help of an example."
+  },
+  "MCA_MCS218_2024_JUN_SET1_Q1G": {
+    "question": "Explain the features of M2M communication. Differentiate between Leaky bucket and Token bucket shaper."
+  },
+  "MCA_MCS218_2024_JUN_SET1_Q1H": {
+    "question": "Define cryptography, encryption, decryption and block-cipher. Give an example of modulo function."
+  },
+  "MCA_MCS218_2024_JUN_SET1_Q2A": {
+    "question": "Describe Automatic Repeat Request (ARQ). Also discuss the following methods for flow and error control :\n(i) Stop and Wait ARQ\n(ii) Selective Repeat ARQ"
+  },
+  "MCA_MCS218_2024_JUN_SET1_Q2B": {
+    "question": "Explain circuit and packet switching. Give an example where circuit switching should be applied."
+  },
+  "MCA_MCS218_2024_JUN_SET1_Q3A": {
+    "question": "What do you mean by error detection ? Cyclic Redundancy Check (CRC) is used to detect which type of error ? Determine CRC for the bit sequence 1101011011 where the generator polynomial key is 10011."
+  },
+  "MCA_MCS218_2024_JUN_SET1_Q3B": {
+    "question": "Explain Wireless LAN protocols. What are the features of MACAW which extends MACA to improve the performance ?"
+  },
+  "MCA_MCS218_2024_JUN_SET1_Q3C": {
+    "question": "What is Multiplexing ? Explain synchronous time division multiplexing."
+  },
+  "MCA_MCS218_2024_JUN_SET1_Q4A": {
+    "question": "Explain the concept of congestion and routing in networks. Draw the graph for throughput and delay in poor and good routing."
+  },
+  "MCA_MCS218_2024_JUN_SET1_Q4B": {
+    "question": "Explain the working of Dijkstra's algorithm."
+  },
+  "MCA_MCS218_2024_JUN_SET1_Q4C": {
+    "question": "Define Hierarchical Routing. In which scenario, it is more advantageous ? Explain Reverse Path forwarding mechanism."
+  },
+  "MCA_MCS218_2024_JUN_SET1_Q4D": {
+    "question": "Explain the mechanism on which open loop algorithm work. How is congestion controlled in packet switched network ?"
+  },
+  "MCA_MCS218_2024_JUN_SET1_Q5A": {
+    "question": "Describe the services required by application layer from transport layer."
+  },
+  "MCA_MCS218_2024_JUN_SET1_Q5B": {
+    "question": "Enlist important features of UDP. Give an example where it can be used."
+  },
+  "MCA_MCS218_2024_JUN_SET1_Q5C": {
+    "question": "Explain Remote Procedure Cell (RPC) with the help of an appropriate block diagram."
+  },
+  "MCA_MCS218_2024_JUN_SET1_Q5D": {
+    "question": "Find the secret key using Diffie Hellman for the case, where :\nUser 1 : Public Key = 33, Private key = 3\nUser 2 : Public key = 8, Private key = 8.\nAnd User 1 is sender, User 2 is receiver."
+  },
+  "MCA_MCS218_2025_DEC_SET1_Q1A": {
+    "question": "Explain Ring and Mesh network topologies with examples."
+  },
+  "MCA_MCS218_2025_DEC_SET1_Q1B": {
+    "question": "Describe flow control mechanism. Why is it necessary in data communication?"
+  },
+  "MCA_MCS218_2025_DEC_SET1_Q1C": {
+    "question": "Explain the differences between synchronous and asynchronous communications."
+  },
+  "MCA_MCS218_2025_DEC_SET1_Q1D": {
+    "question": "Write the difference between IPv4 and IPv6."
+  },
+  "MCA_MCS218_2025_DEC_SET1_Q1E": {
+    "question": "What is Subnetting ? What is its importance ?"
+  },
+  "MCA_MCS218_2025_DEC_SET1_Q1F": {
+    "question": "Discuss any two topologies for the point-to-point subnet."
+  },
+  "MCA_MCS218_2025_DEC_SET1_Q1G": {
+    "question": "Write the characteristics of IOT and its applications."
+  },
+  "MCA_MCS218_2025_DEC_SET1_Q1H": {
+    "question": "What is MANET ? What are its applications ?"
+  },
+  "MCA_MCS218_2025_DEC_SET1_Q2A": {
+    "question": "What is Routing ? Explain distance vector routing algorithm."
+  },
+  "MCA_MCS218_2025_DEC_SET1_Q2B": {
+    "question": "Differentiate between Upward and Downward Multiplexing."
+  },
+  "MCA_MCS218_2025_DEC_SET1_Q2C": {
+    "question": "Draw diagram for go-back-N-ARQ and explain it."
+  },
+  "MCA_MCS218_2025_DEC_SET1_Q3A": {
+    "question": "Explain the Diffie-Hellman key exchange protocol."
+  },
+  "MCA_MCS218_2025_DEC_SET1_Q3B": {
+    "question": "Explain attenuation and delay distortion in data transmission."
+  },
+  "MCA_MCS218_2025_DEC_SET1_Q3C": {
+    "question": "What is contention-based media access protocols and why are they used ?"
+  },
+  "MCA_MCS218_2025_DEC_SET1_Q4A": {
+    "question": "Explain TCP/IP network model with the help of a diagram."
+  },
+  "MCA_MCS218_2025_DEC_SET1_Q4B": {
+    "question": "Explain pipelining in the context of data retransmission strategies."
+  },
+  "MCA_MCS218_2025_DEC_SET1_Q4C": {
+    "question": "Describe DoS, DDoS and Phishing attacks."
+  },
+  "MCA_MCS218_2025_DEC_SET1_Q5A": {
+    "question": "Explain the connection establishment and crash recovery in transport layer protocol."
+  },
+  "MCA_MCS218_2025_DEC_SET1_Q5B": {
+    "question": "Describe Malware and its categories."
+  },
+  "MCA_MCS218_2025_DEC_SET1_Q5C": {
+    "question": "Explain Delta Modulation (DM) technique with the help of a diagram."
+  },
+  "MCA_MCS218_2025_JUN_SET1_Q1A": {
+    "question": "Discuss the Standard Internet Protocols and their roles."
+  },
+  "MCA_MCS218_2025_JUN_SET1_Q1B": {
+    "question": "Discuss the concept of Signal to Noise ratio and its significance in data transmission."
+  },
+  "MCA_MCS218_2025_JUN_SET1_Q1C": {
+    "question": "Find CRC for the frame 1101011011 with generator polynomial $x^3 + 1$."
+  },
+  "MCA_MCS218_2025_JUN_SET1_Q1D": {
+    "question": "What do you mean by noise in a signal ? Briefly discuss the types of noise."
+  },
+  "MCA_MCS218_2025_JUN_SET1_Q1E": {
+    "question": "Explain the importance of transmission media."
+  },
+  "MCA_MCS218_2025_JUN_SET1_Q1F": {
+    "question": "Explain the process of analog to analog modulation. Discuss different types of encoding method for an analog signal."
+  },
+  "MCA_MCS218_2025_JUN_SET1_Q1G": {
+    "question": "Explain pipelining in Go-Back-N ARQ with example."
+  },
+  "MCA_MCS218_2025_JUN_SET1_Q1H": {
+    "question": "Enlist sublayers of data link layer. What are the key functions of these sublayers ?"
+  },
+  "MCA_MCS218_2025_JUN_SET1_Q2A": {
+    "question": "Discuss different types of Malware."
+  },
+  "MCA_MCS218_2025_JUN_SET1_Q2B": {
+    "question": "List the challenges faced by ad-hoc networks."
+  },
+  "MCA_MCS218_2025_JUN_SET1_Q2C": {
+    "question": "Explain the structure and functionality of UDP."
+  },
+  "MCA_MCS218_2025_JUN_SET1_Q2D": {
+    "question": "Explain the difference between circuit switching and packet switching."
+  },
+  "MCA_MCS218_2025_JUN_SET1_Q3A": {
+    "question": "Draw the timing diagram for piggybacking process in case where sender and receiver both transmitting the data."
+  },
+  "MCA_MCS218_2025_JUN_SET1_Q3B": {
+    "question": "Give an expression for finding throughput of the system in pure ALOHA and draw the diagram to represent the relation between throughput and load."
+  },
+  "MCA_MCS218_2025_JUN_SET1_Q3C": {
+    "question": "Discuss the advantages of P-persistent CSMA."
+  },
+  "MCA_MCS218_2025_JUN_SET1_Q3D": {
+    "question": "How does cryptography contribute to network security ?"
+  },
+  "MCA_MCS218_2025_JUN_SET1_Q4A": {
+    "question": "Illustrate WSN topologies with the help of diagram."
+  },
+  "MCA_MCS218_2025_JUN_SET1_Q4B": {
+    "question": "Explain the structure of WSNs and classification of WSNs."
+  },
+  "MCA_MCS218_2025_JUN_SET1_Q4C": {
+    "question": "Describe the concept of link state routing and its significance."
+  },
+  "MCA_MCS218_2025_JUN_SET1_Q5A": {
+    "question": "Discuss the concept of admission control, traffic policing and traffic shaping."
+  },
+  "MCA_MCS218_2025_JUN_SET1_Q5B": {
+    "question": "Draw the MANET layer architecture and explain the functionality of each layer in it."
+  },
+  "MCA_MCS218_2025_JUN_SET1_Q5C": {
+    "question": "Describe the different methods for framing in data link layer with example."
+  },
+  "MCA_MCS218_2026_JUN_SET1_Q1A": {
+    "question": "Explain functionality of bridge in networks."
+  },
+  "MCA_MCS218_2026_JUN_SET1_Q1B": {
+    "question": "How does multiplanning complement the process of switching in data transmission ?"
+  },
+  "MCA_MCS218_2026_JUN_SET1_Q1C": {
+    "question": "How does encoding affect the quality of data transmission ?"
+  },
+  "MCA_MCS218_2026_JUN_SET1_Q1D": {
+    "question": "Write the characteristics of Broadband coaxial cable."
+  },
+  "MCA_MCS218_2026_JUN_SET1_Q1E": {
+    "question": "Name and explain any two types of line encoding."
+  },
+  "MCA_MCS218_2026_JUN_SET1_Q1F": {
+    "question": "Explain flooding in context of a routing algorithm."
+  },
+  "MCA_MCS218_2026_JUN_SET1_Q1G": {
+    "question": "Describe topologies used in wireless sensor network."
+  },
+  "MCA_MCS218_2026_JUN_SET1_Q1H": {
+    "question": "Discuss the challenges associated with implementing the retransmission strategies."
+  },
+  "MCA_MCS218_2026_JUN_SET1_Q2A": {
+    "question": "Differentiate between Manchester and differential Manchester encoding. Give an application for both encoding techniques."
+  },
+  "MCA_MCS218_2026_JUN_SET1_Q2B": {
+    "question": "Explain TCP 3-way handshake process with the help of a diagram."
+  },
+  "MCA_MCS218_2026_JUN_SET1_Q2C": {
+    "question": "Explain count to infinity problem with the help of an example."
+  },
+  "MCA_MCS218_2026_JUN_SET1_Q3A": {
+    "question": "Explain sliding window protocol with the help of an appropriate diagram."
+  },
+  "MCA_MCS218_2026_JUN_SET1_Q3B": {
+    "question": "Describe hidden station and exposed station problem."
+  },
+  "MCA_MCS218_2026_JUN_SET1_Q3C": {
+    "question": "Illustrate any two redundancy check methods commonly used in data transmission with examples."
+  },
+  "MCA_MCS218_2026_JUN_SET1_Q4A": {
+    "question": "Illustrate the process of mapping local procedure calls onto appropriate RPC function calls."
+  },
+  "MCA_MCS218_2026_JUN_SET1_Q4B": {
+    "question": "Describe the structure of UDP and explain its functionality."
+  },
+  "MCA_MCS218_2026_JUN_SET1_Q4C": {
+    "question": "Describe different methods of framing in Data Link Layer with examples."
+  },
+  "MCA_MCS218_2026_JUN_SET1_Q5A": {
+    "question": "Illustrate different steps of silly window syndrome."
+  },
+  "MCA_MCS218_2026_JUN_SET1_Q5B": {
+    "question": "Explain the concept of Link State routing and its significance."
+  },
+  "MCA_MCS218_2026_JUN_SET1_Q5C": {
+    "question": "Describe any two cyber attacks that took place and their impact."
+  }
+}

@@ -1,0 +1,1073 @@
+{
+  "schemaVersion": 3,
+  "programCode": "MCA_NEW",
+  "subjectCode": "MCS-213",
+  "paperDefaults": {
+    "programTitle": "MCA_NEW",
+    "subjectLine": "MCS-213",
+    "time": "3 Hours",
+    "maxMarks": 100,
+    "weightage": "70%",
+    "note": "Question No. 1 is compulsory. Attempt any three questions from the rest."
+  },
+  "papers": [
+    {
+      "id": "mcs213_2021_dec",
+      "year": 2021,
+      "session": "Dec, 2021",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCS213_2021_DEC_SET1_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCS213_2021_DEC_SET1_Q1B"
+        },
+        {
+          "qNum": "1c",
+          "questionCode": "MCA_MCS213_2021_DEC_SET1_Q1C"
+        },
+        {
+          "qNum": "1d",
+          "questionCode": "MCA_MCS213_2021_DEC_SET1_Q1D"
+        },
+        {
+          "qNum": "2a",
+          "questionCode": "MCA_MCS213_2021_DEC_SET1_Q2A"
+        },
+        {
+          "qNum": "2b",
+          "questionCode": "MCA_MCS213_2021_DEC_SET1_Q2B"
+        },
+        {
+          "qNum": "3a",
+          "questionCode": "MCA_MCS213_2021_DEC_SET1_Q3A"
+        },
+        {
+          "qNum": "3b",
+          "questionCode": "MCA_MCS213_2021_DEC_SET1_Q3B"
+        },
+        {
+          "qNum": "4a",
+          "questionCode": "MCA_MCS213_2021_DEC_SET1_Q4A"
+        },
+        {
+          "qNum": "4b",
+          "questionCode": "MCA_MCS213_2021_DEC_SET1_Q4B"
+        },
+        {
+          "qNum": "5a",
+          "questionCode": "MCA_MCS213_2021_DEC_SET1_Q5A"
+        },
+        {
+          "qNum": "5b",
+          "questionCode": "MCA_MCS213_2021_DEC_SET1_Q5B"
+        }
+      ]
+    },
+    {
+      "id": "mcs213_2022_dec",
+      "year": 2022,
+      "session": "Dec, 2022",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCS213_2022_DEC_SET1_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCS213_2022_DEC_SET1_Q1B"
+        },
+        {
+          "qNum": "1c",
+          "questionCode": "MCA_MCS213_2022_DEC_SET1_Q1C"
+        },
+        {
+          "qNum": "1d",
+          "questionCode": "MCA_MCS213_2022_DEC_SET1_Q1D"
+        },
+        {
+          "qNum": "2a",
+          "questionCode": "MCA_MCS213_2022_DEC_SET1_Q2A"
+        },
+        {
+          "qNum": "2b",
+          "questionCode": "MCA_MCS213_2022_DEC_SET1_Q2B"
+        },
+        {
+          "qNum": "3a",
+          "questionCode": "MCA_MCS213_2022_DEC_SET1_Q3A"
+        },
+        {
+          "qNum": "3b",
+          "questionCode": "MCA_MCS213_2022_DEC_SET1_Q3B"
+        },
+        {
+          "qNum": "4a",
+          "questionCode": "MCA_MCS213_2022_DEC_SET1_Q4A"
+        },
+        {
+          "qNum": "4b",
+          "questionCode": "MCA_MCS213_2022_DEC_SET1_Q4B"
+        },
+        {
+          "qNum": "5a",
+          "questionCode": "MCA_MCS213_2022_DEC_SET1_Q5A"
+        },
+        {
+          "qNum": "5b",
+          "questionCode": "MCA_MCS213_2022_DEC_SET1_Q5B"
+        }
+      ]
+    },
+    {
+      "id": "mcs213_2022_jun",
+      "year": 2022,
+      "session": "June, 2022",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCS213_2022_JUN_SET1_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCS213_2022_JUN_SET1_Q1B"
+        },
+        {
+          "qNum": "1c",
+          "questionCode": "MCA_MCS213_2022_JUN_SET1_Q1C"
+        },
+        {
+          "qNum": "1d",
+          "questionCode": "MCA_MCS213_2022_JUN_SET1_Q1D"
+        },
+        {
+          "qNum": "2a",
+          "questionCode": "MCA_MCS213_2022_JUN_SET1_Q2A"
+        },
+        {
+          "qNum": "2b",
+          "questionCode": "MCA_MCS213_2022_JUN_SET1_Q2B"
+        },
+        {
+          "qNum": "3a",
+          "questionCode": "MCA_MCS213_2022_JUN_SET1_Q3A"
+        },
+        {
+          "qNum": "3b",
+          "questionCode": "MCA_MCS213_2022_JUN_SET1_Q3B"
+        },
+        {
+          "qNum": "4a",
+          "questionCode": "MCA_MCS213_2022_JUN_SET1_Q4A"
+        },
+        {
+          "qNum": "4b",
+          "questionCode": "MCA_MCS213_2022_JUN_SET1_Q4B"
+        },
+        {
+          "qNum": "5a",
+          "questionCode": "MCA_MCS213_2022_JUN_SET1_Q5A"
+        },
+        {
+          "qNum": "5b",
+          "questionCode": "MCA_MCS213_2022_JUN_SET1_Q5B"
+        }
+      ],
+      "note": "Question no. 1 is compulsory. Attempt any three questions from the rest."
+    },
+    {
+      "id": "mcs213_2023_dec",
+      "year": 2023,
+      "session": "Dec, 2023",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCS213_2023_DEC_SET1_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCS213_2023_DEC_SET1_Q1B"
+        },
+        {
+          "qNum": "1c",
+          "questionCode": "MCA_MCS213_2023_DEC_SET1_Q1C"
+        },
+        {
+          "qNum": "1d",
+          "questionCode": "MCA_MCS213_2023_DEC_SET1_Q1D"
+        },
+        {
+          "qNum": "2a",
+          "questionCode": "MCA_MCS213_2023_DEC_SET1_Q2A"
+        },
+        {
+          "qNum": "2b",
+          "questionCode": "MCA_MCS213_2023_DEC_SET1_Q2B"
+        },
+        {
+          "qNum": "3a",
+          "questionCode": "MCA_MCS213_2023_DEC_SET1_Q3A"
+        },
+        {
+          "qNum": "3b",
+          "questionCode": "MCA_MCS213_2023_DEC_SET1_Q3B"
+        },
+        {
+          "qNum": "4a",
+          "questionCode": "MCA_MCS213_2023_DEC_SET1_Q4A"
+        },
+        {
+          "qNum": "4b",
+          "questionCode": "MCA_MCS213_2023_DEC_SET1_Q4B"
+        },
+        {
+          "qNum": "5",
+          "questionCode": "MCA_MCS213_2023_DEC_SET1_Q5"
+        },
+        {
+          "qNum": "5a",
+          "questionCode": "MCA_MCS213_2023_DEC_SET1_Q5A"
+        },
+        {
+          "qNum": "5b",
+          "questionCode": "MCA_MCS213_2023_DEC_SET1_Q5B"
+        },
+        {
+          "qNum": "5c",
+          "questionCode": "MCA_MCS213_2023_DEC_SET1_Q5C"
+        },
+        {
+          "qNum": "5d",
+          "questionCode": "MCA_MCS213_2023_DEC_SET1_Q5D"
+        }
+      ],
+      "note": "Note : (i) Question No. 1 is compulsory. (ii) Attempt any three questions from the rest."
+    },
+    {
+      "id": "mcs213_2023_jun",
+      "year": 2023,
+      "session": "June, 2023",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCS213_2023_JUN_SET1_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCS213_2023_JUN_SET1_Q1B"
+        },
+        {
+          "qNum": "1c",
+          "questionCode": "MCA_MCS213_2023_JUN_SET1_Q1C"
+        },
+        {
+          "qNum": "1d",
+          "questionCode": "MCA_MCS213_2023_JUN_SET1_Q1D"
+        },
+        {
+          "qNum": "2a",
+          "questionCode": "MCA_MCS213_2023_JUN_SET1_Q2A"
+        },
+        {
+          "qNum": "2b",
+          "questionCode": "MCA_MCS213_2023_JUN_SET1_Q2B"
+        },
+        {
+          "qNum": "3a",
+          "questionCode": "MCA_MCS213_2023_JUN_SET1_Q3A"
+        },
+        {
+          "qNum": "3b",
+          "questionCode": "MCA_MCS213_2023_JUN_SET1_Q3B"
+        },
+        {
+          "qNum": "4a",
+          "questionCode": "MCA_MCS213_2023_JUN_SET1_Q4A"
+        },
+        {
+          "qNum": "4b",
+          "questionCode": "MCA_MCS213_2023_JUN_SET1_Q4B"
+        },
+        {
+          "qNum": "5",
+          "questionCode": "MCA_MCS213_2023_JUN_SET1_Q5"
+        },
+        {
+          "qNum": "5a",
+          "questionCode": "MCA_MCS213_2023_JUN_SET1_Q5A"
+        },
+        {
+          "qNum": "5b",
+          "questionCode": "MCA_MCS213_2023_JUN_SET1_Q5B"
+        },
+        {
+          "qNum": "5c",
+          "questionCode": "MCA_MCS213_2023_JUN_SET1_Q5C"
+        },
+        {
+          "qNum": "5d",
+          "questionCode": "MCA_MCS213_2023_JUN_SET1_Q5D"
+        }
+      ],
+      "note": "(i) Question No. 1 is compulsory.\n(ii) Attempt any three questions from the rest."
+    },
+    {
+      "id": "mcs213_2024_dec",
+      "year": 2024,
+      "session": "Dec, 2024",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCS213_2024_DEC_SET1_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCS213_2024_DEC_SET1_Q1B"
+        },
+        {
+          "qNum": "1c",
+          "questionCode": "MCA_MCS213_2024_DEC_SET1_Q1C"
+        },
+        {
+          "qNum": "1d",
+          "questionCode": "MCA_MCS213_2024_DEC_SET1_Q1D"
+        },
+        {
+          "qNum": "2a",
+          "questionCode": "MCA_MCS213_2024_DEC_SET1_Q2A"
+        },
+        {
+          "qNum": "2b",
+          "questionCode": "MCA_MCS213_2024_DEC_SET1_Q2B"
+        },
+        {
+          "qNum": "3a",
+          "questionCode": "MCA_MCS213_2024_DEC_SET1_Q3A"
+        },
+        {
+          "qNum": "3b",
+          "questionCode": "MCA_MCS213_2024_DEC_SET1_Q3B"
+        },
+        {
+          "qNum": "4a",
+          "questionCode": "MCA_MCS213_2024_DEC_SET1_Q4A"
+        },
+        {
+          "qNum": "4b",
+          "questionCode": "MCA_MCS213_2024_DEC_SET1_Q4B"
+        },
+        {
+          "qNum": "5a",
+          "questionCode": "MCA_MCS213_2024_DEC_SET1_Q5A"
+        },
+        {
+          "qNum": "5b",
+          "questionCode": "MCA_MCS213_2024_DEC_SET1_Q5B"
+        }
+      ],
+      "note": "Note :(i) Question No. 1 is compulsory.\n(ii) Attempt any three questions from the rest."
+    },
+    {
+      "id": "mcs213_2024_jun",
+      "year": 2024,
+      "session": "June, 2024",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCS213_2024_JUN_SET1_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCS213_2024_JUN_SET1_Q1B"
+        },
+        {
+          "qNum": "1c",
+          "questionCode": "MCA_MCS213_2024_JUN_SET1_Q1C"
+        },
+        {
+          "qNum": "1d",
+          "questionCode": "MCA_MCS213_2024_JUN_SET1_Q1D"
+        },
+        {
+          "qNum": "2a",
+          "questionCode": "MCA_MCS213_2024_JUN_SET1_Q2A"
+        },
+        {
+          "qNum": "2b",
+          "questionCode": "MCA_MCS213_2024_JUN_SET1_Q2B"
+        },
+        {
+          "qNum": "3a",
+          "questionCode": "MCA_MCS213_2024_JUN_SET1_Q3A"
+        },
+        {
+          "qNum": "3b",
+          "questionCode": "MCA_MCS213_2024_JUN_SET1_Q3B"
+        },
+        {
+          "qNum": "4a",
+          "questionCode": "MCA_MCS213_2024_JUN_SET1_Q4A"
+        },
+        {
+          "qNum": "4b",
+          "questionCode": "MCA_MCS213_2024_JUN_SET1_Q4B"
+        },
+        {
+          "qNum": "5a",
+          "questionCode": "MCA_MCS213_2024_JUN_SET1_Q5A"
+        },
+        {
+          "qNum": "5b",
+          "questionCode": "MCA_MCS213_2024_JUN_SET1_Q5B"
+        }
+      ],
+      "note": "Note : (i) Question No. 1 is compulsory. (ii) Attempt any three questions from the rest."
+    },
+    {
+      "id": "mcs213_2025_dec",
+      "year": 2025,
+      "session": "Dec, 2025",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCS213_2025_DEC_SET1_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCS213_2025_DEC_SET1_Q1B"
+        },
+        {
+          "qNum": "1c",
+          "questionCode": "MCA_MCS213_2025_DEC_SET1_Q1C"
+        },
+        {
+          "qNum": "1d",
+          "questionCode": "MCA_MCS213_2025_DEC_SET1_Q1D"
+        },
+        {
+          "qNum": "2a",
+          "questionCode": "MCA_MCS213_2025_DEC_SET1_Q2A"
+        },
+        {
+          "qNum": "2b",
+          "questionCode": "MCA_MCS213_2025_DEC_SET1_Q2B"
+        },
+        {
+          "qNum": "3a",
+          "questionCode": "MCA_MCS213_2025_DEC_SET1_Q3A"
+        },
+        {
+          "qNum": "3b",
+          "questionCode": "MCA_MCS213_2025_DEC_SET1_Q3B"
+        },
+        {
+          "qNum": "4a",
+          "questionCode": "MCA_MCS213_2025_DEC_SET1_Q4A"
+        },
+        {
+          "qNum": "4b",
+          "questionCode": "MCA_MCS213_2025_DEC_SET1_Q4B"
+        },
+        {
+          "qNum": "5",
+          "questionCode": "MCA_MCS213_2025_DEC_SET1_Q5"
+        },
+        {
+          "qNum": "5a",
+          "questionCode": "MCA_MCS213_2025_DEC_SET1_Q5A"
+        },
+        {
+          "qNum": "5b",
+          "questionCode": "MCA_MCS213_2025_DEC_SET1_Q5B"
+        },
+        {
+          "qNum": "5c",
+          "questionCode": "MCA_MCS213_2025_DEC_SET1_Q5C"
+        },
+        {
+          "qNum": "5d",
+          "questionCode": "MCA_MCS213_2025_DEC_SET1_Q5D"
+        }
+      ],
+      "note": "Note : (i) Question No. 1 is compulsory. (ii) Attempt any three questions from the rest."
+    },
+    {
+      "id": "mcs213_2025_jun",
+      "year": 2025,
+      "session": "June, 2025",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCS213_2025_JUN_SET1_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCS213_2025_JUN_SET1_Q1B"
+        },
+        {
+          "qNum": "1c",
+          "questionCode": "MCA_MCS213_2025_JUN_SET1_Q1C"
+        },
+        {
+          "qNum": "1d",
+          "questionCode": "MCA_MCS213_2025_JUN_SET1_Q1D"
+        },
+        {
+          "qNum": "2a",
+          "questionCode": "MCA_MCS213_2025_JUN_SET1_Q2A"
+        },
+        {
+          "qNum": "2b",
+          "questionCode": "MCA_MCS213_2025_JUN_SET1_Q2B"
+        },
+        {
+          "qNum": "3a",
+          "questionCode": "MCA_MCS213_2025_JUN_SET1_Q3A"
+        },
+        {
+          "qNum": "3b",
+          "questionCode": "MCA_MCS213_2025_JUN_SET1_Q3B"
+        },
+        {
+          "qNum": "4a",
+          "questionCode": "MCA_MCS213_2025_JUN_SET1_Q4A"
+        },
+        {
+          "qNum": "4b",
+          "questionCode": "MCA_MCS213_2025_JUN_SET1_Q4B"
+        },
+        {
+          "qNum": "5a",
+          "questionCode": "MCA_MCS213_2025_JUN_SET1_Q5A"
+        },
+        {
+          "qNum": "5b",
+          "questionCode": "MCA_MCS213_2025_JUN_SET1_Q5B"
+        }
+      ],
+      "note": "Question No. 1 is compulsory. Attempt any three questions from the rest."
+    },
+    {
+      "id": "mcs213_2026_jun",
+      "year": 2026,
+      "session": "June, 2026",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCS213_2026_JUN_SET1_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCS213_2026_JUN_SET1_Q1B"
+        },
+        {
+          "qNum": "1c",
+          "questionCode": "MCA_MCS213_2026_JUN_SET1_Q1C"
+        },
+        {
+          "qNum": "1d",
+          "questionCode": "MCA_MCS213_2026_JUN_SET1_Q1D"
+        },
+        {
+          "qNum": "2a",
+          "questionCode": "MCA_MCS213_2026_JUN_SET1_Q2A"
+        },
+        {
+          "qNum": "2b",
+          "questionCode": "MCA_MCS213_2026_JUN_SET1_Q2B"
+        },
+        {
+          "qNum": "3a",
+          "questionCode": "MCA_MCS213_2026_JUN_SET1_Q3A"
+        },
+        {
+          "qNum": "3b",
+          "questionCode": "MCA_MCS213_2026_JUN_SET1_Q3B"
+        },
+        {
+          "qNum": "4a",
+          "questionCode": "MCA_MCS213_2026_JUN_SET1_Q4A"
+        },
+        {
+          "qNum": "4b",
+          "questionCode": "MCA_MCS213_2026_JUN_SET1_Q4B"
+        },
+        {
+          "qNum": "5",
+          "questionCode": "MCA_MCS213_2026_JUN_SET1_Q5"
+        },
+        {
+          "qNum": "5a",
+          "questionCode": "MCA_MCS213_2026_JUN_SET1_Q5A"
+        },
+        {
+          "qNum": "5b",
+          "questionCode": "MCA_MCS213_2026_JUN_SET1_Q5B"
+        },
+        {
+          "qNum": "5c",
+          "questionCode": "MCA_MCS213_2026_JUN_SET1_Q5C"
+        },
+        {
+          "qNum": "5d",
+          "questionCode": "MCA_MCS213_2026_JUN_SET1_Q5D"
+        }
+      ],
+      "note": "Note : (i) Question No. 1 is compulsory.\n(ii) Attempt and three questions from the rest."
+    }
+  ],
+  "questions": {
+    "MCA_MCS213_2021_DEC_SET1_Q1A": {
+      "marks": 10
+    },
+    "MCA_MCS213_2021_DEC_SET1_Q1B": {
+      "marks": 10
+    },
+    "MCA_MCS213_2021_DEC_SET1_Q1C": {
+      "marks": 10
+    },
+    "MCA_MCS213_2021_DEC_SET1_Q1D": {
+      "marks": 10
+    },
+    "MCA_MCS213_2021_DEC_SET1_Q2A": {
+      "marks": 10
+    },
+    "MCA_MCS213_2021_DEC_SET1_Q2B": {
+      "marks": 10
+    },
+    "MCA_MCS213_2021_DEC_SET1_Q3A": {
+      "marks": 10
+    },
+    "MCA_MCS213_2021_DEC_SET1_Q3B": {
+      "marks": 10
+    },
+    "MCA_MCS213_2021_DEC_SET1_Q4A": {
+      "marks": 10
+    },
+    "MCA_MCS213_2021_DEC_SET1_Q4B": {
+      "marks": 10
+    },
+    "MCA_MCS213_2021_DEC_SET1_Q5A": {
+      "marks": 10
+    },
+    "MCA_MCS213_2021_DEC_SET1_Q5B": {
+      "marks": 10
+    },
+    "MCA_MCS213_2022_DEC_SET1_Q1A": {
+      "marks": 10
+    },
+    "MCA_MCS213_2022_DEC_SET1_Q1B": {
+      "marks": 10
+    },
+    "MCA_MCS213_2022_DEC_SET1_Q1C": {
+      "marks": 10
+    },
+    "MCA_MCS213_2022_DEC_SET1_Q1D": {},
+    "MCA_MCS213_2022_DEC_SET1_Q2A": {},
+    "MCA_MCS213_2022_DEC_SET1_Q2B": {
+      "marks": 10
+    },
+    "MCA_MCS213_2022_DEC_SET1_Q3A": {
+      "marks": 10
+    },
+    "MCA_MCS213_2022_DEC_SET1_Q3B": {
+      "marks": 10
+    },
+    "MCA_MCS213_2022_DEC_SET1_Q4A": {
+      "marks": 10
+    },
+    "MCA_MCS213_2022_DEC_SET1_Q4B": {
+      "marks": 10
+    },
+    "MCA_MCS213_2022_DEC_SET1_Q5A": {
+      "marks": 10
+    },
+    "MCA_MCS213_2022_DEC_SET1_Q5B": {
+      "marks": 10
+    },
+    "MCA_MCS213_2022_JUN_SET1_Q1A": {
+      "marks": 10
+    },
+    "MCA_MCS213_2022_JUN_SET1_Q1B": {
+      "marks": 10
+    },
+    "MCA_MCS213_2022_JUN_SET1_Q1C": {
+      "marks": 10
+    },
+    "MCA_MCS213_2022_JUN_SET1_Q1D": {
+      "marks": 10
+    },
+    "MCA_MCS213_2022_JUN_SET1_Q2A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2022_JUN_SET1_Q2B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2022_JUN_SET1_Q3A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2022_JUN_SET1_Q3B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2022_JUN_SET1_Q4A": {
+      "nature": "DIAGRAM",
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2022_JUN_SET1_Q4B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2022_JUN_SET1_Q5A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2022_JUN_SET1_Q5B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2023_DEC_SET1_Q1A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2023_DEC_SET1_Q1B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2023_DEC_SET1_Q1C": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2023_DEC_SET1_Q1D": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2023_DEC_SET1_Q2A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2023_DEC_SET1_Q2B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2023_DEC_SET1_Q3A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2023_DEC_SET1_Q3B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2023_DEC_SET1_Q4A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2023_DEC_SET1_Q4B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2023_DEC_SET1_Q5": {
+      "marks": 20,
+      "marksLabel": "4×5=20"
+    },
+    "MCA_MCS213_2023_DEC_SET1_Q5A": {},
+    "MCA_MCS213_2023_DEC_SET1_Q5B": {},
+    "MCA_MCS213_2023_DEC_SET1_Q5C": {},
+    "MCA_MCS213_2023_DEC_SET1_Q5D": {},
+    "MCA_MCS213_2023_JUN_SET1_Q1A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2023_JUN_SET1_Q1B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2023_JUN_SET1_Q1C": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2023_JUN_SET1_Q1D": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2023_JUN_SET1_Q2A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2023_JUN_SET1_Q2B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2023_JUN_SET1_Q3A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2023_JUN_SET1_Q3B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2023_JUN_SET1_Q4A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2023_JUN_SET1_Q4B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2023_JUN_SET1_Q5": {
+      "marks": 20,
+      "marksLabel": "4×5=20"
+    },
+    "MCA_MCS213_2023_JUN_SET1_Q5A": {},
+    "MCA_MCS213_2023_JUN_SET1_Q5B": {},
+    "MCA_MCS213_2023_JUN_SET1_Q5C": {},
+    "MCA_MCS213_2023_JUN_SET1_Q5D": {},
+    "MCA_MCS213_2024_DEC_SET1_Q1A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2024_DEC_SET1_Q1B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2024_DEC_SET1_Q1C": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2024_DEC_SET1_Q1D": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2024_DEC_SET1_Q2A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2024_DEC_SET1_Q2B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2024_DEC_SET1_Q3A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2024_DEC_SET1_Q3B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2024_DEC_SET1_Q4A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2024_DEC_SET1_Q4B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2024_DEC_SET1_Q5A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2024_DEC_SET1_Q5B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2024_JUN_SET1_Q1A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2024_JUN_SET1_Q1B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2024_JUN_SET1_Q1C": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2024_JUN_SET1_Q1D": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2024_JUN_SET1_Q2A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2024_JUN_SET1_Q2B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2024_JUN_SET1_Q3A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2024_JUN_SET1_Q3B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2024_JUN_SET1_Q4A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2024_JUN_SET1_Q4B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2024_JUN_SET1_Q5A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2024_JUN_SET1_Q5B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2025_DEC_SET1_Q1A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2025_DEC_SET1_Q1B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2025_DEC_SET1_Q1C": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2025_DEC_SET1_Q1D": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2025_DEC_SET1_Q2A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2025_DEC_SET1_Q2B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2025_DEC_SET1_Q3A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2025_DEC_SET1_Q3B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2025_DEC_SET1_Q4A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2025_DEC_SET1_Q4B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2025_DEC_SET1_Q5": {
+      "marks": 20,
+      "marksLabel": "4×5=20"
+    },
+    "MCA_MCS213_2025_DEC_SET1_Q5A": {},
+    "MCA_MCS213_2025_DEC_SET1_Q5B": {},
+    "MCA_MCS213_2025_DEC_SET1_Q5C": {},
+    "MCA_MCS213_2025_DEC_SET1_Q5D": {},
+    "MCA_MCS213_2025_JUN_SET1_Q1A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2025_JUN_SET1_Q1B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2025_JUN_SET1_Q1C": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2025_JUN_SET1_Q1D": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2025_JUN_SET1_Q2A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2025_JUN_SET1_Q2B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2025_JUN_SET1_Q3A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2025_JUN_SET1_Q3B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2025_JUN_SET1_Q4A": {
+      "nature": "DIAGRAM",
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2025_JUN_SET1_Q4B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2025_JUN_SET1_Q5A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2025_JUN_SET1_Q5B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2026_JUN_SET1_Q1A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2026_JUN_SET1_Q1B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2026_JUN_SET1_Q1C": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2026_JUN_SET1_Q1D": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2026_JUN_SET1_Q2A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2026_JUN_SET1_Q2B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2026_JUN_SET1_Q3A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2026_JUN_SET1_Q3B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2026_JUN_SET1_Q4A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2026_JUN_SET1_Q4B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS213_2026_JUN_SET1_Q5": {
+      "marks": 20,
+      "marksLabel": "4×5=20"
+    },
+    "MCA_MCS213_2026_JUN_SET1_Q5A": {},
+    "MCA_MCS213_2026_JUN_SET1_Q5B": {},
+    "MCA_MCS213_2026_JUN_SET1_Q5C": {},
+    "MCA_MCS213_2026_JUN_SET1_Q5D": {}
+  }
+}

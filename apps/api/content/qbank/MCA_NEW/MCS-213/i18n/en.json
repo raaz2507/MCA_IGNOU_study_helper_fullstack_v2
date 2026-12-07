@@ -1,0 +1,398 @@
+{
+  "MCA_MCS213_2021_DEC_SET1_Q1A": {
+    "question": "Define “Software Review”. What are its types ? Explain them."
+  },
+  "MCA_MCS213_2021_DEC_SET1_Q1B": {
+    "question": "What is Data Dictionary ? Explain with an example."
+  },
+  "MCA_MCS213_2021_DEC_SET1_Q1C": {
+    "question": "List and explain various phases of Waterfall model."
+  },
+  "MCA_MCS213_2021_DEC_SET1_Q1D": {
+    "question": "What is meant by “Functional Requirements” ? How are they different from “Non-functional Requirements” ? Give examples for them."
+  },
+  "MCA_MCS213_2021_DEC_SET1_Q2A": {
+    "question": "What is Black Box Testing ? How does it differ from White Box Testing ?"
+  },
+  "MCA_MCS213_2021_DEC_SET1_Q2B": {
+    "question": "Explain various sections of SRS with an example."
+  },
+  "MCA_MCS213_2021_DEC_SET1_Q3A": {
+    "question": "What are the steps involved in Software Project Estimation ? Explain."
+  },
+  "MCA_MCS213_2021_DEC_SET1_Q3B": {
+    "question": "What is Coupling ? Explain various types of Coupling."
+  },
+  "MCA_MCS213_2021_DEC_SET1_Q4A": {
+    "question": "Draw the first three levels of DFDs for a “Library Information System.” Make necessary assumptions."
+  },
+  "MCA_MCS213_2021_DEC_SET1_Q4B": {
+    "question": "Explain COCOMO model in detail."
+  },
+  "MCA_MCS213_2021_DEC_SET1_Q5A": {
+    "question": "Explain any one of the Risk Management Techniques."
+  },
+  "MCA_MCS213_2021_DEC_SET1_Q5B": {
+    "question": "Explain any techniques for five Requirement Gathering."
+  },
+  "MCA_MCS213_2022_DEC_SET1_Q1A": {
+    "question": "What are the different methods used for estimating cost and efforts required for completing a project successfully ? Explain any one of the methods."
+  },
+  "MCA_MCS213_2022_DEC_SET1_Q1B": {
+    "question": "Explain McCall’s Quality factors."
+  },
+  "MCA_MCS213_2022_DEC_SET1_Q1C": {
+    "question": "Explain various steps involved in Debugging."
+  },
+  "MCA_MCS213_2022_DEC_SET1_Q1D": {
+    "question": "Briefly explain the process of Software Configuration Management."
+  },
+  "MCA_MCS213_2022_DEC_SET1_Q2A": {
+    "question": "Write a short note on ‘‘Human Computer Interface (HCI)’’."
+  },
+  "MCA_MCS213_2022_DEC_SET1_Q2B": {
+    "question": "Develop SRS for a ‘‘Hospital Management System.’’ Make necessary assumptions."
+  },
+  "MCA_MCS213_2022_DEC_SET1_Q3A": {
+    "question": "What is Alpha Testing ? How does it differ from Beta Testing ?"
+  },
+  "MCA_MCS213_2022_DEC_SET1_Q3B": {
+    "question": "Define the term ‘‘Risk’’. Explain different phases of Risk Management."
+  },
+  "MCA_MCS213_2022_DEC_SET1_Q4A": {
+    "question": "Explain any two methods for scheduling of Software Projects."
+  },
+  "MCA_MCS213_2022_DEC_SET1_Q4B": {
+    "question": "What is meant by ‘‘Boundary Value Analysis’’ ? Explain with the help of an example."
+  },
+  "MCA_MCS213_2022_DEC_SET1_Q5A": {
+    "question": "Draw the first 3 levels of DFDs for a ‘‘Student Information System’’. Make necessary assumptions."
+  },
+  "MCA_MCS213_2022_DEC_SET1_Q5B": {
+    "question": "Write a short note on Software Re-engineering."
+  },
+  "MCA_MCS213_2022_JUN_SET1_Q1A": {
+    "question": "Define Cleanroom Software Engineering. What is its significance ? Discuss the underlying principles of Cleanroom-based Software Development."
+  },
+  "MCA_MCS213_2022_JUN_SET1_Q1B": {
+    "question": "List and explain various phases of Spiral Model."
+  },
+  "MCA_MCS213_2022_JUN_SET1_Q1C": {
+    "question": "Write a short note on Cyclomatic Complexity."
+  },
+  "MCA_MCS213_2022_JUN_SET1_Q1D": {
+    "question": "Explain various levels of SEI-CMM."
+  },
+  "MCA_MCS213_2022_JUN_SET1_Q2A": {
+    "question": "What is Unit Testing ? How does it differ from Integration Testing ?"
+  },
+  "MCA_MCS213_2022_JUN_SET1_Q2B": {
+    "question": "Develop SRS for a \"Railway Reservation System\". Make necessary assumptions."
+  },
+  "MCA_MCS213_2022_JUN_SET1_Q3A": {
+    "question": "What is meant by \"Change Management\" ? Explain the process of Change Management."
+  },
+  "MCA_MCS213_2022_JUN_SET1_Q3B": {
+    "question": "What is Cohesion ? Explain various types of Cohesion."
+  },
+  "MCA_MCS213_2022_JUN_SET1_Q4A": {
+    "question": "Draw the first 3-levels of DFD's for a \"Railway Reservation System\". Make necessary assumptions."
+  },
+  "MCA_MCS213_2022_JUN_SET1_Q4B": {
+    "question": "What is meant by \"Verification\" ? How does it differ from \"Validation\" ? Give an example for each."
+  },
+  "MCA_MCS213_2022_JUN_SET1_Q5A": {
+    "question": "What is meant by \"Version Control\" ? Explain with an example."
+  },
+  "MCA_MCS213_2022_JUN_SET1_Q5B": {
+    "question": "Write a short note on \"Baselines\"."
+  },
+  "MCA_MCS213_2023_DEC_SET1_Q1A": {
+    "question": "Describe the architectural design and modular design aspects of software design along with suitable diagrams."
+  },
+  "MCA_MCS213_2023_DEC_SET1_Q1B": {
+    "question": "With the help of an example for each, explain the following Behavioral UML diagrams :\n\n(i) Activity diagram\n\n(ii) Use-case diagram"
+  },
+  "MCA_MCS213_2023_DEC_SET1_Q1C": {
+    "question": "Describe all the phases involved in data science life cycle."
+  },
+  "MCA_MCS213_2023_DEC_SET1_Q1D": {
+    "question": "Define the re-engineering process. Narrate the process of re-engineering along with a block diagram and an example of use-case diagram."
+  },
+  "MCA_MCS213_2023_DEC_SET1_Q2A": {
+    "question": "Define requirements engineering. What are the various tasks and processes involved in it ? Discuss functional and non-functional requirements in context to requirements engineering."
+  },
+  "MCA_MCS213_2023_DEC_SET1_Q2B": {
+    "question": "Define software quality. List and elucidate some of the attributes of software quality."
+  },
+  "MCA_MCS213_2023_DEC_SET1_Q3A": {
+    "question": "With reference to change control, briefly discuss the following :(i) Change Management Process(ii) Change Request(iii) Change Control Report(iv) Change Control Authority(v) Engineering Change Order"
+  },
+  "MCA_MCS213_2023_DEC_SET1_Q3B": {
+    "question": "Define risk management. With reference to risk management, discuss risk manager tool, risk avoidance, risk detection and risk control."
+  },
+  "MCA_MCS213_2023_DEC_SET1_Q4A": {
+    "question": "Discuss the project management related optimizations and development related optimization of First Time Right (FTR) framework."
+  },
+  "MCA_MCS213_2023_DEC_SET1_Q4B": {
+    "question": "What are the basic drivers for innovations in software engineering ? Also list and discuss any two emerging trends in software engineering."
+  },
+  "MCA_MCS213_2023_DEC_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS213_2023_DEC_SET1_Q5A": {
+    "question": "Conversational Interfaces"
+  },
+  "MCA_MCS213_2023_DEC_SET1_Q5B": {
+    "question": "Rapid Mobile Application Development"
+  },
+  "MCA_MCS213_2023_DEC_SET1_Q5C": {
+    "question": "Prototype Model"
+  },
+  "MCA_MCS213_2023_DEC_SET1_Q5D": {
+    "question": "Putnam’s model for estimation"
+  },
+  "MCA_MCS213_2023_JUN_SET1_Q1A": {
+    "question": "Explain the following approaches for the development of mobile applications :\n(i) Native Application Development\n(ii) Rapid Mobile Application Development (RMAD)\n(iii) Progressive Web Applications (PWAs)\nAlso, mention any two advantages for each."
+  },
+  "MCA_MCS213_2023_JUN_SET1_Q1B": {
+    "question": "Discuss the (i) requirements related optimization and (ii) architecture and design related optimizations in context of First Time Right (FTR) framework."
+  },
+  "MCA_MCS213_2023_JUN_SET1_Q1C": {
+    "question": "In context to software project estimation, explain the following (highlighting their main tasks) :\n(i) Estimating the project-size\n(ii) Estimating efforts\n(iii) Estimating the schedule\n(iv) Estimating the total cost"
+  },
+  "MCA_MCS213_2023_JUN_SET1_Q1D": {
+    "question": "Discuss the following software engineering models :\n(i) Waterfall model\n(ii) Spiral model"
+  },
+  "MCA_MCS213_2023_JUN_SET1_Q2A": {
+    "question": "Discuss the Human Computer Interface (HCI) and User Experience (UX) and designing for mobility aspects of software design phase."
+  },
+  "MCA_MCS213_2023_JUN_SET1_Q2B": {
+    "question": "Explain defect metrics and maintainability metrics for measurement of software quality."
+  },
+  "MCA_MCS213_2023_JUN_SET1_Q3A": {
+    "question": "Define cleanroom software engineering. List and explain the principles for the cleanroom based software development."
+  },
+  "MCA_MCS213_2023_JUN_SET1_Q3B": {
+    "question": "Explain the following emerging trends in software engineering highlighting their salient features, tools, technologies, purpose of usage and advantages :\n(i) Low Code and No Code platforms\n(ii) Containerization"
+  },
+  "MCA_MCS213_2023_JUN_SET1_Q4A": {
+    "question": "List and discuss the issues and challenges in management of web-based projects."
+  },
+  "MCA_MCS213_2023_JUN_SET1_Q4B": {
+    "question": "Define CASE tools. What are the various categories of CASE tools available ? Also mention the factors that affect their deployment in an organisation."
+  },
+  "MCA_MCS213_2023_JUN_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS213_2023_JUN_SET1_Q5A": {
+    "question": "Cloud platforms"
+  },
+  "MCA_MCS213_2023_JUN_SET1_Q5B": {
+    "question": "Continuous Delivery Model"
+  },
+  "MCA_MCS213_2023_JUN_SET1_Q5C": {
+    "question": "COCOMO Model"
+  },
+  "MCA_MCS213_2023_JUN_SET1_Q5D": {
+    "question": "Control Flow Graph (CFG) along with an example graph for any programming construct."
+  },
+  "MCA_MCS213_2024_DEC_SET1_Q1A": {
+    "question": "What is Prototyping ? Explain the two types of prototypes. What are the benefits of developing a prototype ?"
+  },
+  "MCA_MCS213_2024_DEC_SET1_Q1B": {
+    "question": "Explain Putnam's model for estimation."
+  },
+  "MCA_MCS213_2024_DEC_SET1_Q1C": {
+    "question": "Explain the way the web applications are developed, tested and deployed."
+  },
+  "MCA_MCS213_2024_DEC_SET1_Q1D": {
+    "question": "What is meant by Software Process Optimization ? Explain architecture and design related optimizations."
+  },
+  "MCA_MCS213_2024_DEC_SET1_Q2A": {
+    "question": "What is Formal Technical Review ? How is it performed ? What are its objectives ?"
+  },
+  "MCA_MCS213_2024_DEC_SET1_Q2B": {
+    "question": "Explain various steps of Debugging."
+  },
+  "MCA_MCS213_2024_DEC_SET1_Q3A": {
+    "question": "What is Cleanroom Software Engineering ? Explain the principles on whom the cleanroom based software development is based on."
+  },
+  "MCA_MCS213_2024_DEC_SET1_Q3B": {
+    "question": "What are CASE tools ? Explain various categories of CASE tools."
+  },
+  "MCA_MCS213_2024_DEC_SET1_Q4A": {
+    "question": "Explain any five elements of Mobile Application Development."
+  },
+  "MCA_MCS213_2024_DEC_SET1_Q4B": {
+    "question": "How are software risks identified ? How are software risks managed ?"
+  },
+  "MCA_MCS213_2024_DEC_SET1_Q5A": {
+    "question": "What is Software Reliability ? What are the assumptions on whom software reliability models are based upon ?"
+  },
+  "MCA_MCS213_2024_DEC_SET1_Q5B": {
+    "question": "What is Cohesion ? Explain various types of cohesion."
+  },
+  "MCA_MCS213_2024_JUN_SET1_Q1A": {
+    "question": "What are the different levels of capability maturity model ? Explain each of the levels."
+  },
+  "MCA_MCS213_2024_JUN_SET1_Q1B": {
+    "question": "What is waterfall model ? Explain different phases of it."
+  },
+  "MCA_MCS213_2024_JUN_SET1_Q1C": {
+    "question": "What is SRS ? In which phase of SDLC is it prepared ? Give SRS outline."
+  },
+  "MCA_MCS213_2024_JUN_SET1_Q1D": {
+    "question": "What is COCOMO model ? Explain different levels of it. What are the three classes of Software projects for whom COCOMO model can be applied ?"
+  },
+  "MCA_MCS213_2024_JUN_SET1_Q2A": {
+    "question": "Define 'Software Quality'. Explain any nine attributes of Software Quality."
+  },
+  "MCA_MCS213_2024_JUN_SET1_Q2B": {
+    "question": "What is White Box testing ? How does it differ from Black Box testing ?"
+  },
+  "MCA_MCS213_2024_JUN_SET1_Q3A": {
+    "question": "Explain the organisation of a Web Application Team."
+  },
+  "MCA_MCS213_2024_JUN_SET1_Q3B": {
+    "question": "Explain any two approaches to the development of a mobile application."
+  },
+  "MCA_MCS213_2024_JUN_SET1_Q4A": {
+    "question": "Explain any two methods of Data Analysis as part of Data Science."
+  },
+  "MCA_MCS213_2024_JUN_SET1_Q4B": {
+    "question": "What is UML ? Explain the classification of UML diagrams."
+  },
+  "MCA_MCS213_2024_JUN_SET1_Q5A": {
+    "question": "Explain the process of Software design."
+  },
+  "MCA_MCS213_2024_JUN_SET1_Q5B": {
+    "question": "What is Re-engineering ? How does it differ from Reverse Engineering ?"
+  },
+  "MCA_MCS213_2025_DEC_SET1_Q1A": {
+    "question": "Explain the Spiral Model in software engineering. Discuss its advantages and disadvantages as compared to the Waterfall Model."
+  },
+  "MCA_MCS213_2025_DEC_SET1_Q1B": {
+    "question": "Discuss the principles of software design and the importance of architectural design in software development."
+  },
+  "MCA_MCS213_2025_DEC_SET1_Q1C": {
+    "question": "Explain the concept of software maintenance. Explain any two different types of maintenance activities."
+  },
+  "MCA_MCS213_2025_DEC_SET1_Q1D": {
+    "question": "Explain the process of software project scheduling. Explain any two tools used for scheduling."
+  },
+  "MCA_MCS213_2025_DEC_SET1_Q2A": {
+    "question": "Discuss the importance of Human-Computer Interaction (HCI) in software design. Explain the key principles of HCI design."
+  },
+  "MCA_MCS213_2025_DEC_SET1_Q2B": {
+    "question": "Explain the concept of software quality metrics and discuss different types of metrics used to measure software quality."
+  },
+  "MCA_MCS213_2025_DEC_SET1_Q3A": {
+    "question": "Define Software Project Management. Explain the COCOMO Model for software project cost estimation."
+  },
+  "MCA_MCS213_2025_DEC_SET1_Q3B": {
+    "question": "Discuss the challenges of managing global software development teams. How can these challenges be addressed ?"
+  },
+  "MCA_MCS213_2025_DEC_SET1_Q4A": {
+    "question": "Explain the concept of software testing and explain any two different types of testing techniques."
+  },
+  "MCA_MCS213_2025_DEC_SET1_Q4B": {
+    "question": "What is risk analysis in software engineering ? Explain the steps involved in risk analysis and provide an example of a risk assessment matrix."
+  },
+  "MCA_MCS213_2025_DEC_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS213_2025_DEC_SET1_Q5A": {
+    "question": "Software Process Improvement (SPI)"
+  },
+  "MCA_MCS213_2025_DEC_SET1_Q5B": {
+    "question": "Software Configuration Management (SCM)"
+  },
+  "MCA_MCS213_2025_DEC_SET1_Q5C": {
+    "question": "Software Reuse"
+  },
+  "MCA_MCS213_2025_DEC_SET1_Q5D": {
+    "question": "Reverse Engineering"
+  },
+  "MCA_MCS213_2025_JUN_SET1_Q1A": {
+    "question": "Discuss the phases of Software Development Life Cycle with the help of an example project."
+  },
+  "MCA_MCS213_2025_JUN_SET1_Q1B": {
+    "question": "Explain the component based software engineering process with an example."
+  },
+  "MCA_MCS213_2025_JUN_SET1_Q1C": {
+    "question": "Define Software Quality. Explain any *four* software quality factors."
+  },
+  "MCA_MCS213_2025_JUN_SET1_Q1D": {
+    "question": "Explain various sections of SRS with an example."
+  },
+  "MCA_MCS213_2025_JUN_SET1_Q2A": {
+    "question": "Define the term 'Risk'. Explain various phases of Risk Management."
+  },
+  "MCA_MCS213_2025_JUN_SET1_Q2B": {
+    "question": "Explain the differences between Black Box Testing and White Box Testing techniques with an example."
+  },
+  "MCA_MCS213_2025_JUN_SET1_Q3A": {
+    "question": "Write a short note on Cyclomatic Complexity."
+  },
+  "MCA_MCS213_2025_JUN_SET1_Q3B": {
+    "question": "What is coupling ? Explain various types of coupling."
+  },
+  "MCA_MCS213_2025_JUN_SET1_Q4A": {
+    "question": "Draw first 3-levels of DFD, for a 'Railway Reservation System'. Make necessary assumptions."
+  },
+  "MCA_MCS213_2025_JUN_SET1_Q4B": {
+    "question": "Explain the COCOMO model of cost estimation."
+  },
+  "MCA_MCS213_2025_JUN_SET1_Q5A": {
+    "question": "How are J2ME applications tested ? What are important features of J2ME ?"
+  },
+  "MCA_MCS213_2025_JUN_SET1_Q5B": {
+    "question": "What is Reverse Engineering ? How does it differ from Re-engineering ?"
+  },
+  "MCA_MCS213_2026_JUN_SET1_Q1A": {
+    "question": "Explain the evolution of software engineering and discuss the key challenges faced in early software development."
+  },
+  "MCA_MCS213_2026_JUN_SET1_Q1B": {
+    "question": "Discuss the principles of software requirements analysis and the challenges faced during the requirements gathering phase."
+  },
+  "MCA_MCS213_2026_JUN_SET1_Q1C": {
+    "question": "Explain the concept of modular design in software engineering. Discuss the advantages and disadvantages of modular design."
+  },
+  "MCA_MCS213_2026_JUN_SET1_Q1D": {
+    "question": "Briefly explain the process of software testing and explain any two levels of testing."
+  },
+  "MCA_MCS213_2026_JUN_SET1_Q2A": {
+    "question": "Discuss the importance of Software Quality Assurance (SQA) in software engineering. Explain the role of SQA tools in ensuring software quality."
+  },
+  "MCA_MCS213_2026_JUN_SET1_Q2B": {
+    "question": "Explain the concept of software re-engineering and its importance in modern software development. Provide an example of a scenario where re-engineering is necessary."
+  },
+  "MCA_MCS213_2026_JUN_SET1_Q3A": {
+    "question": "Define software project cost estimation. Explain the Function Point Analysis (FPA) method for estimating software project size."
+  },
+  "MCA_MCS213_2026_JUN_SET1_Q3B": {
+    "question": "Explain Prototyping Model of Software Development. What are its advantages and disadvantages ?"
+  },
+  "MCA_MCS213_2026_JUN_SET1_Q4A": {
+    "question": "Explain the concept of Software Configuration Management (SCM). Discuss the key activities involved in SCM and their importance in software projects."
+  },
+  "MCA_MCS213_2026_JUN_SET1_Q4B": {
+    "question": "What is risk management in Software Engineering ? Explain the steps involved in risk management and provide an example of a risk mitigation strategy."
+  },
+  "MCA_MCS213_2026_JUN_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS213_2026_JUN_SET1_Q5A": {
+    "question": "Agile Software Development"
+  },
+  "MCA_MCS213_2026_JUN_SET1_Q5B": {
+    "question": "Software Metrics"
+  },
+  "MCA_MCS213_2026_JUN_SET1_Q5C": {
+    "question": "User Experience (UX) Design"
+  },
+  "MCA_MCS213_2026_JUN_SET1_Q5D": {
+    "question": "Re-Engineering"
+  }
+}

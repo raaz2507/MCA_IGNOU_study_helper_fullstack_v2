@@ -15,6 +15,7 @@ import {
 } from "./qbank-content.repository.js";
 import {
 	renderInlineMathText,
+	renderSemanticCircuitSvg,
 	renderSemanticGraphSvg,
 	renderSemanticMathHtml,
 	renderSemanticMatrixHtml,
@@ -44,9 +45,21 @@ const FALLBACK_PAPER_STYLE = `
   .q-text p { margin: 4px 0; }
   .q-marks { flex: 0 0 64px; text-align: right; font-weight: 700; white-space: nowrap; color: #0f172a; padding-bottom: 4px; }
   ol { padding-left: 22px; }
+  ol.main-q-list > li::marker { font-weight: 700; color: #0f172a; }
+  ol.sub-q-list { list-style: none; padding-left: 28px; counter-reset: subq; }
+  ol.sub-q-list > li { display: block; position: relative; counter-increment: subq; }
+  ol.sub-q-list > li::before { content: "(" counter(subq, lower-alpha) ")"; position: absolute; left: -26px; font-weight: 600; color: #0f172a; }
+  ol.sub-q-list > li[data-sub]::before { content: attr(data-sub); }
+  ul.nested-list { list-style: none; padding-left: 22px; margin: 4px 0; }
+  ul.nested-list > li { margin-bottom: 4px; }
+  hr.q-divider { border: none; border-top: 1px dashed rgba(15, 23, 42, 0.16); margin: 14px 0; }
   li { margin-bottom: 10px; }
   header h2, header h3, header h4 { margin: 4px 0; text-align: center; }
   header p { text-align: center; margin: 6px 0; }
+  .section-block { margin: 16px 0 8px; }
+  .section-heading { text-align: center; font-weight: 700; text-decoration: underline; margin: 0 0 4px; font-size: 15px; color: #0f172a; }
+  .section-subtitle { text-align: center; font-weight: 600; margin: 0 0 6px; font-size: 13.5px; color: #334155; }
+  .section-note { margin: 4px 0 8px; font-style: italic; }
   table { width: 100%; border-collapse: collapse; margin: 12px 0; }
   th, td { border: 1px solid #cbd5e1; padding: 8px 10px; text-align: left; }
   pre, code { background: #f8fafc; border-radius: 6px; padding: 2px 6px; font-family: Consolas, monospace; }
@@ -127,11 +140,27 @@ function escapeHtml(raw: string): string {
 
 function renderMediaItemHtml(item: QBankMediaItem, subjDir?: string): string {
 	if (item.kind === "table") {
-		const thead = (item.headers ?? []).map((h) => `<th>${escapeHtml(String(h))}</th>`).join("");
+		const thead = item.headerRows?.length
+			? item.headerRows
+					.map(
+						(hRow) =>
+							`<tr>${hRow
+								.map((cell) => {
+									const cs = cell.colspan && cell.colspan > 1 ? ` colspan="${cell.colspan}"` : "";
+									const rs = cell.rowspan && cell.rowspan > 1 ? ` rowspan="${cell.rowspan}"` : "";
+									return `<th${cs}${rs}>${renderInlineMathText(String(cell.text))}</th>`;
+								})
+								.join("")}</tr>`
+					)
+					.join("")
+			: `<tr>${(item.headers ?? []).map((h) => `<th>${renderInlineMathText(String(h))}</th>`).join("")}</tr>`;
 		const tbody = (item.rows ?? [])
-			.map((row) => `<tr>${row.map((cell) => `<td>${escapeHtml(String(cell))}</td>`).join("")}</tr>`)
+			.map((row) => `<tr>${row.map((cell) => `<td>${renderInlineMathText(String(cell)).replace(/\n/g, "<br/>")}</td>`).join("")}</tr>`)
 			.join("");
-		return `<div style="overflow-x:auto;margin:14px 0;"><table><thead><tr>${thead}</tr></thead><tbody>${tbody}</tbody></table></div>`;
+		const titleHtml = (item as { title?: string }).title
+			? `<div style="text-align:center;font-weight:700;margin-bottom:6px;">${escapeHtml(String((item as { title?: string }).title))}</div>`
+			: "";
+		return `<div style="overflow-x:auto;margin:14px 0;">${titleHtml}<table><thead>${thead}</thead><tbody>${tbody}</tbody></table></div>`;
 	}
 	if (item.kind === "graph") {
 		return renderSemanticGraphSvg(item);
@@ -144,6 +173,9 @@ function renderMediaItemHtml(item: QBankMediaItem, subjDir?: string): string {
 	}
 	if (item.kind === "math") {
 		return renderSemanticMathHtml(item);
+	}
+	if (item.kind === "circuit") {
+		return renderSemanticCircuitSvg(item);
 	}
 	if (item.kind === "svg") {
 		let svg = item.content || "";
@@ -191,13 +223,19 @@ function renderQuestionPromptHtml(
 ): string {
 	const rendered = renderInlineMathText(text);
 	const marksHtml = marks !== undefined && marks !== "" ? `[${escapeHtml(String(marks))}]` : "";
-	const lines = rendered.split(/\n+/).map((l) => l.trim()).filter(Boolean);
+	const rawLines = rendered.split(/\n+/).map((l) => l.trim()).filter(Boolean);
+	const lines = rawLines.flatMap((l) =>
+		/^\((?:i|ii|iii|iv|v|vi|vii|viii|ix|x)\)\s+/i.test(l)
+			? l.split(/\s+(?=\((?:ii|iii|iv|v|vi|vii|viii|ix|x)\)\s+)/i)
+			: [l]
+	);
 
 	const mediaTokenRe = /^\{\{MEDIA:([^}]+)\}\}$/;
 	const mediaById = new Map((media ?? []).map((m) => [m.id, m]));
 	const textParts: string[] = [];
 	const trailingMedia: string[] = [];
 	let seenText = false;
+	let hasInnerSubMarks = false;
 
 	for (const line of lines) {
 		const mMatch = line.match(mediaTokenRe);
@@ -217,8 +255,39 @@ function renderQuestionPromptHtml(
 					pLine = pLine.replace(`{{MEDIA:${m.id}}}`, renderMediaItemHtml(m, subjDir));
 				}
 			}
-			textParts.push(`<p>${pLine}</p>`);
+			const boldLead = (s: string): string =>
+				s.replace(/^(\([ivxlcdm]+\)|\([a-z]\))\s+/i, "<strong>$1</strong> ");
+			const isRomanLine = /^\((?:i|ii|iii|iv|v|vi|vii|viii|ix|x)\)\s+/i.test(pLine);
+			const isAlphaLine = !isRomanLine && /^\([a-z]\)\s+/i.test(pLine);
+			const isBulletLine = /^[•▪❖]\s+/.test(pLine);
+			const subMarksM = pLine.match(/^(.*?)\s+\[(\d+(?:\s*[+×]\s*\d+)*)\]$/);
+			if (subMarksM) {
+				hasInnerSubMarks = true;
+				textParts.push(
+					`<div class="q-row"><div class="q-text"><p>${boldLead(subMarksM[1]!)}</p></div><div class="q-marks">[${subMarksM[2]}]</div></div>`
+				);
+			} else if (isRomanLine || isAlphaLine || isBulletLine) {
+				textParts.push(`<ul class="nested-list"><li>${boldLead(pLine)}</li></ul>`);
+			} else if (
+				textParts.length > 0 &&
+				textParts[textParts.length - 1]!.startsWith('<ul class="nested-list"><li>') &&
+				!/^(?:You may use|Write approximately)\b/i.test(pLine)
+			) {
+				const prevLi = textParts[textParts.length - 1]!;
+				textParts[textParts.length - 1] = prevLi.replace(/<\/li><\/ul>$/, `<br/>${boldLead(pLine)}</li></ul>`);
+			} else {
+				textParts.push(`<p>${boldLead(pLine)}</p>`);
+			}
 		}
+	}
+
+	if (hasInnerSubMarks && textParts.length > 0) {
+		const firstPart = textParts[0]!;
+		const restParts = textParts.slice(1).join("");
+		const topRow = marksHtml
+			? `<div class="q-row"><div class="q-text">${firstPart}</div><div class="q-marks">${marksHtml}</div></div>`
+			: firstPart;
+		return `${topRow}${restParts}${trailingMedia.join("")}`;
 	}
 
 	const rowHtml = `<div class="q-row"><div class="q-text">${textParts.join("")}</div><div class="q-marks">${marksHtml}</div></div>`;
@@ -245,29 +314,84 @@ function renderQBankHtmlDocument(
 				grouped.set(mainNum, list);
 			}
 
-			const questionsHtml = Array.from(grouped.entries())
-				.sort((a, b) => a[0] - b[0])
-				.map(([, subItems]) => {
-					const inner =
-						subItems.length > 1 || subItems[0]?.sub
-							? `<ol type="a">${subItems
-									.map((s) => {
-										const qMeta = metadata.questions[s.questionCode];
-										const qText = primaryI18n[s.questionCode]?.question ?? fallbackI18n[s.questionCode]?.question ?? s.questionCode;
-										const resolvedMedia = resolveQuestionMedia(qMeta?.media, diagrams);
-										return `<li>${renderQuestionPromptHtml(qText, qMeta?.marksLabel ?? qMeta?.marks, resolvedMedia, subjDir)}</li>`;
-									})
-									.join("")}</ol>`
-							: (() => {
-									const s = subItems[0]!;
-									const qMeta = metadata.questions[s.questionCode];
-									const qText = primaryI18n[s.questionCode]?.question ?? fallbackI18n[s.questionCode]?.question ?? s.questionCode;
-									const resolvedMedia = resolveQuestionMedia(qMeta?.media, diagrams);
-									return renderQuestionPromptHtml(qText, qMeta?.marksLabel ?? qMeta?.marks, resolvedMedia, subjDir);
-								})();
-					return `<li>${inner}</li>`;
-				})
-				.join("<hr />");
+			const sortedMains = Array.from(grouped.entries()).sort((a, b) => a[0] - b[0]);
+			const bodyChunks: string[] = [];
+			let openOl = false;
+			let olItems: string[] = [];
+
+			const flushOl = () => {
+				if (openOl && olItems.length) {
+					bodyChunks.push(olItems.join('<hr class="q-divider" />') + "</ol>");
+					olItems = [];
+					openOl = false;
+				}
+			};
+
+			for (const [mainNum, subItems] of sortedMains) {
+				const parentStem = subItems.length > 1 ? subItems.find((s) => s.sub === "") : undefined;
+				const actualSubs = parentStem ? subItems.filter((s) => s.sub !== "") : subItems;
+				const firstCode = (parentStem ?? actualSubs[0])?.questionCode;
+				let sectionBannerHtml = "";
+				let strippedFirstText: string | null = null;
+
+				if (firstCode) {
+					const rawFirst = primaryI18n[firstCode]?.question ?? fallbackI18n[firstCode]?.question ?? "";
+					const firstLines = rawFirst.split(/\r?\n/);
+					if (firstLines.length > 1 && /^SECTION[\s\-–:]*(?:\d+|[A-Z])\b/i.test(firstLines[0]!.trim())) {
+						const secHeading = firstLines[0]!.trim();
+						let idxLine = 1;
+						let secSub = "";
+						if (idxLine < firstLines.length && /^\([^)]+\)$/.test(firstLines[idxLine]!.trim())) {
+							secSub = firstLines[idxLine]!.trim();
+							idxLine += 1;
+						}
+						let secNote = "";
+						if (idxLine < firstLines.length && /^Note\s*:/i.test(firstLines[idxLine]!.trim())) {
+							secNote = firstLines[idxLine]!.trim();
+							idxLine += 1;
+						}
+						let remaining = firstLines.slice(idxLine).join("\n").trim();
+						remaining = remaining.replace(new RegExp(`^${mainNum}\\.\\s+`), "").trim();
+						if (remaining) {
+							strippedFirstText = remaining;
+							sectionBannerHtml = `<div class="section-block"><h4 class="section-heading">${escapeHtml(secHeading)}</h4>${
+								secSub ? `<div class="section-subtitle">${escapeHtml(secSub)}</div>` : ""
+							}${
+								secNote
+									? `<p class="section-note"><em>${escapeHtml(secNote).replace(/^(Note\s*:)/i, "<strong>$1</strong>")}</em></p>`
+									: ""
+							}</div>`;
+						}
+					}
+				}
+
+				if (sectionBannerHtml) {
+					flushOl();
+					bodyChunks.push(sectionBannerHtml);
+				}
+				if (!openOl) {
+					bodyChunks.push(`<ol type="1" start="${mainNum}" class="main-q-list">`);
+					openOl = true;
+				}
+
+				const renderItem = (s: { sub: string; questionCode: string }) => {
+					const qMeta = metadata.questions[s.questionCode];
+					const rawText = primaryI18n[s.questionCode]?.question ?? fallbackI18n[s.questionCode]?.question ?? s.questionCode;
+					const qText = s.questionCode === firstCode && strippedFirstText !== null ? strippedFirstText : rawText;
+					const resolvedMedia = resolveQuestionMedia(qMeta?.media, diagrams);
+					return renderQuestionPromptHtml(qText, qMeta?.marksLabel ?? qMeta?.marks, resolvedMedia, subjDir);
+				};
+				const stemHtml = parentStem ? renderItem(parentStem) : "";
+				const inner =
+					actualSubs.length > 1 || actualSubs[0]?.sub
+						? `${stemHtml}<ol class="sub-q-list">${actualSubs
+								.map((s) => `<li${s.sub ? ` data-sub="(${escapeHtml(s.sub)})"` : ""}>${renderItem(s)}</li>`)
+								.join("")}</ol>`
+						: renderItem(actualSubs[0]!);
+				olItems.push(`<li value="${mainNum}">${inner}</li>`);
+			}
+			flushOl();
+			const questionsHtml = bodyChunks.join("");
 
 			const scannedHtml =
 				!paper.items.length && paper.scannedPages?.length && subjDir
@@ -282,16 +406,30 @@ function renderQBankHtmlDocument(
 							.join("")
 					: "";
 
-			const bodyContentHtml = scannedHtml || `<ol type="1">${questionsHtml}</ol>`;
+			const bodyContentHtml = scannedHtml || questionsHtml;
 			const weightageText = def.weightage ? ` (Weightage: ${escapeHtml(def.weightage)})` : "";
-			const noteText = paper.note ?? def.note;
+			const noteText = (paper.note ?? def.note ?? "").trim();
+			const formatNoteHtml = (raw: string): string => {
+				if (!raw) return "";
+				const parts = raw
+					.split(/\r?\n|\s+(?=\((?:ii|iii|iv|v)\)\s+|\b[2-9]\.\s+)/i)
+					.map((p) => p.trim())
+					.filter(Boolean);
+				if (parts.length <= 1) {
+					return `<p><em>Note: ${escapeHtml(raw)}</em></p>`;
+				}
+				const linesHtml = parts
+					.map((p) => `<div>${escapeHtml(p).replace(/^(\([ivxlcdm]+\)|\d+\.)\s+/i, "<strong>$1</strong> ")}</div>`)
+					.join("");
+				return `<div style="display:inline-flex;gap:8px;justify-content:center;text-align:left;font-style:italic;margin-top:4px;"><span><strong>Note:</strong></span><div>${linesHtml}</div></div>`;
+			};
 			return `<div class="page" data-set="${idx + 1}" id="${escapeHtml(paper.id)}">
 				<header data-set="${idx + 1}">
 					<h2>${escapeHtml(def.programTitle)}</h2>
 					<h3>Term-End Examination: ${escapeHtml(paper.session)}</h3>
 					<h4>${escapeHtml(def.subjectLine)}</h4>
 					<p><strong>Time:</strong> ${escapeHtml(def.time)} | <strong>Maximum Marks:</strong> ${def.maxMarks}${weightageText}</p>
-					${noteText ? `<p><em>Note: ${escapeHtml(noteText)}</em></p>` : ""}
+					${formatNoteHtml(noteText)}
 				</header>
 				<hr />
 				${bodyContentHtml}

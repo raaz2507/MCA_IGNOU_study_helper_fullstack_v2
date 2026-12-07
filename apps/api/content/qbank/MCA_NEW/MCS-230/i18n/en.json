@@ -1,0 +1,452 @@
+{
+  "MCA_MCS230_2022_DEC_SET1_Q1A": {
+    "question": "Differentiate between Analog Image and Digital Image. Also, explain the term Image File Format. Mention some of the frequently used image file formats."
+  },
+  "MCA_MCS230_2022_DEC_SET1_Q1B": {
+    "question": "How does digital image relate to signals ? Give definition of 1-D and 2-D signals and explain how a 2-D image is expressed in terms of 2-D signals."
+  },
+  "MCA_MCS230_2022_DEC_SET1_Q1C": {
+    "question": "Explain Discrete Fourier Transform (DFT). Your explanation must include the properties of DFT. Construct a DFT matrix of Order 2."
+  },
+  "MCA_MCS230_2022_DEC_SET1_Q1D": {
+    "question": "Compare Image Enhancement with Image Restoration. Explain the term “Image Degradation” and define the various types of degradations in any image."
+  },
+  "MCA_MCS230_2022_DEC_SET1_Q1E": {
+    "question": "What is a Discriminant Function ? Compare Linear Discriminant function with Quadratic Discriminant function. Give properties and utility of Linear Discriminant function."
+  },
+  "MCA_MCS230_2022_DEC_SET1_Q2A": {
+    "question": "Compare Sampling and Quantization in context of image digitization. Also, state Shannon-Nyquist theorem and discuss its role in sampling process of any image."
+  },
+  "MCA_MCS230_2022_DEC_SET1_Q2B": {
+    "question": "If the physical size of a medical image is 8 × 8 inches and the sampling resolution is 5 cycles/mm, then how many pixels per cycle are required to have a better quality image ? Will an image of size 256 × 256 be enough ?"
+  },
+  "MCA_MCS230_2022_DEC_SET1_Q2C": {
+    "question": "Explain the term “Contrast Stretching.” How does contrast stretching contribute to image enhancement ? Also, discuss the fundamental characteristics of image, i.e., contrast, brightness and intensity."
+  },
+  "MCA_MCS230_2022_DEC_SET1_Q3A": {
+    "question": "Explain Haar transform, with suitable example. Compute the discrete Haar transform of a 2 × 2 matrix, given N = 2."
+  },
+  "MCA_MCS230_2022_DEC_SET1_Q3B": {
+    "question": "Explain how image enhancement is better in the frequency domain as compared to spatial domain. Differentiate between image smoothening filters and image sharpening filters."
+  },
+  "MCA_MCS230_2022_DEC_SET1_Q3C": {
+    "question": "Explain RGB model, with suitable diagram."
+  },
+  "MCA_MCS230_2022_DEC_SET1_Q4A": {
+    "question": "Explain Euclidean Distance Classifier. Write the assumptions under which it turns out that optimal Bayesian classifier is equivalent to minimum Euclidean distance classifier."
+  },
+  "MCA_MCS230_2022_DEC_SET1_Q4B": {
+    "question": "Differentiate between the following clustering methods :\n(i) Hierarchical and Non-Hierarchical methods\n(ii) Agglomerative and Divisive methods"
+  },
+  "MCA_MCS230_2022_DEC_SET1_Q4C": {
+    "question": "Describe the following quantities used to represent any colour :\n(i) Chromaticity\n(ii) Intensity"
+  },
+  "MCA_MCS230_2022_DEC_SET1_Q5": {
+    "question": "Write short notes on any five of the following :"
+  },
+  "MCA_MCS230_2022_DEC_SET1_Q5A": {
+    "question": "Image representation using pixel model"
+  },
+  "MCA_MCS230_2022_DEC_SET1_Q5B": {
+    "question": "Binary images"
+  },
+  "MCA_MCS230_2022_DEC_SET1_Q5C": {
+    "question": "Intensity resolution"
+  },
+  "MCA_MCS230_2022_DEC_SET1_Q5D": {
+    "question": "Butterworth low-pass filter"
+  },
+  "MCA_MCS230_2022_DEC_SET1_Q5E": {
+    "question": "Salt and Pepper noise"
+  },
+  "MCA_MCS230_2022_DEC_SET1_Q5F": {
+    "question": "Mean filters"
+  },
+  "MCA_MCS230_2023_DEC_SET1_Q1A": {
+    "question": "What is an imaging system ? Compare direct imaging system with the indirect imaging system. Also, explain the term ‘image digitization’."
+  },
+  "MCA_MCS230_2023_DEC_SET1_Q1B": {
+    "question": "Compare orthogonal transform and unitary transform. Also, discuss the properties of both the transforms."
+  },
+  "MCA_MCS230_2023_DEC_SET1_Q1C": {
+    "question": "Explain the term ‘Wavelet’ with suitable example. Give properties of wavelets. Differentiate between continuous wavelet transform and discrete wavelet transform."
+  },
+  "MCA_MCS230_2023_DEC_SET1_Q1D": {
+    "question": "Why do we need to transform an image from spatial domain to frequency domain ? Discuss the various categories of frequency domain filters. Also, list the filters under each category."
+  },
+  "MCA_MCS230_2023_DEC_SET1_Q1E": {
+    "question": "Compare unsupervised learning techniques with supervised learning techniques. Explain the different categories of supervised machine learning algorithms. Also draw block diagram for classical taxonomy of clustering methods."
+  },
+  "MCA_MCS230_2023_DEC_SET1_Q2A": {
+    "question": "What is sampling ? Explain the role of sampling in image digitization, with suitable example."
+  },
+  "MCA_MCS230_2023_DEC_SET1_Q2B": {
+    "question": "Given a gray scale image with aspect ratio of $6 : 2$ and pixel resolution of $480000$ pixels. Calculate the following :\n(i) Dimensions of image\n(ii) Size of image"
+  },
+  "MCA_MCS230_2023_DEC_SET1_Q2C": {
+    "question": "Write expression for forward and inverse orthogonal transform of an (N × N) image $f(x, y)$. Given orthogonal matrix $(A) = \\frac{1}{\\sqrt{2}} \\begin{bmatrix} 1 & 1 \\\\ 1 & -1 \\end{bmatrix}$ and image matrix $f = \\begin{bmatrix} 1 & 3 \\\\ 5 & 7 \\end{bmatrix}$, determine orthogonal transform and its inverse."
+  },
+  "MCA_MCS230_2023_DEC_SET1_Q3A": {
+    "question": "Explain Discrete Fourier Transform (DFT). Discuss the properties of DFT. Compute the 2-D DFD of the 2 × 2 image $f(x, y) = \\begin{bmatrix} 1 & 1 \\\\ 1 & 1 \\end{bmatrix}$."
+  },
+  "MCA_MCS230_2023_DEC_SET1_Q3B": {
+    "question": "What do you understand by shifting the centre of the spectrum ? Why is it required ? Write the steps to carry out filtering in frequency domain."
+  },
+  "MCA_MCS230_2023_DEC_SET1_Q3C": {
+    "question": "Explain CMY and CMYK colour models."
+  },
+  "MCA_MCS230_2023_DEC_SET1_Q4A": {
+    "question": "Draw a block diagram to show the learning phases of a supervised learning algorithm. Also, write steps to explain the process of applying supervised machine learning to a real world problem."
+  },
+  "MCA_MCS230_2023_DEC_SET1_Q4B": {
+    "question": "Explain Agglomerative Hierarchical Clustering. Write steps of general agglomerative clustering algorithm. Also discuss single-link and complete link type of agglomerative clustering."
+  },
+  "MCA_MCS230_2023_DEC_SET1_Q4C": {
+    "question": "Describe the following quantities, used to represent any colour :\n(i) Brightness\n(ii) Contrast"
+  },
+  "MCA_MCS230_2023_DEC_SET1_Q5": {
+    "question": "Write short notes on any five of the following :"
+  },
+  "MCA_MCS230_2023_DEC_SET1_Q5A": {
+    "question": "Classification of images on the basis of attributes"
+  },
+  "MCA_MCS230_2023_DEC_SET1_Q5B": {
+    "question": "Pseudo colour images"
+  },
+  "MCA_MCS230_2023_DEC_SET1_Q5C": {
+    "question": "Pixel resolution"
+  },
+  "MCA_MCS230_2023_DEC_SET1_Q5D": {
+    "question": "Gaussian low pass filter"
+  },
+  "MCA_MCS230_2023_DEC_SET1_Q5E": {
+    "question": "Rayleigh noise"
+  },
+  "MCA_MCS230_2023_DEC_SET1_Q5F": {
+    "question": "Median filters"
+  },
+  "MCA_MCS230_2023_JUN_SET1_Q1A": {
+    "question": "Explain the term “Image Acquisition.” Compare optical image processing, analog image processing and digital image processing."
+  },
+  "MCA_MCS230_2023_JUN_SET1_Q1B": {
+    "question": "Explain the term “Image transformation”. Also, give its importance in context of digital image processing. Write key steps for image transformation from the spatial domain to frequency domain."
+  },
+  "MCA_MCS230_2023_JUN_SET1_Q1C": {
+    "question": "Explain Discrete Cosine Transform (DCT). Give advantage of DCT over DFT. Compute DCT matrix of order 2."
+  },
+  "MCA_MCS230_2023_JUN_SET1_Q1D": {
+    "question": "What are smoothening filters ? How do they differ from the sharpening filters ? Briefly discuss the role of low pass filters and high pass filter in image restoration."
+  },
+  "MCA_MCS230_2023_JUN_SET1_Q1E": {
+    "question": "Explain Bayes’ theorem with suitable example. Also, discuss the role of Bayes’ theorem in Bayes’ classifier. Give the properties of Bayes’ classifier."
+  },
+  "MCA_MCS230_2023_JUN_SET1_Q2A": {
+    "question": "What is image digitization ? Explain the role of quantization in the image digitization, with the help of an example."
+  },
+  "MCA_MCS230_2023_JUN_SET1_Q2B": {
+    "question": "Given, the dimension of an image as $5 × 8$ inches$^2$ and the frequency of 500 dots per inch exists in each direction. Determine the number of samples required to preserve the information in the image. Also, discuss the term 'Pixelization error.'"
+  },
+  "MCA_MCS230_2023_JUN_SET1_Q2C": {
+    "question": "What do you understand by the term image enhancement ? Specify the objectives of image enhancement techniques. Explain the types of image enhancement techniques with a suitable example for each."
+  },
+  "MCA_MCS230_2023_JUN_SET1_Q3A": {
+    "question": "How do wavelets differ from waves ? Explain the properties, possessed by a function to be called as wavelet. Compare wavelet transform with the Fourier transform."
+  },
+  "MCA_MCS230_2023_JUN_SET1_Q3B": {
+    "question": "Explain image degradation model with suitable block diagram. How noise relates to image degradation ? Explain any one noise model."
+  },
+  "MCA_MCS230_2023_JUN_SET1_Q3C": {
+    "question": "Explain HSI colour model with suitable diagram."
+  },
+  "MCA_MCS230_2023_JUN_SET1_Q4A": {
+    "question": "Explain Linear Discrimination Function. How does it relate or differ from piecewise linear discriminant functions ? Write properties of Linear Discriminant Analysis (LDA)."
+  },
+  "MCA_MCS230_2023_JUN_SET1_Q4B": {
+    "question": "Explain the following : \n(i) Partition based clustering \n(ii) K-means clustering"
+  },
+  "MCA_MCS230_2023_JUN_SET1_Q4C": {
+    "question": "Describe the following quantities, used to represent any colour : \n(i) Hue \n(ii) Saturation"
+  },
+  "MCA_MCS230_2023_JUN_SET1_Q5": {
+    "question": "Write short notes on any five of the following :"
+  },
+  "MCA_MCS230_2023_JUN_SET1_Q5A": {
+    "question": "Image representation using vector model"
+  },
+  "MCA_MCS230_2023_JUN_SET1_Q5B": {
+    "question": "True colour images"
+  },
+  "MCA_MCS230_2023_JUN_SET1_Q5C": {
+    "question": "Spatial resolution"
+  },
+  "MCA_MCS230_2023_JUN_SET1_Q5D": {
+    "question": "Ideal low pass filter"
+  },
+  "MCA_MCS230_2023_JUN_SET1_Q5E": {
+    "question": "Gaussian noise"
+  },
+  "MCA_MCS230_2023_JUN_SET1_Q5F": {
+    "question": "Band Pass filter"
+  },
+  "MCA_MCS230_2024_DEC_SET1_Q1A": {
+    "question": "Differentiate between direct and indirect imaging system."
+  },
+  "MCA_MCS230_2024_DEC_SET1_Q1B": {
+    "question": "The dimension of an image is 5×8 inches and the frequency is 500 dots per inch in each direction. Find the number of samples required to preserve the information in the image."
+  },
+  "MCA_MCS230_2024_DEC_SET1_Q1C": {
+    "question": "What are the two types of image enhancements ? Define them with the help of suitable examples."
+  },
+  "MCA_MCS230_2024_DEC_SET1_Q1D": {
+    "question": "Compute the discrete cosine transform (DCT) matrix for order 2."
+  },
+  "MCA_MCS230_2024_DEC_SET1_Q1E": {
+    "question": "Compare between the Continuous Wavelet Transform and Discrete Wavelet Transform."
+  },
+  "MCA_MCS230_2024_DEC_SET1_Q1F": {
+    "question": "In a RGB image, the R and B components are at mid and the G component is at 1, then which colour would be seen by a person ?"
+  },
+  "MCA_MCS230_2024_DEC_SET1_Q1G": {
+    "question": "What are the basic properties of Linear Discrimination Function ?"
+  },
+  "MCA_MCS230_2024_DEC_SET1_Q1H": {
+    "question": "What are different distance measures used for clustering ? Explain with suitable examples."
+  },
+  "MCA_MCS230_2024_DEC_SET1_Q2A": {
+    "question": "For a sample mobile phone with height and width resolution as 1080×1920 pixels, and the diagonal size of 5.0 inches, calculate pixel density in pixel per inch."
+  },
+  "MCA_MCS230_2024_DEC_SET1_Q2B": {
+    "question": "What is meant by Laplacian filter ? Using the second derivative, develop a Laplacian mask for image sharpening."
+  },
+  "MCA_MCS230_2024_DEC_SET1_Q3A": {
+    "question": "What is the role of Histogram equalization in image enhancement ? Why this technique yields a flat histogram ?"
+  },
+  "MCA_MCS230_2024_DEC_SET1_Q3B": {
+    "question": "Discuss the applications of low pass filters."
+  },
+  "MCA_MCS230_2024_DEC_SET1_Q4A": {
+    "question": "Explain the types of noises based on its probability distribution."
+  },
+  "MCA_MCS230_2024_DEC_SET1_Q4B": {
+    "question": "Consider the coordinates of warm white (0.45, 0.4) and coordinates of deep blue (0.15, 0.2). Find the percentage of the three colours Red (R), Green (G) and Blue (B) using the information given above."
+  },
+  "MCA_MCS230_2024_DEC_SET1_Q5A": {
+    "question": "Explain single link and complete link clustering with the help of a suitable example."
+  },
+  "MCA_MCS230_2024_DEC_SET1_Q5B": {
+    "question": "Explain Frogy’s algorithm of clustering with the help of a suitable example."
+  },
+  "MCA_MCS230_2024_JUN_SET1_Q1A": {
+    "question": "Explain briefly the optical image processing, analog image processing and digital image processing."
+  },
+  "MCA_MCS230_2024_JUN_SET1_Q1B": {
+    "question": "What is the role of sampling and quantization in the process of digitization ?"
+  },
+  "MCA_MCS230_2024_JUN_SET1_Q1C": {
+    "question": "Discuss the importance of image enhancement in image processing."
+  },
+  "MCA_MCS230_2024_JUN_SET1_Q1D": {
+    "question": "Compute discrete Fourier transform of the 1 D sequence f(x) = [1, 0, -1, 0]."
+  },
+  "MCA_MCS230_2024_JUN_SET1_Q1E": {
+    "question": "What are basic properties of Fourier transform ? Discuss in brief."
+  },
+  "MCA_MCS230_2024_JUN_SET1_Q1F": {
+    "question": "Explain in brief the inverse filtering approach and its limitations in image restoration."
+  },
+  "MCA_MCS230_2024_JUN_SET1_Q1G": {
+    "question": "What are the basic properties of Bayes classifiers ?"
+  },
+  "MCA_MCS230_2024_JUN_SET1_Q1H": {
+    "question": "Differentiate between supervised and unsupervised learning approaches with the help of an example."
+  },
+  "MCA_MCS230_2024_JUN_SET1_Q2A": {
+    "question": "Given an image is a gray scale image with aspect ratio of 6 : 2 and pixel resolution of 480000 pixels. Calculate the following :\n(i) Resolve pixel resolution to calculate the dimensions of image.\n(ii) The size of the image."
+  },
+  "MCA_MCS230_2024_JUN_SET1_Q2B": {
+    "question": "Write short notes on the following :\n(i) Image processing and computer graphics\n(ii) Image processing and machine vision\n(iii) Image processing and video processing"
+  },
+  "MCA_MCS230_2024_JUN_SET1_Q3A": {
+    "question": "Define the concept of Histogram matching with an appropriate example."
+  },
+  "MCA_MCS230_2024_JUN_SET1_Q3B": {
+    "question": "Explain image degradation and also discuss the types of image degradation in detail."
+  },
+  "MCA_MCS230_2024_JUN_SET1_Q4A": {
+    "question": "Write short notes on the following :\n(i) Gaussian Noise\n(ii) Rayleigh Noise\n(iii) Gamma Noise"
+  },
+  "MCA_MCS230_2024_JUN_SET1_Q4B": {
+    "question": "Describe how the grey levels vary in RGB primary images that make up the font face of the colour cube."
+  },
+  "MCA_MCS230_2024_JUN_SET1_Q5A": {
+    "question": "Explain K-means clustering algorithm with a suitable example."
+  },
+  "MCA_MCS230_2024_JUN_SET1_Q5B": {
+    "question": "Write short notes on the following :\n(i) Feature Vector\n(ii) Feature Space\n(iii) Decision Region and Decision Boundary\n(iv) Hyberplanes and Hypersurfaces"
+  },
+  "MCA_MCS230_2025_DEC_SET1_Q1A": {
+    "question": "What do you mean by Image Acquisition? Explain the various types of imaging and data acquisition systems."
+  },
+  "MCA_MCS230_2025_DEC_SET1_Q1B": {
+    "question": "Explain the significance of image enhancement in the spatial domain. Provide detailed explanations of at least three common techniques used for image enhancement, and elucidate how these techniques operate to improve the visual quality of an image. Include real-world examples to illustrate their effectiveness."
+  },
+  "MCA_MCS230_2025_DEC_SET1_Q1C": {
+    "question": "Discuss the evolution and recent advancement in computer vision technology. Highlight key breakthroughs that have shaped the field, such as Deep Learning. Explain how these advancements have improved the capabilities of both single and multi-camera systems, leading to more robust and sophisticated applications in fields like autonomous vehicles, robotics and healthcare."
+  },
+  "MCA_MCS230_2025_DEC_SET1_Q1D": {
+    "question": "What are the different categories of supervised learning algorithms ? Discuss any five differences between supervised and unsupervised machine learning techniques."
+  },
+  "MCA_MCS230_2025_DEC_SET1_Q1E": {
+    "question": "Compare low-pass and high-pass frequency domain filters. How do these filters affect the frequency content of an image, and what are their respective applications in image processing ?"
+  },
+  "MCA_MCS230_2025_DEC_SET1_Q2A": {
+    "question": "Compare the Discrete Fourier Transform, Discrete Cosine Transform, and Discrete Wavelet Transform. Highlight the strengths and weaknesses of each transform in terms of their applications, computational efficiency and ability to represent different types of signals or images."
+  },
+  "MCA_MCS230_2025_DEC_SET1_Q2B": {
+    "question": "Explain the following :\n(i) Gaussian noise\n(ii) K-means clustering"
+  },
+  "MCA_MCS230_2025_DEC_SET1_Q2C": {
+    "question": "Explain various colour models for image processing."
+  },
+  "MCA_MCS230_2025_DEC_SET1_Q3A": {
+    "question": "Explain the role of labelled datasets in supervised learning for object recognition. How does the quality and quantity of labelled data impact the performance of the recognition model ?"
+  },
+  "MCA_MCS230_2025_DEC_SET1_Q3B": {
+    "question": "What is digital image processing ? How does it differ from traditional image processing techniques ?"
+  },
+  "MCA_MCS230_2025_DEC_SET1_Q3C": {
+    "question": "What is meant by Laplacian filter ? Using a second derivative, develop a Laplacian mask for image sharpening."
+  },
+  "MCA_MCS230_2025_DEC_SET1_Q4A": {
+    "question": "What do you mean by Wiener filter in signal processing ? What problems does the Wiener filter aim to solve, and how does it operate in both the time and frequency domains ?"
+  },
+  "MCA_MCS230_2025_DEC_SET1_Q4B": {
+    "question": "What is Homography ? Discuss the application of Homography in computer vision and image processing."
+  },
+  "MCA_MCS230_2025_DEC_SET1_Q4C": {
+    "question": "Describe Agglomerative Hierarchical clustering."
+  },
+  "MCA_MCS230_2025_DEC_SET1_Q5": {
+    "question": "Write short notes on any five of the following :\n(i) Camera calibration\n(ii) Edge-based Segmentation\n(iii) Bayesian classification\n(iv) Smoothing filters\n(v) Partition clustering\n(vi) Applications of feature extraction"
+  },
+  "MCA_MCS230_2025_JUN_SET1_Q1A": {
+    "question": "What do you mean by Images Digitization ? Explain the role of sampling and quantization in process of digitization, with suitable example for each."
+  },
+  "MCA_MCS230_2025_JUN_SET1_Q1B": {
+    "question": "Elaborate on the key steps involved in a digital image processing pipeline, from the acquisition of an image to the final output. Include discussion on preprocessing, image enhancement, image transformation and the role of mathematical operations in these processes."
+  },
+  "MCA_MCS230_2025_JUN_SET1_Q1C": {
+    "question": "Discuss the significance of image representation in digital image processing. How do different colour models, such as RGB and CMYK, impact the way images are stored and processed ? Provide insights into the advantages and limitations of these models."
+  },
+  "MCA_MCS230_2025_JUN_SET1_Q1D": {
+    "question": "Compare true colour images and monochromatic images."
+  },
+  "MCA_MCS230_2025_JUN_SET1_Q1E": {
+    "question": "What do you understand by the term \"Brightness of Images\" ? How is it different from the contrast of any image ?"
+  },
+  "MCA_MCS230_2025_JUN_SET1_Q2A": {
+    "question": "Discuss the significance of unitary transformations in the processing of 2-D signals, particularly images. Explain the properties of unitary transformations and how they preserve the inner product of vectors. Give examples of unitary transformations applied to images, emphasizing their role in preserving information while enabling efficient processing and analysis."
+  },
+  "MCA_MCS230_2025_JUN_SET1_Q2B": {
+    "question": "What do you mean by Discrete Fourier Transform (DFT) ? Explain how the DFT is computed for 2-D images, and discuss the significance of understanding the frequency content of images in tasks such as image enhancement and restoration."
+  },
+  "MCA_MCS230_2025_JUN_SET1_Q2C": {
+    "question": "Discuss the advantages and limitations of Haar transformation compared to other transformation methods, such as Fourier or cosine transformations. Also explain scenarios where Haar transformation is particularly well-suited and provide insights into its applications in image compression, denoising, and feature extraction."
+  },
+  "MCA_MCS230_2025_JUN_SET1_Q3A": {
+    "question": "Explain the following :\n(i) Color image enhancement techniques\n(ii) Role of filtering in image enhancement"
+  },
+  "MCA_MCS230_2025_JUN_SET1_Q3B": {
+    "question": "What do you mean by camera configuration in influencing depth perception in computer vision systems ? Compare and contrast the depth perception capabilities of single-camera and multiple camera models, considering factors such as camera placement, calibration, and the impact on accurate spatial representation."
+  },
+  "MCA_MCS230_2025_JUN_SET1_Q3C": {
+    "question": "Briefly discuss about “Pin-Hole” camera model."
+  },
+  "MCA_MCS230_2025_JUN_SET1_Q4A": {
+    "question": "Explain how the integration of feature extraction techniques enhances the accuracy of object detection in computer vision."
+  },
+  "MCA_MCS230_2025_JUN_SET1_Q4B": {
+    "question": "Compare and contrast the trade-offs associated with different edge detection algorithms. Provide insights into how the choice of edge detection techniques can be tailored to specific applications."
+  },
+  "MCA_MCS230_2025_JUN_SET1_Q4C": {
+    "question": "Explain the significance of region detection in the context of image segmentation. Also discuss the challenges and importance of accurately identifying and delineating regions within an image. Provide examples of applications where region detection plays a crucial role, such as scene understanding, or object recognition."
+  },
+  "MCA_MCS230_2025_JUN_SET1_Q5": {
+    "question": "Write short notes on any five of the following :"
+  },
+  "MCA_MCS230_2025_JUN_SET1_Q5A": {
+    "question": "Supervised learning"
+  },
+  "MCA_MCS230_2025_JUN_SET1_Q5B": {
+    "question": "Clustering"
+  },
+  "MCA_MCS230_2025_JUN_SET1_Q5C": {
+    "question": "K-means clustering"
+  },
+  "MCA_MCS230_2025_JUN_SET1_Q5D": {
+    "question": "Cosine transformation"
+  },
+  "MCA_MCS230_2025_JUN_SET1_Q5E": {
+    "question": "Stereovision"
+  },
+  "MCA_MCS230_2025_JUN_SET1_Q5F": {
+    "question": "Region detection"
+  },
+  "MCA_MCS230_2026_JUN_SET1_Q1A": {
+    "question": "Discuss in brief about image acquisition. Explain the types of image processing."
+  },
+  "MCA_MCS230_2026_JUN_SET1_Q1B": {
+    "question": "Describe the classification of images on the basis of attributes. Determine the storage space required to store 2048 × 2048 pixels of a binary image."
+  },
+  "MCA_MCS230_2026_JUN_SET1_Q1C": {
+    "question": "Define 1-dimensional and 2-dimensional signals with the help of a diagram for each."
+  },
+  "MCA_MCS230_2026_JUN_SET1_Q1D": {
+    "question": "If the physical size of a medical image is 4 × 4 inches and the sampling resolution is 5 cycles/mm, then how many pixels per cycle are required to have a better-quality image ? An image of size 256 × 256 be enough ?"
+  },
+  "MCA_MCS230_2026_JUN_SET1_Q1E": {
+    "question": "Explain agglomerative hierarchical clustering with the help of a suitable example."
+  },
+  "MCA_MCS230_2026_JUN_SET1_Q1F": {
+    "question": "Describe the following quantities, used to represent any colour : \n(i) Hue\n(ii) Saturation"
+  },
+  "MCA_MCS230_2026_JUN_SET1_Q1G": {
+    "question": "Find and draw normalized histogram with the help of image table : \n{{MEDIA:m1}}"
+  },
+  "MCA_MCS230_2026_JUN_SET1_Q1H": {
+    "question": "Explain how deep learning techniques are used for feature extraction."
+  },
+  "MCA_MCS230_2026_JUN_SET1_Q2A": {
+    "question": "What is an orthogonal matrix ? Prove an orthogonal matrix is a square matrix if and only if its transpose is as same as its inverse."
+  },
+  "MCA_MCS230_2026_JUN_SET1_Q2B": {
+    "question": "Define aspect ratio. An image is a gray scale image with aspect ratio of 6 : 2 and pixel resolution of 640000 pixels, calculate the following :\n(i) Resolve pixel resolution to calculate the dimensions of image.\n(ii) Calculate the size of the image."
+  },
+  "MCA_MCS230_2026_JUN_SET1_Q3A": {
+    "question": "How do wavelets differ from waves ? Give properties of wavelets. Also compare wavelet transform with Fourier transform."
+  },
+  "MCA_MCS230_2026_JUN_SET1_Q3B": {
+    "question": "Explain in detail about an image degradation model. Draw the block diagram of degradation model."
+  },
+  "MCA_MCS230_2026_JUN_SET1_Q4A": {
+    "question": "Discuss the minimum mean square error filtering. Explain with help of different types of cases."
+  },
+  "MCA_MCS230_2026_JUN_SET1_Q4B": {
+    "question": "Describe the concept of optical flow in computer vision. Explain the Lucas-Kanade method and its applications."
+  },
+  "MCA_MCS230_2026_JUN_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS230_2026_JUN_SET1_Q5A": {
+    "question": "Bayesian Classification"
+  },
+  "MCA_MCS230_2026_JUN_SET1_Q5B": {
+    "question": "Supervised Learning Approach"
+  },
+  "MCA_MCS230_2026_JUN_SET1_Q5C": {
+    "question": "Boundary Detection"
+  },
+  "MCA_MCS230_2026_JUN_SET1_Q5D": {
+    "question": "K-means Clustering"
+  }
+}

@@ -1,0 +1,16 @@
+[project]
+name = "pyq-pdf2html"
+version = "0.1.0"
+description = "OOP/SRP/DRY IGNOU Question Paper PDF to Q-Bank HTML/JSON processor using Gemini Vision"
+requires-python = ">=3.11"
+dependencies = [
+    "pymupdf>=1.24.0",
+    "pillow>=10.0.0",
+    "google-genai>=1.0.0",
+    "pydantic>=2.7.0",
+    "python-dotenv>=1.0.0",
+    "rich>=13.7.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]

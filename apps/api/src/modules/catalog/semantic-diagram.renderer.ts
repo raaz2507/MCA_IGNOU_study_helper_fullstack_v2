@@ -5,6 +5,17 @@ export interface SemanticGraphNode {
 	label?: string;
 	x?: number;
 	y?: number;
+	initial?: boolean;
+	accepting?: boolean;
+	initialLabel?: string;
+	goalLabel?: string;
+}
+
+export interface SemanticCircuitGate {
+	id: string;
+	type: "AND" | "OR" | "NOT" | "NAND" | "NOR" | "XOR" | "XNOR" | string;
+	inputs: string[];
+	output?: string;
 }
 
 export interface SemanticGraphEdge {
@@ -26,10 +37,12 @@ export interface SemanticMediaItem {
 	kind: "table" | "graph" | "tree" | "matrix" | "math" | "svg" | "image" | string;
 	file?: string;
 	headers?: string[];
+	headerRows?: Array<Array<{ text: string; colspan?: number; rowspan?: number }>>;
 	rows?: Array<Array<string | number>>;
 	content?: string;
 	directed?: boolean;
 	weighted?: boolean;
+	title?: string;
 	nodes?: SemanticGraphNode[];
 	edges?: SemanticGraphEdge[];
 	root?: SemanticTreeNode;
@@ -37,6 +50,7 @@ export interface SemanticMediaItem {
 	text?: string;
 	lhs?: string;
 	cases?: Array<{ expr: string; cond: string }>;
+	gates?: SemanticCircuitGate[];
 }
 
 let svgInstanceCounter = 0;
@@ -56,12 +70,12 @@ export function renderSemanticGraphSvg(item: SemanticMediaItem): string {
 
 	const uid = ++svgInstanceCounter;
 	const markerId = `gp-arrow-${uid}`;
-	const width = 460;
-	const height = 250;
+	const width = 560;
+	const height = nodes.length >= 7 ? 360 : 260;
 	const padX = 48;
 	const padY = 36;
 
-	const pos = new Map<string, { x: number; y: number; label: string }>();
+	const pos = new Map<string, { x: number; y: number; label: string; initial: boolean; accepting: boolean; initialLabel?: string; goalLabel?: string }>();
 	const nCount = nodes.length;
 	nodes.forEach((node, idx) => {
 		const hasCoords = typeof node.x === "number" && typeof node.y === "number";
@@ -72,11 +86,23 @@ export function renderSemanticGraphSvg(item: SemanticMediaItem): string {
 		const py = hasCoords
 			? padY + (node.y! / 100) * (height - 2 * padY)
 			: height / 2 + Math.sin(angle) * 85;
-		pos.set(node.id, { x: px, y: py, label: node.label ?? node.id });
+		pos.set(node.id, {
+			x: px,
+			y: py,
+			label: node.label ?? node.id,
+			initial: Boolean(node.initial),
+			accepting: Boolean(node.accepting),
+			initialLabel: node.initialLabel,
+			goalLabel: node.goalLabel,
+		});
 	});
 
-	const nodeRadius = 17;
 	const directed = Boolean(item.directed);
+	const isDotStyle =
+		!directed &&
+		!nodes.some((n) => n.initial || n.accepting) &&
+		nodes.every((n) => (n.label ?? n.id).length <= 2);
+	const nodeRadius = isDotStyle ? 4 : 17;
 	const markerDef = directed
 		? `<defs><marker id="${markerId}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/></marker></defs>`
 		: "";
@@ -86,6 +112,24 @@ export function renderSemanticGraphSvg(item: SemanticMediaItem): string {
 			const a = pos.get(edge.from);
 			const b = pos.get(edge.to);
 			if (!a || !b) return "";
+
+			if (edge.from === edge.to) {
+				const sx = a.x - 7;
+				const sy = a.y + nodeRadius - 2;
+				const ex = a.x + 7;
+				const ey = a.y + nodeRadius - 2;
+				const loopD = `M ${sx.toFixed(1)} ${sy.toFixed(1)} C ${(a.x - 24).toFixed(1)} ${(a.y + 52).toFixed(1)}, ${(a.x + 24).toFixed(1)} ${(a.y + 52).toFixed(1)}, ${ex.toFixed(1)} ${ey.toFixed(1)}`;
+				const markerAttr = directed ? ` marker-end="url(#${markerId})"` : "";
+				const lbl = edge.weight !== undefined ? String(edge.weight) : edge.label;
+				let labelSvg = "";
+				if (lbl !== undefined && lbl !== "") {
+					const lx = a.x;
+					const ly = a.y + 48;
+					const boxW = Math.max(18, lbl.length * 7 + 8);
+					labelSvg = `<rect x="${(lx - boxW / 2).toFixed(1)}" y="${(ly - 9).toFixed(1)}" width="${boxW}" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/><text x="${lx.toFixed(1)}" y="${(ly + 4).toFixed(1)}" text-anchor="middle" font-size="11" font-family="Georgia, serif" font-weight="600" fill="#0f172a">${esc(lbl)}</text>`;
+				}
+				return `<path d="${loopD}" fill="none" stroke="#334155" stroke-width="1.6"${markerAttr}/>${labelSvg}`;
+			}
 
 			const dx = b.x - a.x;
 			const dy = b.y - a.y;
@@ -117,14 +161,95 @@ export function renderSemanticGraphSvg(item: SemanticMediaItem): string {
 		})
 		.join("");
 
-	const nodeSvg = Array.from(pos.values())
-		.map(
-			(n) =>
-				`<circle cx="${n.x.toFixed(1)}" cy="${n.y.toFixed(1)}" r="${nodeRadius}" fill="#f8fafc" stroke="#1e293b" stroke-width="1.7"/><text x="${n.x.toFixed(1)}" y="${(n.y + 4).toFixed(1)}" text-anchor="middle" font-size="12" font-family="Georgia, serif" font-weight="700" fill="#0f172a">${esc(n.label)}</text>`
-		)
+	const posValues = Array.from(pos.values());
+	const avgX = posValues.reduce((s, p) => s + p.x, 0) / posValues.length;
+	const avgY = posValues.reduce((s, p) => s + p.y, 0) / posValues.length;
+
+	const nodeSvg = posValues
+		.map((n) => {
+			if (isDotStyle) {
+				const dx = n.x - avgX;
+				const dy = n.y - avgY;
+				const d = Math.hypot(dx, dy) || 1;
+				const lx = n.x + (dx / d) * 14;
+				const ly = n.y + (dy / d) * 14 + 4;
+				return `<circle cx="${n.x.toFixed(1)}" cy="${n.y.toFixed(1)}" r="${nodeRadius}" fill="#1e293b"/><text x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="middle" font-size="13" font-family="Georgia, serif" font-weight="700" fill="#0f172a">${esc(n.label)}</text>`;
+			}
+			const lblLen = (n.label || "").length;
+			const pillW = lblLen > 3 ? Math.max(nodeRadius * 2, lblLen * 7.4 + 16) : nodeRadius * 2;
+			const halfW = pillW / 2;
+			const initArrow = n.initialLabel
+				? `<path d="M ${(n.x + halfW + 26).toFixed(1)} ${(n.y - 16).toFixed(1)} L ${(n.x + halfW * 0.72 + 4).toFixed(1)} ${(n.y - nodeRadius * 0.68 - 2).toFixed(1)}" fill="none" stroke="#1e293b" stroke-width="1.5" marker-end="url(#${markerId})"/><text x="${(n.x + halfW + 30).toFixed(1)}" y="${(n.y - 13).toFixed(1)}" text-anchor="start" font-size="11.5" font-family="Georgia, serif" fill="#0f172a">${esc(n.initialLabel)}</text>`
+				: n.initial
+					? `<path d="M ${(n.x - halfW - 26).toFixed(1)} ${n.y.toFixed(1)} L ${(n.x - halfW - 4).toFixed(1)} ${n.y.toFixed(1)}" fill="none" stroke="#1e293b" stroke-width="1.7" marker-end="url(#${markerId})"/>`
+					: "";
+			const goalArrow = n.goalLabel
+				? `<path d="M ${(n.x + halfW + 26).toFixed(1)} ${(n.y + 18).toFixed(1)} L ${(n.x + halfW * 0.72 + 4).toFixed(1)} ${(n.y + nodeRadius * 0.68 + 2).toFixed(1)}" fill="none" stroke="#1e293b" stroke-width="1.5" marker-end="url(#${markerId})"/><text x="${(n.x + halfW + 30).toFixed(1)}" y="${(n.y + 22).toFixed(1)}" text-anchor="start" font-size="11.5" font-family="Georgia, serif" fill="#0f172a">${esc(n.goalLabel)}</text>`
+				: "";
+			if (lblLen > 3) {
+				const innerRect = n.accepting
+					? `<rect x="${(n.x - halfW + 4).toFixed(1)}" y="${(n.y - nodeRadius + 4).toFixed(1)}" width="${(pillW - 8).toFixed(1)}" height="${(nodeRadius * 2 - 8).toFixed(1)}" rx="${nodeRadius - 4}" fill="none" stroke="#1e293b" stroke-width="1.3"/>`
+					: "";
+				return `${initArrow}${goalArrow}<rect x="${(n.x - halfW).toFixed(1)}" y="${(n.y - nodeRadius).toFixed(1)}" width="${pillW.toFixed(1)}" height="${(nodeRadius * 2).toFixed(1)}" rx="${nodeRadius}" fill="#f8fafc" stroke="#1e293b" stroke-width="1.7"/>${innerRect}<text x="${n.x.toFixed(1)}" y="${(n.y + 4).toFixed(1)}" text-anchor="middle" font-size="11" font-family="Georgia, serif" font-weight="700" fill="#0f172a">${esc(n.label)}</text>`;
+			}
+			const innerRing = n.accepting
+				? `<circle cx="${n.x.toFixed(1)}" cy="${n.y.toFixed(1)}" r="${nodeRadius - 4}" fill="none" stroke="#1e293b" stroke-width="1.3"/>`
+				: "";
+			return `${initArrow}${goalArrow}<circle cx="${n.x.toFixed(1)}" cy="${n.y.toFixed(1)}" r="${nodeRadius}" fill="#f8fafc" stroke="#1e293b" stroke-width="1.7"/>${innerRing}<text x="${n.x.toFixed(1)}" y="${(n.y + 4).toFixed(1)}" text-anchor="middle" font-size="12" font-family="Georgia, serif" font-weight="700" fill="#0f172a">${esc(n.label)}</text>`;
+		})
 		.join("");
 
-	return `<div style="margin:12px 0;text-align:center;"><svg viewBox="0 0 ${width} ${height}" style="width:100%;max-width:440px;height:auto;border:1px solid #e2e8f0;border-radius:8px;background:#ffffff;" role="img" aria-label="Graph diagram">${markerDef}${edgeSvg}${nodeSvg}</svg></div>`;
+	const maxLabelPad = Math.max(28, ...posValues.map((p) => ((p.label || "").length > 3 ? (p.label || "").length * 4 + 22 : 28)));
+	const hasRightAnnotation = posValues.some((p) => Boolean(p.initialLabel || p.goalLabel));
+	const curvePts: Array<{ x: number; y: number }> = [];
+	for (const edge of edges) {
+		if (!edge.curve) continue;
+		const a = pos.get(edge.from);
+		const b = pos.get(edge.to);
+		if (!a || !b || a === b) continue;
+		const dx = b.x - a.x;
+		const dy = b.y - a.y;
+		const dist = Math.hypot(dx, dy) || 1;
+		const ux = dx / dist;
+		const uy = dy / dist;
+		const mx = (a.x + b.x) / 2 - uy * edge.curve;
+		const my = (a.y + b.y) / 2 + ux * edge.curve;
+		curvePts.push({ x: (a.x + 2 * mx + b.x) / 4, y: (a.y + 2 * my + b.y) / 4 });
+	}
+	const allX = [...posValues.map((p) => p.x), ...curvePts.map((p) => p.x)];
+	const allY = [...posValues.map((p) => p.y), ...curvePts.map((p) => p.y)];
+	const minX = Math.min(...allX) - (isDotStyle ? 28 : Math.max(42, maxLabelPad));
+	const maxX = Math.max(...allX) + (isDotStyle ? 28 : Math.max(42, maxLabelPad)) + (hasRightAnnotation ? 64 : 0);
+	const minY = Math.min(...allY) - (isDotStyle ? 24 : 32);
+	const hasSelfLoop = edges.some((e) => e.from === e.to);
+	const maxY = Math.max(...allY) + (hasSelfLoop ? 64 : isDotStyle ? 24 : 32);
+	const vbW = Math.max(120, maxX - minX);
+	const vbH = Math.max(80, maxY - minY);
+
+	const caption = (item.title || item.label || "").trim();
+	const cleanCap = caption.replace(/\$/g, "");
+	const centerFree =
+		isDotStyle &&
+		posValues.every((p) => Math.hypot(p.x - avgX, p.y - avgY) > 28) &&
+		cleanCap.length > 0 &&
+		cleanCap.length <= 5 &&
+		!/^G/i.test(cleanCap);
+
+	let centerTextSvg = "";
+	let captionHtml = "";
+	if (caption) {
+		if (centerFree) {
+			const subM = cleanCap.match(/^([A-Za-z]+)_?\{?([0-9A-Za-z]+)\}?$/);
+			const svgLabel = subM
+				? `${esc(subM[1]!)}<tspan dy="4" font-size="11">${esc(subM[2]!)}</tspan>`
+				: esc(cleanCap);
+			centerTextSvg = `<text x="${avgX.toFixed(1)}" y="${(avgY + 5).toFixed(1)}" text-anchor="middle" font-size="17" font-family="Georgia, serif" font-weight="600" fill="#0f172a">${svgLabel}</text>`;
+		} else {
+			captionHtml = `<div style="margin-top:2px;font-family:Georgia,serif;font-weight:700;font-size:13px;color:#0f172a;">${renderInlineMathText(caption)}</div>`;
+		}
+	}
+
+	return `<div style="margin:8px 0;text-align:center;"><svg viewBox="${minX.toFixed(1)} ${minY.toFixed(1)} ${vbW.toFixed(1)} ${vbH.toFixed(1)}" style="width:100%;max-width:${Math.min(560, Math.round(vbW * 1.15))}px;height:auto;background:transparent;" role="img" aria-label="Graph diagram">${markerDef}${edgeSvg}${nodeSvg}${centerTextSvg}</svg>${captionHtml}</div>`;
 }
 
 export function renderSemanticTreeSvg(item: SemanticMediaItem): string {
@@ -262,4 +387,115 @@ export function renderSemanticMathHtml(item: SemanticMediaItem): string {
 		}
 	}
 	return "";
+}
+
+export function renderSemanticCircuitSvg(item: SemanticMediaItem): string {
+	const gates = item.gates ?? [];
+	if (!gates.length) return "";
+
+	const producedBy = new Map<string, SemanticCircuitGate>();
+	for (const g of gates) {
+		producedBy.set(g.output || g.id, g);
+	}
+
+	const levelMemo = new Map<string, number>();
+	const getLevel = (sig: string, visiting = new Set<string>()): number => {
+		if (levelMemo.has(sig)) return levelMemo.get(sig)!;
+		const gate = producedBy.get(sig);
+		if (!gate || visiting.has(sig)) return 0;
+		visiting.add(sig);
+		const lvl = 1 + Math.max(0, ...gate.inputs.map((inp) => getLevel(inp, visiting)));
+		visiting.delete(sig);
+		levelMemo.set(sig, lvl);
+		return lvl;
+	};
+
+	const maxLevel = Math.max(1, ...gates.map((g) => getLevel(g.output || g.id)));
+	const byLevel = new Map<number, SemanticCircuitGate[]>();
+	for (const g of gates) {
+		const lvl = getLevel(g.output || g.id);
+		const list = byLevel.get(lvl) ?? [];
+		list.push(g);
+		byLevel.set(lvl, list);
+	}
+
+	const primaryInputs: string[] = [];
+	for (const g of gates) {
+		for (const inp of g.inputs) {
+			if (!producedBy.has(inp) && !primaryInputs.includes(inp)) primaryInputs.push(inp);
+		}
+	}
+
+	const colWidth = 105;
+	const leftPad = 48;
+	const rowGap = 54;
+	const maxRows = Math.max(primaryInputs.length, ...Array.from(byLevel.values()).map((l) => l.length));
+	const height = Math.max(130, maxRows * rowGap + 36);
+	const width = leftPad + maxLevel * colWidth + 70;
+
+	const outPos = new Map<string, { x: number; y: number }>();
+	const parts: string[] = [];
+
+	primaryInputs.forEach((inp, idx) => {
+		const y = ((idx + 1) / (primaryInputs.length + 1)) * (height - 20) + 10;
+		outPos.set(inp, { x: leftPad, y });
+		parts.push(`<text x="${leftPad - 12}" y="${(y + 4).toFixed(1)}" text-anchor="end" font-size="13" font-family="Georgia, serif" font-style="italic" font-weight="700" fill="#0f172a">${esc(inp)}</text>`);
+	});
+
+	for (let lvl = 1; lvl <= maxLevel; lvl++) {
+		const lvlGates = byLevel.get(lvl) ?? [];
+		const gx = leftPad + lvl * colWidth - 36;
+		lvlGates.forEach((g, idx) => {
+			const gy = ((idx + 1) / (lvlGates.length + 1)) * (height - 20) + 10;
+			const kind = g.type.toUpperCase();
+			const hasBubble = kind === "NOT" || kind === "NAND" || kind === "NOR" || kind === "XNOR";
+			const gateW = kind === "NOT" ? 26 : 38;
+			const gateH = kind === "NOT" ? 24 : 34;
+
+			// Draw input wires
+			const nIn = g.inputs.length;
+			g.inputs.forEach((inp, iIdx) => {
+				const src = outPos.get(inp);
+				if (!src) return;
+				const iy = nIn === 1 ? gy : gy - 9 + (iIdx / Math.max(1, nIn - 1)) * 18;
+				const ix = kind === "OR" || kind === "NOR" || kind === "XOR" || kind === "XNOR" ? gx + 4 : gx;
+				const midX = (src.x + ix) / 2;
+				parts.push(`<polyline points="${src.x.toFixed(1)},${src.y.toFixed(1)} ${midX.toFixed(1)},${src.y.toFixed(1)} ${midX.toFixed(1)},${iy.toFixed(1)} ${ix.toFixed(1)},${iy.toFixed(1)}" fill="none" stroke="#334155" stroke-width="1.6"/>`);
+			});
+
+			// Draw gate body
+			const top = gy - gateH / 2;
+			const bot = gy + gateH / 2;
+			if (kind === "NOT") {
+				parts.push(`<path d="M ${gx} ${top} L ${gx + gateW} ${gy} L ${gx} ${bot} Z" fill="#f8fafc" stroke="#1e293b" stroke-width="1.7"/>`);
+			} else if (kind === "AND" || kind === "NAND") {
+				const r = gateH / 2;
+				parts.push(`<path d="M ${gx} ${top} L ${gx + gateW - r} ${top} A ${r} ${r} 0 0 1 ${gx + gateW - r} ${bot} L ${gx} ${bot} Z" fill="#f8fafc" stroke="#1e293b" stroke-width="1.7"/>`);
+			} else {
+				const xShift = kind === "XOR" || kind === "XNOR" ? 5 : 0;
+				if (xShift > 0) {
+					parts.push(`<path d="M ${gx - 5} ${top} Q ${gx + 2} ${gy} ${gx - 5} ${bot}" fill="none" stroke="#1e293b" stroke-width="1.7"/>`);
+				}
+				parts.push(`<path d="M ${gx} ${top} Q ${gx + 18} ${top} ${gx + gateW} ${gy} Q ${gx + 18} ${bot} ${gx} ${bot} Q ${gx + 8} ${gy} ${gx} ${top} Z" fill="#f8fafc" stroke="#1e293b" stroke-width="1.7"/>`);
+			}
+
+			let outX = gx + gateW;
+			if (hasBubble) {
+				parts.push(`<circle cx="${outX + 4}" cy="${gy}" r="3.8" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>`);
+				outX += 8;
+			}
+			const outSig = g.output || g.id;
+			outPos.set(outSig, { x: outX, y: gy });
+
+			// Final output stub if not consumed by another gate
+			const isConsumed = gates.some((other) => other.inputs.includes(outSig));
+			if (!isConsumed) {
+				const endX = outX + 26;
+				parts.push(`<line x1="${outX}" y1="${gy}" x2="${endX}" y2="${gy}" stroke="#334155" stroke-width="1.6"/>`);
+				parts.push(`<text x="${endX + 8}" y="${(gy + 4).toFixed(1)}" font-size="13" font-family="Georgia, serif" font-style="italic" font-weight="700" fill="#0f172a">${esc(outSig)}</text>`);
+			}
+		});
+	}
+
+	return `<div style="margin:12px 0;text-align:center;"><svg viewBox="0 0 ${width} ${height}" style="width:100%;max-width:460px;height:auto;border:1px solid #e2e8f0;border-radius:8px;background:#ffffff;" role="img" aria-label="Logic circuit diagram">${parts.join("")}</svg></div>`;
 }

@@ -44,7 +44,7 @@ export class ResourceLoader {
 			const lookup = await this.getSubjectLookup(subjectId);
 			if (lookup) {
 				const bucket = await liveResourceIndex.getSubjectResources(lookup.programCode, lookup.subjectCode);
-				if (bucket) {
+				if (bucket && bucket.materials.length > 0) {
 					return bucket.materials.map(
 						(m) =>
 							new MultiLangResourceWrapper({
@@ -103,7 +103,7 @@ export class ResourceLoader {
 			const lookup = await this.getSubjectLookup(subjectId);
 			if (lookup) {
 				const bucket = await liveResourceIndex.getSubjectResources(lookup.programCode, lookup.subjectCode);
-				if (bucket) {
+				if (bucket && bucket.papers.length > 0) {
 					return bucket.papers.map((p) => ({
 						id: p.id,
 						title: p.title,

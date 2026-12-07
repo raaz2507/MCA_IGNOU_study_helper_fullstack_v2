@@ -1,0 +1,26 @@
+{
+  "MCA_MCSL222_2023_JUN_SET1_Q1": {
+    "question": "SECTION-1: OOAD\nNote: Answer the following question. It carries 20 marks and the viva-voce is of 5 marks.\nDraw collaboration diagram for online Banking System."
+  },
+  "MCA_MCSL222_2023_JUN_SET1_Q2": {
+    "question": "SECTION-2: Web Technologies\nNote: Answer the following question. It carries 20 marks and the viva-voce is of 5 marks.\nCreate a user table into the database and bind the user entity with Spring Security for Login."
+  },
+  "MCA_MCSL222_2023_JUN_SET2_Q1": {
+    "question": "SECTION-1: OOAD\nNote: Answer the following question. It carries 20 marks and the viva-voce is of 5 marks.\nDraw sequence diagram for Online Examination System."
+  },
+  "MCA_MCSL222_2023_JUN_SET2_Q2": {
+    "question": "SECTION-2: Web Technologies\nNote: Answer the following question. It carries 20 marks and the viva-voce is of 5 marks.\nCreate a form to capture customer information (for an online shopping portal) using spring form tags. Write program to bind form objects with entity beans in spring MVC."
+  },
+  "MCA_MCSL222_2023_JUN_SET3_Q1": {
+    "question": "SECTION-1: OOAD\nNote: Answer the following question. It carries 20 marks and the viva-voce is of 5 marks.\nAn online food delivery company provides a range of facilities to customers through its Mobile App/Web portal. It provide options to choose Restaurant, Food items, Online and COD (Cash on delivery) options, Order Status, and Feedback facility. Perform the following for this system:\n(i) Identify classes and their associations.\n(ii) Draw Class Diagram for the System."
+  },
+  "MCA_MCSL222_2023_JUN_SET3_Q2": {
+    "question": "SECTION-2: Web Technologies\nNote: Answer the following question. It carries 20 marks and the viva-voce is of 5 marks.\nWrite a program using JSP and JDBC create CRUD (Create/Save, Read, Edit/Update, Delete) application for students attendance management in MCSL-222 counselling classes."
+  },
+  "MCA_MCSL222_2023_JUN_SET4_Q1": {
+    "question": "SECTION-1: OOAD\n\nNote: Answer the following question. It carries 20 marks and the viva-voce is of 5 marks.\n\nImplement following association in C++/Java.\n{{MEDIA:m1}}"
+  },
+  "MCA_MCSL222_2023_JUN_SET4_Q2": {
+    "question": "SECTION-2: Web Technologies\nNote: Answer the following question. It carries 20 marks and the viva-voce is of 5 marks.\nWrite simple program for role-based authentication using Spring Boot."
+  }
+}

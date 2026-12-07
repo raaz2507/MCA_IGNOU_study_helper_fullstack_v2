@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 3,
+  "programCode": "MCA_NEW",
+  "subjectCode": "MCSL-229",
+  "paperDefaults": {
+    "programTitle": "MASTER OF COMPUTER APPLICATIONS (MCA-NEW)",
+    "subjectLine": "MCSL-229 (Set-1) \nCloud and Data Science Lab",
+    "time": "2 hours",
+    "maxMarks": 50,
+    "note": "1. There are two sections in this paper. Each section is of one hour duration.\n2. Each section has one compulsory question of 20 marks. Each section has 5 marks for viva voce.\n3. Attempt only those section(s) in which you are not successful as yet."
+  },
+  "papers": [
+    {
+      "id": "mcsl229_2023_jun_set1",
+      "year": 2023,
+      "session": "June, 2023",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCSL229_2023_JUN_SET1_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCSL229_2023_JUN_SET1_Q1B"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCSL229_2023_JUN_SET1_Q2"
+        }
+      ],
+      "note": "1. There are two sections in this paper. Each section is of one hour duration.\n2. Each section has one compulsory question of 20 marks. Each section has 5 marks for viva voce.\n3. Attempt only those section(s) in which you are not successful as yet."
+    },
+    {
+      "id": "mcsl229_2023_jun_set2",
+      "year": 2023,
+      "session": "June, 2023",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCSL229_2023_JUN_SET2_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCSL229_2023_JUN_SET2_Q1B"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCSL229_2023_JUN_SET2_Q2"
+        }
+      ],
+      "note": "1. There are two sections in this paper. Each section is of one hour duration.\n2. Each section has one compulsory question of 20 marks. Each section has 5 marks for viva voce.\n3. Attempt only those section(s) in which you are not successful as yet."
+    },
+    {
+      "id": "mcsl229_2023_jun_set3",
+      "year": 2023,
+      "session": "June, 2023",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCSL229_2023_JUN_SET3_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCSL229_2023_JUN_SET3_Q1B"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCSL229_2023_JUN_SET3_Q2"
+        }
+      ],
+      "note": "1. There are two sections in this paper. Each section is of one hour duration.\n2. Each section has one compulsory question of 20 marks. Each section has 5 marks for viva voce.\n3. Attempt only those section(s) in which you are not successful as yet."
+    },
+    {
+      "id": "mcsl229_2023_jun_set4",
+      "year": 2023,
+      "session": "June, 2023",
+      "items": [
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCSL229_2023_JUN_SET4_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCSL229_2023_JUN_SET4_Q1B"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCSL229_2023_JUN_SET4_Q2"
+        }
+      ],
+      "note": "1. There are two sections in this paper. Each section is of one hour duration.\n2. Each section has one compulsory question of 20 marks. Each section has 5 marks for viva voce.\n3. Attempt only those section(s) in which you are not successful as yet."
+    }
+  ],
+  "questions": {
+    "MCA_MCSL229_2023_JUN_SET1_Q1A": {
+      "nature": "DIAGRAM",
+      "marks": 10,
+      "marksLabel": "10",
+      "media": [
+        {
+          "id": "m1",
+          "diagramId": "DIAG_001"
+        }
+      ]
+    },
+    "MCA_MCSL229_2023_JUN_SET1_Q1B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCSL229_2023_JUN_SET1_Q2": {
+      "nature": "CODING",
+      "marks": 20,
+      "marksLabel": "4+8+8=20",
+      "media": [
+        {
+          "id": "m1",
+          "diagramId": "DIAG_002"
+        }
+      ]
+    },
+    "MCA_MCSL229_2023_JUN_SET2_Q1A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCSL229_2023_JUN_SET2_Q1B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCSL229_2023_JUN_SET2_Q2": {
+      "nature": "CODING",
+      "marks": 20,
+      "marksLabel": "20",
+      "media": [
+        {
+          "id": "m1",
+          "diagramId": "DIAG_003"
+        }
+      ]
+    },
+    "MCA_MCSL229_2023_JUN_SET3_Q1A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCSL229_2023_JUN_SET3_Q1B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCSL229_2023_JUN_SET3_Q2": {
+      "nature": "CODING",
+      "marks": 20,
+      "marksLabel": "20",
+      "media": [
+        {
+          "id": "m1",
+          "diagramId": "DIAG_004"
+        }
+      ]
+    },
+    "MCA_MCSL229_2023_JUN_SET4_Q1A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCSL229_2023_JUN_SET4_Q1B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCSL229_2023_JUN_SET4_Q2": {
+      "nature": "CODING",
+      "marks": 20,
+      "marksLabel": "20",
+      "media": [
+        {
+          "id": "m1",
+          "diagramId": "DIAG_005"
+        }
+      ]
+    }
+  }
+}

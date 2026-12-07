@@ -1,0 +1,650 @@
+{
+  "MCA_MCS212_2021_DEC_SET1_Q1A": {
+    "question": "Make the truth table for :\n(i) $p → q ∧ ~ r$\n(ii) $p ⊕ q ∧ r → p ∧ r$"
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q1B": {
+    "question": "Show that $\\sqrt{5}$ is irrational using the proof by contradiction."
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q1C": {
+    "question": "If $A = \\{a, b, c\\}$ and $B = \\{x, y, z\\}$, find :\n(i) $A × B$\n(ii) $A × A$\n(iii) $A × φ$"
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q1D": {
+    "question": "Find the regular expression for the language :\n$L = \\{aa, aba, abba, abbba, ........\\}$"
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q1E": {
+    "question": "Give one difference between Deterministic Finite Automata and Non-deterministic Finite Automata."
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q1F": {
+    "question": "Find the order and degree of the following recurrence relations :\n(i) $a_n = a_{n-1} + a_{n-2}$\n(ii) $a_n = \\sqrt{a_{n-1}} + a_{n-2}^2$"
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q1G": {
+    "question": "Determine the number of integer solutions of the equation ; $(x_1 + x_2 + x_3 + x_4) = 7$, where $x_i ≥ 0$ for all $i = 1, 2, 3, 4$."
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q1H": {
+    "question": "How many three-letter words, which has vowel in the middle position, can be formed using the letter of English alphabets ?"
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q1I": {
+    "question": "Consider graph $G = K_4$ on four vertices $a, b, c, d$. Make three sub-graphs of graph $G$."
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q1J": {
+    "question": "Show that $C_6$ is a bipartite graph."
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q1K": {
+    "question": "Does the following graph have Eulerian circuit ? If yes, give the Eulerian circuit, if no, explain the reasons :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q2A": {
+    "question": "What is a tautology ? Find, if the following is a tautology :\n$[(p → q) ∧ ~ q] → ~ p$"
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q2B": {
+    "question": "Explain how principle of mathematical induction can be used to prove :\n$1^2 + 2^2 + 3^2 + ...... n^2 = \\frac{n}{6} (n+1) (2n+1), ∀ n ∈ \\mathbb{N}$"
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q2C": {
+    "question": "Find the Boolean expression for the output of the logic circuit given below :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q2D": {
+    "question": "Find, if the following Boolean expressions are equivalent over the two-element Boolean algebra $\\mathbf{B} = \\{0, 1\\}$ :\n$X = (a ∧ b) ∨ (a ∧ c) \\text{ and } Y = a ∧ (b ∨ c')$"
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q3A": {
+    "question": "Find the power set of the set $A = \\{a, b, c, d\\}$."
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q3B": {
+    "question": "If $A = \\{1, 2, 3, 4\\}$ and $B = \\{2, 3, 4, 5, 6, 7\\}$ and $f : A → B$ is $f(x) = x + 1$, then find the domain and range of $f$."
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q3C": {
+    "question": "If $f(x) = x^2$ and $g(x) = x + 1$, then find $f \\circ g(x)$ and $(g \\circ f)(x)$."
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q3D": {
+    "question": "Explain the meaning of each symbol in the finite automata definition $M = (Q, Σ, \\delta, q_0, F)$."
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q3E": {
+    "question": "Consider the following finite automata :\n{{MEDIA:m1}}\n\n(i) What would be the values of $Q$, $Σ$, $\\delta$, $q_0$ and $F$ for the automata given above ?\n(ii) Give one string that will be accepted and one string that will not be accepted by this finite automata."
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q4A": {
+    "question": "If there are 7 men and 5 women, how many circular arrangements are possible in which women do not sit adjacent to each other ?"
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q4B": {
+    "question": "What is the probability that a number between 1 to 1,000 is divisible by neither 2, nor 3 nor 5 ?"
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q4C": {
+    "question": "What is the meaning of 'distributions' of objects ? Explain with the help of an example."
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q4D": {
+    "question": "Explain the Fibonacci numbers. Also explain the recurrence relation for Fibonacci numbers."
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q5A": {
+    "question": "Define the following terms in the context of a graph, with the help of an example :\n(i) Digraph\n(ii) Complete graph of three vertices\n(iii) Degree of a vertex\n(iv) A regular graph"
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q5B": {
+    "question": "Explain the terms tree and forest in the context of graphs, with the help of an example."
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q5C": {
+    "question": "What are Hamiltonian graphs ? Explain with the help of an example."
+  },
+  "MCA_MCS212_2021_DEC_SET1_Q5D": {
+    "question": "State the travelling salesperson problem."
+  },
+  "MCA_MCS212_2022_DEC_SET1_Q1A": {
+    "question": "Differentiate between predicate and proposition. Also, write De Morgan's laws for both."
+  },
+  "MCA_MCS212_2022_DEC_SET1_Q1B": {
+    "question": "Use De Morgan's law to derive AND gate from NOR gate."
+  },
+  "MCA_MCS212_2022_DEC_SET1_Q1C": {
+    "question": "Explain the conditions for a relation to be an equivalence relation."
+  },
+  "MCA_MCS212_2022_DEC_SET1_Q1D": {
+    "question": "Prove that $S^* = (S^*)^* = S^{**}$, where $S$ is a set of strings."
+  },
+  "MCA_MCS212_2022_DEC_SET1_Q1E": {
+    "question": "Briefly discuss non-deterministic Turing machine."
+  },
+  "MCA_MCS212_2022_DEC_SET1_Q1F": {
+    "question": "What is addition principle ? Use addition principle to solve the following case : \n\n\"Say there are three political parties $P_1$, $P_2$ and $P_3$ having 4, 5 and 6 members respectively.\" In how many ways we can select two persons from same party to become President and Vice President ?"
+  },
+  "MCA_MCS212_2022_DEC_SET1_Q1G": {
+    "question": "What is power set ? Find the power set for the following given sets :\n\n$A : \\{0, 1, 3, 5\\}$\n\n$B : \\{φ, A, B, C, E\\}$"
+  },
+  "MCA_MCS212_2022_DEC_SET1_Q1H": {
+    "question": "Briefly discuss Pigeon hole principle with suitable example."
+  },
+  "MCA_MCS212_2022_DEC_SET1_Q2A": {
+    "question": "Using induction, verify :\n\n$\\sqrt{5}f_n = \\left[\\frac{1 + \\sqrt{5}}{2}\\right]^n - \\left[\\frac{1 - \\sqrt{5}}{2}\\right]^n$, $n ≥ 1$"
+  },
+  "MCA_MCS212_2022_DEC_SET1_Q2B": {
+    "question": "Define \"Stirling number of the second kind.\" Calculate $S_3^2$ and $S_4^2$."
+  },
+  "MCA_MCS212_2022_DEC_SET1_Q2C": {
+    "question": "Explain Handshaking theorem with suitable example."
+  },
+  "MCA_MCS212_2022_DEC_SET1_Q2D": {
+    "question": "What is a spanning tree ? Can we have a unique spanning tree ? Draw three spanning tress for the graph given below : 5\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS212_2022_DEC_SET1_Q3A": {
+    "question": "For any two propositions $x$ and $y$, verify that :\n$~(x ∨ y) = ~ x ∧ ~ y$"
+  },
+  "MCA_MCS212_2022_DEC_SET1_Q3B": {
+    "question": "Find the number of three-letter words that can be formed using the letters of the English alphabet. How many of them end in '$x$' ? How many of them have a vowel in the middle position ?"
+  },
+  "MCA_MCS212_2022_DEC_SET1_Q3C": {
+    "question": "What is regular expression ? Find a regular expression to describe each of the following languages :\n(i) $\\{a, b, c\\}$\n(ii) $\\{∧, a, abb, abbbb ......\\}$"
+  },
+  "MCA_MCS212_2022_DEC_SET1_Q4A": {
+    "question": "Differentiate between the following :\n(i) Deterministic finite automata and Non-deterministic finite automata\n(ii) Moore machines and Mealy machines"
+  },
+  "MCA_MCS212_2022_DEC_SET1_Q4B": {
+    "question": "Briefly discuss the Halting problem."
+  },
+  "MCA_MCS212_2022_DEC_SET1_Q4C": {
+    "question": "A box contains 3 red, 3 blue and 4 white balls. In how many ways can 8 balls be drawn out of the box, one at a time provided order is important ?"
+  },
+  "MCA_MCS212_2022_DEC_SET1_Q5A": {
+    "question": "Determine the recurrence relation and iterative relation for the power set $p(S)$ of set 'S'."
+  },
+  "MCA_MCS212_2022_DEC_SET1_Q5B": {
+    "question": "Write short notes on the following :\n(i) Path in a graph\n(ii) Circuits in a graph\n(iii) Cycles in a graph\n(iv) Degree of vertex\n(v) Regularity of graph"
+  },
+  "MCA_MCS212_2022_JUN_SET1_Q1A": {
+    "question": "Write the mathematical notation for the following :(i) The set of all odd numbers(ii) The set of all natural numbers whose square is more than 26"
+  },
+  "MCA_MCS212_2022_JUN_SET1_Q1B": {
+    "question": "Assuming that $p$ and $q$ are two propositions, find if the following two statements are logically equivalent or not, by constructing the truth table.$~(p ∨ q) ∨ ~ q \\text{ and } (p ∨ ~ q) ∨ q$"
+  },
+  "MCA_MCS212_2022_JUN_SET1_Q1C": {
+    "question": "Use the principle of mathematical induction to prove that\n$1 + 2 + 3 + ... + n = \\frac{n(n + 1)}{2}$ for each $n ∈ \\mathbb{N}$."
+  },
+  "MCA_MCS212_2022_JUN_SET1_Q1D": {
+    "question": "Define the term regular expression with the help of an example."
+  },
+  "MCA_MCS212_2022_JUN_SET1_Q1E": {
+    "question": "How many different permutations are possible of the letters, taken all at a time, of the word : ASSESSES ?"
+  },
+  "MCA_MCS212_2022_JUN_SET1_Q1F": {
+    "question": "A die is rolled once. What are the probabilities of the following events :\n(i) Getting an odd number\n(ii) Getting at least a value 2\n(iii) Getting at most a value 2\n(iv) Getting at least 7"
+  },
+  "MCA_MCS212_2022_JUN_SET1_Q1G": {
+    "question": "Define the problem of the Tower of Hanoi. Explain the recurrence relation to solve this problem."
+  },
+  "MCA_MCS212_2022_JUN_SET1_Q1H": {
+    "question": "Draw a hypercube graph $Q_3$ (also called the cubical hypercube)."
+  },
+  "MCA_MCS212_2022_JUN_SET1_Q1I": {
+    "question": "Find, if the following graphs $G_1$ and $G_2$ are isomorphic or not. Explain how you arrived at your answer.\n{{MEDIA:m1}}\n{{MEDIA:m2}}"
+  },
+  "MCA_MCS212_2022_JUN_SET1_Q2A": {
+    "question": "Define the degree and order of a recurrence relation. Find the degree and order of the following recurrence relations :\n(i) $a_n = a_{n-1}^2 + a_{n-2} a_{n-3} a_{n-4}$\n(ii) $a_n = n a_{n-2} + 2^n$"
+  },
+  "MCA_MCS212_2022_JUN_SET1_Q2B": {
+    "question": "What is a finite automata ? Why is it needed ? How is a finite automata represented ? Explain with the help of an example."
+  },
+  "MCA_MCS212_2022_JUN_SET1_Q2C": {
+    "question": "What is divide-and-conquer approach ? Explain how this approach can be used to apply binary search in a sorted list."
+  },
+  "MCA_MCS212_2022_JUN_SET1_Q3A": {
+    "question": "What is proposition ? Explain with the help of an example. Explain Disjunction and Conjunction with the help of truth table for each."
+  },
+  "MCA_MCS212_2022_JUN_SET1_Q3B": {
+    "question": "Prove the following theorem by direct proof method :\n\n\"The square of an even integer is an even integer.\""
+  },
+  "MCA_MCS212_2022_JUN_SET1_Q3C": {
+    "question": "Given the Boolean expression $(a' ∨ (b \\rfloor c')) \\rfloor (b ∨ d')$, draw the corresponding circuit, where $a$, $b$, $c$ and $d$ are the inputs to the circuitry."
+  },
+  "MCA_MCS212_2022_JUN_SET1_Q4A": {
+    "question": "Show the intersection and difference operation on two sets using Venn diagram."
+  },
+  "MCA_MCS212_2022_JUN_SET1_Q4B": {
+    "question": "Define the terms Domain, Co-domain and Range in the context of a function. Also find the domain, co-domain and range for a function A to B, where $A = \\{1, 2, 3, 4\\}$ and $B = \\{1, 4, 9, 16, 25\\}$."
+  },
+  "MCA_MCS212_2022_JUN_SET1_Q4C": {
+    "question": "A committee consisting of 2 male and 2 female workers is to be constituted from 8 male and 9 female workers. In how many distinct ways can this be done ?"
+  },
+  "MCA_MCS212_2022_JUN_SET1_Q4D": {
+    "question": "Show, using the pigeonhole principle, that in any group of 30 people, 5 people can always be found who were born on the same day of the week."
+  },
+  "MCA_MCS212_2022_JUN_SET1_Q4E": {
+    "question": "Find how many of the four digit numbers are even."
+  },
+  "MCA_MCS212_2022_JUN_SET1_Q5A": {
+    "question": "Define the following in the context of graph, with the help of an example :\n(i) Complete graph\n(ii) Star topology\n(iii) Degree of a vertex"
+  },
+  "MCA_MCS212_2022_JUN_SET1_Q5B": {
+    "question": "Find the complement of the following graph :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS212_2022_JUN_SET1_Q5C": {
+    "question": "What is a bipartite graph ? Explain with the help of an example."
+  },
+  "MCA_MCS212_2022_JUN_SET1_Q5D": {
+    "question": "Differentiate between Eulerian graph and Eulerian circuit. Find the Eulerian circuit in the following graph, if it exists.\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS212_2023_DEC_SET1_Q1A": {
+    "question": "Apply the precedence rules and write the truth table for the expression $p → q ∧ ~ r ↔ r ⊕ q$."
+  },
+  "MCA_MCS212_2023_DEC_SET1_Q1B": {
+    "question": "Show that $[(p → q) ∧ ~ q] → ~ p$ is a tautology, without using truth table."
+  },
+  "MCA_MCS212_2023_DEC_SET1_Q1C": {
+    "question": "What is Dynamic Programming ? Write four major steps involved in dynamic programming."
+  },
+  "MCA_MCS212_2023_DEC_SET1_Q1D": {
+    "question": "Explain Conjunctive Normal Form (CNF) with a suitable example."
+  },
+  "MCA_MCS212_2023_DEC_SET1_Q1E": {
+    "question": "Find inverse of the function $f(x) = \\frac{x - 2}{x - 3}$."
+  },
+  "MCA_MCS212_2023_DEC_SET1_Q1F": {
+    "question": "What is Kleene closure ? Write Kleene closure for the following set of alphabets :\n(i) $Σ = \\{aa, b\\}$\n(ii) $Σ = \\{a, ba\\}$"
+  },
+  "MCA_MCS212_2023_DEC_SET1_Q1G": {
+    "question": "What is a Turing machine ? Discuss the elements of the six tuple form of the Turing machine (Half State Version)."
+  },
+  "MCA_MCS212_2023_DEC_SET1_Q1H": {
+    "question": "Suppose A and B are mutually exclusive events such that $P(A) = 0.3$ and $P(B) = 0.4$. What is the probability that :\n(i) A or B occurs\n(ii) Either A or B does not occur ?"
+  },
+  "MCA_MCS212_2023_DEC_SET1_Q1I": {
+    "question": "State Pigeonhole principle and Inclusion-Exclusion principle."
+  },
+  "MCA_MCS212_2023_DEC_SET1_Q1J": {
+    "question": "Write and prove the Handshaking theorem."
+  },
+  "MCA_MCS212_2023_DEC_SET1_Q2A": {
+    "question": "Write down the statement \"If it is raining and the rain implies that no one can go to play the match, then no one can go to play the match\" as a compound proposition. Show that this proposition is a tautology, by using the principles of logical equivalence."
+  },
+  "MCA_MCS212_2023_DEC_SET1_Q2B": {
+    "question": "Write Floyd Warshall's algorithm and apply it to find the shortest path for the graph given below (starting from vertex 1) :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS212_2023_DEC_SET1_Q2C": {
+    "question": "Realize Conjunction, Disjunction and Negation (i.e. AND, OR and NOT) operation using switches. Also write truth table for each."
+  },
+  "MCA_MCS212_2023_DEC_SET1_Q3A": {
+    "question": "If $A$ is a set with $n$ elements, then prove that $|P(A)| = 2^n$, where $P(A)$ is power set of $A$."
+  },
+  "MCA_MCS212_2023_DEC_SET1_Q3B": {
+    "question": "Compare Moore and Mealy machines."
+  },
+  "MCA_MCS212_2023_DEC_SET1_Q3C": {
+    "question": "What is Turing Machine ? Explain the working of the constituent components of the Turing machine with the help of a block diagram."
+  },
+  "MCA_MCS212_2023_DEC_SET1_Q4A": {
+    "question": "Suppose we have three teams $T_1$, $T_2$ and $T_3$. Team $T_1$ has $4$ members, $T_2$ has $5$ members and $T_3$ has $6$ members in a competition. Suppose we want to select two persons from the same team, to become captain and vice-captain for each team. In how many ways this can be done ?"
+  },
+  "MCA_MCS212_2023_DEC_SET1_Q4B": {
+    "question": "Suppose 5 points are chosen at random within or on the boundary of an equilateral triangle of side $1$ metre. Use Pigeonhole principle to show that we can find two points at a distance of at most $1/2$ metre."
+  },
+  "MCA_MCS212_2023_DEC_SET1_Q4C": {
+    "question": "Discuss the application of Inclusion-Exclusion principle for finding the number of derangements with a suitable example."
+  },
+  "MCA_MCS212_2023_DEC_SET1_Q4D": {
+    "question": "Given the recurrence relation $C_n = C_{n-1} + (n-1)$ with boundary condition $C_2 = 1$, show that $C_n = \\frac{n(n-1)}{2}$, where $C_n$ is the number of comparisons required to sort a list of $n$ integers."
+  },
+  "MCA_MCS212_2023_DEC_SET1_Q5": {
+    "question": "Explain any $five$ of the following with suitable example for each :\n(i) Bipartite graph and its applications\n(ii) Circuits and cycles in a graph\n\n(iii) Edge connectivity and Edge traceability\n\n(iv) Hamiltonian graph and Ore's criterion\n\n(v) Travelling salesman problem\n\n(vi) Planar graphs"
+  },
+  "MCA_MCS212_2023_JUN_SET1_Q1A": {
+    "question": "Apply precedence rules and write truth table for the expression :\np ⊕ q ∧ r → ~ p ∨ q ↔ p ∧ r."
+  },
+  "MCA_MCS212_2023_JUN_SET1_Q1B": {
+    "question": "Compare predicate logic with proposition logic and write De' Morgan's laws for both."
+  },
+  "MCA_MCS212_2023_JUN_SET1_Q1C": {
+    "question": "Show that :\n$(p → q) ∧ (p → ~ r) ≡ ~ (p ∧ (q ∨ r))$,\nwithout using truth table."
+  },
+  "MCA_MCS212_2023_JUN_SET1_Q1D": {
+    "question": "Write principle of optimality. Also, give the satisfiability condition for the principle of optimality."
+  },
+  "MCA_MCS212_2023_JUN_SET1_Q1E": {
+    "question": "Explain Disjunctive Normal Form (DNF) with a suitable example."
+  },
+  "MCA_MCS212_2023_JUN_SET1_Q1F": {
+    "question": "Given $f(x) = \\frac{1}{x}$ and $g(x) = x^3 + 2$, find $(fg)(x)$ and $\\left(\\frac{f}{g}\\right)(x)$."
+  },
+  "MCA_MCS212_2023_JUN_SET1_Q1G": {
+    "question": "What is a regular expression ? Write the rules to develop a regular expression."
+  },
+  "MCA_MCS212_2023_JUN_SET1_Q1H": {
+    "question": "Briefly discuss the Turing Acceptable language and Turing Decidable language."
+  },
+  "MCA_MCS212_2023_JUN_SET1_Q1I": {
+    "question": "Suppose we want to choose two persons from a company consisting of 35 persons, as Chairman and Vice-Chairman. In how many ways this can be done."
+  },
+  "MCA_MCS212_2023_JUN_SET1_Q1J": {
+    "question": "Using induction, show that $T_n = 2^n - 1$ ($n ≥ 1$) is the iterative expression for the recursive expression $T_n = 2T_{n-1} + 1$ with $T_1 = 1$."
+  },
+  "MCA_MCS212_2023_JUN_SET1_Q2A": {
+    "question": "Represent the following propositions and their negations using logical quantifiers. Also interpret their negation in words :\n(i) The magician can fool all the people all the time.\n(ii) Every real number is the square of some real number.\n(iii) There is a lawyer who never tells lie."
+  },
+  "MCA_MCS212_2023_JUN_SET1_Q2B": {
+    "question": "Write pseudo-code for Floyd Warshall's Algorithm (FWA). Discuss its working strategy with suitable example. Also, discuss the case when FWA gives the best result."
+  },
+  "MCA_MCS212_2023_JUN_SET1_Q2C": {
+    "question": "Draw the logical circuit for the expression :\n\n$(X_1' × X_2 × X_3') × ((X_2' × X_1) × X_3)$\n\nAlso draw the truth table for the above expression."
+  },
+  "MCA_MCS212_2023_JUN_SET1_Q3A": {
+    "question": "Differentiate between function and relation. Is every relation a function ? Justify with a suitable example."
+  },
+  "MCA_MCS212_2023_JUN_SET1_Q3B": {
+    "question": "Draw state transition table for the finite automata given below :\n\n{{MEDIA:m1}}\n\nAlso find the regular expression acceptable by the given finite automata."
+  },
+  "MCA_MCS212_2023_JUN_SET1_Q3C": {
+    "question": "Write short notes on the following :\n\n(i) Undecidable problem\n(ii) Halting problem"
+  },
+  "MCA_MCS212_2023_JUN_SET1_Q4A": {
+    "question": "Suppose there are five married couples and they (10 people) are made to sit about a round table so that neither two men nor two women sit together. Find the number of such circular arrangements."
+  },
+  "MCA_MCS212_2023_JUN_SET1_Q4B": {
+    "question": "Give any $ten$ different positive integers less than $107$, use pigeonhole principle to show that there will be two disjoint subsets with the same sum."
+  },
+  "MCA_MCS212_2023_JUN_SET1_Q4C": {
+    "question": "What are surjective functions ? Discuss the application of inclusion-exclusion principle to the surjective functions."
+  },
+  "MCA_MCS212_2023_JUN_SET1_Q4D": {
+    "question": "Given the recurrence relation $S_n = 2S_{n-1}$ with $S_0 = 1$, show that $S_n = 2^n, n ≥ 0$."
+  },
+  "MCA_MCS212_2023_JUN_SET1_Q5I": {
+    "question": "Write short notes on any $five$ of the following : \n\n(i) Isomorphic graphs and conditions of isomorphism\n(ii) Subgraph and spanning subgraph\n(iii) Path and circuits in a graph\n(iv) Eulerian Graph and Eulerian Circuit\n(v) Hamiltonian Graph and Dirac’s criterion\n(vi) Map colouring problem"
+  },
+  "MCA_MCS212_2024_DEC_SET1_Q1A": {
+    "question": "Using proof by contradiction, demonstrate that the square root of 2 is irrational."
+  },
+  "MCA_MCS212_2024_DEC_SET1_Q1B": {
+    "question": "Create a truth table for the logical expression : $(P ∧ Q) ∨ (~ P)$"
+  },
+  "MCA_MCS212_2024_DEC_SET1_Q1C": {
+    "question": "Explain what is the complement of a set and find the complement of $A = \\{x \\mid x \\text{ is an even number\\}}$."
+  },
+  "MCA_MCS212_2024_DEC_SET1_Q1D": {
+    "question": "Build a finite automata that accepts only the words $baa$, $ab$ and $abb$ and no other words. Also, write the corresponding regular expression."
+  },
+  "MCA_MCS212_2024_DEC_SET1_Q1E": {
+    "question": "Given the recurrence relation :\n$T(n) = 2T(n - 1) + 1$\nwith initial condition $\\text{T}(1) = 1$. Verify using mathematical induction that $T_n = 2^n - 1$."
+  },
+  "MCA_MCS212_2024_DEC_SET1_Q1F": {
+    "question": "If you have $5$ red balls and $3$ blue balls, how many different ways can you arrange them in a row ?"
+  },
+  "MCA_MCS212_2024_DEC_SET1_Q1G": {
+    "question": "Write and prove Handshaking theorem."
+  },
+  "MCA_MCS212_2024_DEC_SET1_Q1H": {
+    "question": "Is the graph $C_5$ Hamiltonian ? Explain why or why not."
+  },
+  "MCA_MCS212_2024_DEC_SET1_Q2A": {
+    "question": "What is the Kleene closure of the language $\\text{L} = \\{a, aa, aaa\\}$ ? Write down the set of strings in $\\text{L}^*$."
+  },
+  "MCA_MCS212_2024_DEC_SET1_Q2B": {
+    "question": "Write Pigeonhole principle. How is it different from Generalized Pigeonhole principle ?"
+  },
+  "MCA_MCS212_2024_DEC_SET1_Q2C": {
+    "question": "Differentiate between Turing Acceptable Language and Turing Decidable Language."
+  },
+  "MCA_MCS212_2024_DEC_SET1_Q2D": {
+    "question": "What is a bipartite graph ? Give any one application of bipartite graphs. In a bipartite graph, set A contains 5 vertices and set B contains 6 vertices. How many edges can this bipartite graph have at most ?"
+  },
+  "MCA_MCS212_2024_DEC_SET1_Q3A": {
+    "question": "P : Good mobile phones are not cheap.\nQ : Cheap mobile phones are not good.\nProve that P is equivalent to Q."
+  },
+  "MCA_MCS212_2024_DEC_SET1_Q3B": {
+    "question": "Prove that :\n$p → q ≡ (~ p \\thinspace \\text{or} \\thinspace q) \\thinspace \\text{and} \\thinspace (p \\thinspace \\text{or} ~ q)$"
+  },
+  "MCA_MCS212_2024_DEC_SET1_Q3C": {
+    "question": "Describe vertex colouring. In the following graph, find chromatic number :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS212_2024_DEC_SET1_Q3D": {
+    "question": "Write short notes on the following :\n(i) Planar graph\n(ii) Isomorphism"
+  },
+  "MCA_MCS212_2024_DEC_SET1_Q4A": {
+    "question": "Given 6 flags of different colour, how many different signals can be generated if a signal requires the use of 2 flags one below the other ?"
+  },
+  "MCA_MCS212_2024_DEC_SET1_Q4B": {
+    "question": "Differentiate between predicate logic and propositional logic. Also, give De-Morgan's laws for both logic."
+  },
+  "MCA_MCS212_2024_DEC_SET1_Q4C": {
+    "question": "Design a Boolean circuit for the output of the following table :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS212_2024_DEC_SET1_Q4D": {
+    "question": "Differentiate between Eulerian graph and Hamiltonian graph. Also, give Dirac's and Ore's criterion."
+  },
+  "MCA_MCS212_2024_DEC_SET1_Q5A": {
+    "question": "Briefly explain the following with suitable example :\n(i) Non-deterministic FA\n(ii) Kleene closure"
+  },
+  "MCA_MCS212_2024_DEC_SET1_Q5B": {
+    "question": "Check that $a_n = \\frac{3}{2}n - 2$ is a solution to the recurrence relation $a_n = 2a_{n/2} + 2$, where $n$ is a power of $2$ and $a_2 = 1$."
+  },
+  "MCA_MCS212_2024_DEC_SET1_Q5C": {
+    "question": "Write short notes on the following :\n(i) Undecidable problem\n(ii) Halting problem"
+  },
+  "MCA_MCS212_2024_JUN_SET1_Q1A": {
+    "question": "Apply precedence rules and write truth table for the expression :\np ⊕ q ∧ r → ~ p ∨ q ↔ p ∧ r."
+  },
+  "MCA_MCS212_2024_JUN_SET1_Q1B": {
+    "question": "Compare predicate logic with proposition logic and write De' Morgan's laws for both."
+  },
+  "MCA_MCS212_2024_JUN_SET1_Q1C": {
+    "question": "Show that :\n$(p → q) ∧ (p → ~ r) ≡ ~ (p ∧ (q ∨ r))$,\nwithout using truth table."
+  },
+  "MCA_MCS212_2024_JUN_SET1_Q1D": {
+    "question": "Write principle of optimality. Also, give the satisfiability condition for the principle of optimality."
+  },
+  "MCA_MCS212_2024_JUN_SET1_Q1E": {
+    "question": "Explain Disjunctive Normal Form (DNF) with a suitable example."
+  },
+  "MCA_MCS212_2024_JUN_SET1_Q1F": {
+    "question": "Given $f(x) = \\frac{1}{x}$ and $g(x) = x^3 + 2$, find $(fg)(x)$ and $\\left(\\frac{f}{g}\\right)(x)$."
+  },
+  "MCA_MCS212_2024_JUN_SET1_Q1G": {
+    "question": "What is a regular expression ? Write the rules to develop a regular expression."
+  },
+  "MCA_MCS212_2024_JUN_SET1_Q1H": {
+    "question": "Briefly discuss the Turing Acceptable language and Turing Decidable language."
+  },
+  "MCA_MCS212_2024_JUN_SET1_Q1I": {
+    "question": "Suppose we want to choose two persons from a company consisting of 35 persons, as Chairman and Vice-Chairman. In how many ways this can be done."
+  },
+  "MCA_MCS212_2024_JUN_SET1_Q1J": {
+    "question": "Using induction, show that $T_n = 2^n - 1$ ($n ≥ 1$) is the iterative expression for the recursive expression $T_n = 2T_{n-1} + 1$ with $T_1 = 1$."
+  },
+  "MCA_MCS212_2024_JUN_SET1_Q2A": {
+    "question": "Represent the following propositions and their negations using logical quantifiers. Also interpret their negation in words :\n(i) The magician can fool all the people all the time.\n(ii) Every real number is the square of some real number.\n(iii) There is a lawyer who never tells lie."
+  },
+  "MCA_MCS212_2024_JUN_SET1_Q2B": {
+    "question": "Write pseudo-code for Floyd Warshall's Algorithm (FWA). Discuss its working strategy with suitable example. Also, discuss the case when FWA gives the best result."
+  },
+  "MCA_MCS212_2024_JUN_SET1_Q2C": {
+    "question": "Draw the logical circuit for the expression :\n\n$(X_1' × X_2 × X_3') × ((X_2' × X_1) × X_3)$\n\nAlso draw the truth table for the above expression."
+  },
+  "MCA_MCS212_2024_JUN_SET1_Q3A": {
+    "question": "Differentiate between function and relation. Is every relation a function ? Justify with a suitable example."
+  },
+  "MCA_MCS212_2024_JUN_SET1_Q3B": {
+    "question": "Draw state transition table for the finite automata given below :\n\n{{MEDIA:m1}}\n\nAlso find the regular expression acceptable by the given finite automata."
+  },
+  "MCA_MCS212_2024_JUN_SET1_Q3C": {
+    "question": "Write short notes on the following :\n\n(i) Undecidable problem\n(ii) Halting problem"
+  },
+  "MCA_MCS212_2024_JUN_SET1_Q4A": {
+    "question": "Suppose there are five married couples and they (10 people) are made to sit about a round table so that neither two men nor two women sit together. Find the number of such circular arrangements."
+  },
+  "MCA_MCS212_2024_JUN_SET1_Q4B": {
+    "question": "Give any $ten$ different positive integers less than $107$, use pigeonhole principle to show that there will be two disjoint subsets with the same sum."
+  },
+  "MCA_MCS212_2024_JUN_SET1_Q4C": {
+    "question": "What are surjective functions ? Discuss the application of inclusion-exclusion principle to the surjective functions."
+  },
+  "MCA_MCS212_2024_JUN_SET1_Q4D": {
+    "question": "Given the recurrence relation $S_n = 2S_{n-1}$ with $S_0 = 1$, show that $S_n = 2^n, n ≥ 0$."
+  },
+  "MCA_MCS212_2024_JUN_SET1_Q5I": {
+    "question": "Write short notes on any $five$ of the following : \n\n(i) Isomorphic graphs and conditions of isomorphism\n(ii) Subgraph and spanning subgraph\n(iii) Path and circuits in a graph\n(iv) Eulerian Graph and Eulerian Circuit\n(v) Hamiltonian Graph and Dirac’s criterion\n(vi) Map colouring problem"
+  },
+  "MCA_MCS212_2025_DEC_SET1_Q1A": {
+    "question": "Verify that [(p → q) ∧ ~ q] → ~ p is a tautology or not."
+  },
+  "MCA_MCS212_2025_DEC_SET1_Q1B": {
+    "question": "Show that $\\sqrt{17}$ is irrational."
+  },
+  "MCA_MCS212_2025_DEC_SET1_Q1C": {
+    "question": "Construct the logic circuit and obtain the logic table for the expression (x'_1 ∧ (x_2 ∨ x'_3))."
+  },
+  "MCA_MCS212_2025_DEC_SET1_Q1D": {
+    "question": "Describe the term symmetric difference of two sets A and B with the help of a suitable example. Also, draw Venn diagram for symmetric difference."
+  },
+  "MCA_MCS212_2025_DEC_SET1_Q1E": {
+    "question": "Define Kleene closure. Write Kleene closure for Σ = {aa, b} and Σ = {a, ba}."
+  },
+  "MCA_MCS212_2025_DEC_SET1_Q1F": {
+    "question": "Differentiate between permutation and combination. Also, find the number of distinct ways possible to seat 9 persons at a round table."
+  },
+  "MCA_MCS212_2025_DEC_SET1_Q1G": {
+    "question": "Write the Generalized Pigeonhole principle."
+  },
+  "MCA_MCS212_2025_DEC_SET1_Q1H": {
+    "question": "Using the recurrence relation $C_n = C_{n-1} + (n - 1)$ with boundary $C_1 = 0$; show that $C_n = \\frac{n(n - 1)}{2}$, where $n ≥ 1$."
+  },
+  "MCA_MCS212_2025_DEC_SET1_Q2A": {
+    "question": "State and prove the Handshaking Theorem."
+  },
+  "MCA_MCS212_2025_DEC_SET1_Q2B": {
+    "question": "Describe the following terms in the context of graphs with suitable diagram/example : \n(i) Walk\n(ii) Path\n(iii) Circuit\n(iv) Cycle"
+  },
+  "MCA_MCS212_2025_DEC_SET1_Q2C": {
+    "question": "Is the subgraph of a Bipartite graph, bipartite ? Give reasons for your answer."
+  },
+  "MCA_MCS212_2025_DEC_SET1_Q3A": {
+    "question": "Differentiate between Eulerian graph and Eulerian circuit. Prove that the graph given below is Eulerian by producing a Eulerian circuit in it : {{MEDIA:m1}}"
+  },
+  "MCA_MCS212_2025_DEC_SET1_Q3B": {
+    "question": "Is a Hamiltonian graph Eulerian ? Give reason for your answer."
+  },
+  "MCA_MCS212_2025_DEC_SET1_Q3C": {
+    "question": "What are Hamiltonian graphs ? Write and explain 'Dirac's criterion' and 'Ore's criterion' for any graph to be Hamiltonian."
+  },
+  "MCA_MCS212_2025_DEC_SET1_Q4A": {
+    "question": "Use mathematical induction to prove that $2^n > n^3$, for $n ≥ 10$."
+  },
+  "MCA_MCS212_2025_DEC_SET1_Q4B": {
+    "question": "Find inverse of the function :\n\n$f(x) = \\frac{x - 2}{x - 3}$."
+  },
+  "MCA_MCS212_2025_DEC_SET1_Q4C": {
+    "question": "Define the 'P' and 'NP' classes of complexities with suitable example."
+  },
+  "MCA_MCS212_2025_DEC_SET1_Q5A": {
+    "question": "Prepare the state transition table and deduce the regular expression for the language accepted by the finite automata given below :\n\n{{MEDIA:m1}}\n\nWill this automata accept the input string \"a a a a b\", check."
+  },
+  "MCA_MCS212_2025_DEC_SET1_Q5B": {
+    "question": "Write short notes on the following :\n(i) Vertex colouring\n(ii) Inclusion-Exclusion Principle\n(iii) Undecidable problem\n(iv) Mealy machines\n(v) Symmetric relations"
+  },
+  "MCA_MCS212_2025_JUN_SET1_Q1A": {
+    "question": "Create a truth table for the expression $(P ∧ Q) → (P ∨ Q)$."
+  },
+  "MCA_MCS212_2025_JUN_SET1_Q1B": {
+    "question": "Using proof by contradiction, demonstrate that the square root of 3 is irrational."
+  },
+  "MCA_MCS212_2025_JUN_SET1_Q1C": {
+    "question": "If M = {1, 2, 3, 4} and N = {1, 2, 7}, calculate the symmetric difference M Δ N."
+  },
+  "MCA_MCS212_2025_JUN_SET1_Q1D": {
+    "question": "Given a DFA that recognizes a language L, construct a DFA that recognizes the complement of L."
+  },
+  "MCA_MCS212_2025_JUN_SET1_Q1E": {
+    "question": "Solve the recurrence relation :\n\n$T(n) = 2T(n - 1) - 1$\n\nwith initial condition T(1) = 3."
+  },
+  "MCA_MCS212_2025_JUN_SET1_Q1F": {
+    "question": "In how many ways can you arrange the letters of word 'ALGORITHM' such that the vowels (A, O, I) always appear together ?"
+  },
+  "MCA_MCS212_2025_JUN_SET1_Q1G": {
+    "question": "Given a graph with 5 vertices and the following edges :\n\n(1, 2), (2, 3), (3, 4), (4, 5) and (5, 1),\n\ncan you color the vertices with three colors such that no two adjacent vertices have the same color ?"
+  },
+  "MCA_MCS212_2025_JUN_SET1_Q1H": {
+    "question": "Is the complete graph K5 Eulerian ? Explain why or why not."
+  },
+  "MCA_MCS212_2025_JUN_SET1_Q2A": {
+    "question": "What is the Kleene closure operation, denoted as * ? Provide an example of using the Kleene closure on a set of languages."
+  },
+  "MCA_MCS212_2025_JUN_SET1_Q2B": {
+    "question": "What are the five laws of Boolean algebra ?"
+  },
+  "MCA_MCS212_2025_JUN_SET1_Q2C": {
+    "question": "In a tennis tournament, each entrant plays a match in the first round. Next, all winners from the first round play a second-round match. Winners continue to move on to the next round, until finally only one player is left as the tournament winner. Assuming that tournaments always involve $n = 2^k$ players, for some $k$, find the recurrence\nrelation for the number round in a tournament of $n$ players."
+  },
+  "MCA_MCS212_2025_JUN_SET1_Q2D": {
+    "question": "In a bipartite graph, set A has 6 vertices and set B has 7 vertices. If the graph has 15 edges, is it a complete bipartite graph or not ? Justify your answer."
+  },
+  "MCA_MCS212_2025_JUN_SET1_Q3A": {
+    "question": "Prove that :\n\n$p ↔ q ≡ (~p ∨ q) ∧ (p ∧ ~q)$"
+  },
+  "MCA_MCS212_2025_JUN_SET1_Q3B": {
+    "question": "Describe the term 'chromatic number'. In the following graph, find the chromatic number :\n\n{{MEDIA:m1}}\n(c) Write short notes on the following : 10\n(i) Euler graph\n(ii) Hamiltonian graph"
+  },
+  "MCA_MCS212_2025_JUN_SET1_Q4A": {
+    "question": "How many 2-digit even numbers can be formed from the digits 1, 2, 3, 4 and 5, if the digit can be repeated ?"
+  },
+  "MCA_MCS212_2025_JUN_SET1_Q4B": {
+    "question": "Prove the following, using truth table : 5\n(i) ~(A ∨ B) ≡ ~A ∧ ~B\n(ii) ~(A ∧ B) ≡ ~A ∨ ~B"
+  },
+  "MCA_MCS212_2025_JUN_SET1_Q4C": {
+    "question": "Explain the following with suitable example for each : 4×$2\\frac{1}{2}$=10\n(i) Paths\n(ii) Circuits\n(iii) Cycles\n(iv) Spanning trees"
+  },
+  "MCA_MCS212_2025_JUN_SET1_Q5A": {
+    "question": "Explain briefly the following with the help of examples : 5\n(i) Mealy Machines\n(ii) Moore Machines"
+  },
+  "MCA_MCS212_2025_JUN_SET1_Q5B": {
+    "question": "Suppose you have created an algorithm and that algorithm does not run on Turing Machine (TM) for arbitrary amount of space and time, what does this statement imply?"
+  },
+  "MCA_MCS212_2025_JUN_SET1_Q5C": {
+    "question": "Generate the recurrence relation for Fibonacci series. Find first 5 terms. Explain the importance of recurrence relation in Computer Science."
+  },
+  "MCA_MCS212_2026_JUN_SET1_Q1A": {
+    "question": "Verify that (p → q) ↔ (~ p ∨ q) is a tautology or not."
+  },
+  "MCA_MCS212_2026_JUN_SET1_Q1B": {
+    "question": "Show that $\\sqrt{7}$ is irrational."
+  },
+  "MCA_MCS212_2026_JUN_SET1_Q1C": {
+    "question": "Construct the logic circuit and obtain the logic table for the expression $(x_1 ∨ (x_2' ∧ x_3))$."
+  },
+  "MCA_MCS212_2026_JUN_SET1_Q1D": {
+    "question": "Given set A = {1, 2, 3, 4, 5} and set B = {3, 5, 6, 7}. Determine A $Δ$ B i.e., symmetric difference of Set A and B. Also verify that symmetric difference is commutative."
+  },
+  "MCA_MCS212_2026_JUN_SET1_Q1E": {
+    "question": "Define regular expression. Determine the language defined by regular expression $ab^*a$."
+  },
+  "MCA_MCS212_2026_JUN_SET1_Q1F": {
+    "question": "If there are 7 males and 5 females, then determine the number of circular arrangements that are possible, where females do not sit adjacent to each other."
+  },
+  "MCA_MCS212_2026_JUN_SET1_Q1G": {
+    "question": "Write the Pigeon hole principle."
+  },
+  "MCA_MCS212_2026_JUN_SET1_Q1H": {
+    "question": "Using the recurrence relation $b_n = nb_{n-1}$, $n ≥ 2$ with $b_1 = 1$; show that $b_n = n!$."
+  },
+  "MCA_MCS212_2026_JUN_SET1_Q2A": {
+    "question": "Write and explain the conditions for the two graphs G and H to be isomorphic. Use suitable example to support your explanation."
+  },
+  "MCA_MCS212_2026_JUN_SET1_Q2B": {
+    "question": "What are Bipartite graphs ? How Bipartite graphs can be used to solve some of the real life problems ? Explain."
+  },
+  "MCA_MCS212_2026_JUN_SET1_Q2C": {
+    "question": "Define vertex connectivity and vertex-cutset of a graph. Also, find both for the graph given below :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS212_2026_JUN_SET1_Q3A": {
+    "question": "Describe the following terms with suitable example/diagram :\n(i) Trail\n(ii) Circuit\n(iii) Open trail\n(iv) Eulerian Circuit"
+  },
+  "MCA_MCS212_2026_JUN_SET1_Q3B": {
+    "question": "Is an Eulerian graph Hamiltonian ? Give reason for your answer."
+  },
+  "MCA_MCS212_2026_JUN_SET1_Q3C": {
+    "question": "Explain Travelling Salesman Problem with a suitable example."
+  },
+  "MCA_MCS212_2026_JUN_SET1_Q4A": {
+    "question": "Use mathematical induction to prove that\n$1^2 + 2^2 + 3^2 + .... + n^2 = \\frac{n(n+1)(2n+1)}{6} ∀ n ∈ N$"
+  },
+  "MCA_MCS212_2026_JUN_SET1_Q4B": {
+    "question": "Find inverse of the function $f(x) = x^3 - 3$."
+  },
+  "MCA_MCS212_2026_JUN_SET1_Q4C": {
+    "question": "Define \"Turing Acceptable Language\" and \"Turing Decidable Language\"."
+  },
+  "MCA_MCS212_2026_JUN_SET1_Q5A": {
+    "question": "Prepare the state transition table and deduce the regular expression for the language accepted by the finite automata given below :\n{{MEDIA:m1}}\nWill this automata accept the input string \"0001001\", check."
+  },
+  "MCA_MCS212_2026_JUN_SET1_Q5BI": {
+    "question": "Write short notes on following : 5×3=15\n(i) Edge colouring\n(ii) Halting Problem\n\n(iii) Non-Deterministic Turing machine\n\n(iv) Moore Machines\n\n(v) Equivalence relations"
+  }
+}

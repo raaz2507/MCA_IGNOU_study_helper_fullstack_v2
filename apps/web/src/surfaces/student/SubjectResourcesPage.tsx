@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState } from "react";
+import { useTranslation } from "react-i18next";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import { Badge, Card } from "@gyanpath/shared/ui";
 import { studyDataService, type HtmlPaperItem, type LectureItem, type SubjectResourcesData } from "../../core/study-data.service.js";
+import { useHtmlPaperDoc } from "../../core/useHtmlPaperDoc.js";
 import { PdfResourceCard } from "./PdfResourceCard.js";
 import { StudyMaterialSection } from "./StudyMaterialSection.js";
 import { VideoLectureWorkspace } from "../../components/VideoLecturePlayer.js";
@@ -16,6 +18,7 @@ function resolveInitialTab(tabParam: string | null, modeParam: string | null): S
 }
 
 export function SubjectResourcesPage() {
+	const { t } = useTranslation();
 	const { subjectId } = useParams<{ subjectId: string }>();
 	const [searchParams, setSearchParams] = useSearchParams();
 	const [data, setData] = useState<SubjectResourcesData | null>(null);
@@ -25,6 +28,7 @@ export function SubjectResourcesPage() {
 	const [selectedSectionId, setSelectedSectionId] = useState<string>("");
 	const [htmlFrameHeight, setHtmlFrameHeight] = useState<number>(840);
 	const htmlFrameRef = useRef<HTMLIFrameElement | null>(null);
+	const { htmlDoc, loading: htmlLoading, error: htmlError } = useHtmlPaperDoc(selectedHtmlPath);
 	const [activeTab, setActiveTab] = useState<SubjectTab>(() =>
 		resolveInitialTab(searchParams.get("tab"), searchParams.get("mode"))
 	);
@@ -45,7 +49,7 @@ export function SubjectResourcesPage() {
 		});
 	}, [subjectId]);
 
-	if (!data) return <Card title="Loading subject...">Fetching resources...</Card>;
+	if (!data) return <Card title={t("subjectPage.loadingTitle")}>{t("subjectPage.loadingBody")}</Card>;
 
 	const groupedMaterials = data.materials.reduce<Record<string, typeof data.materials>>((acc, item) => {
 		const key = item.groupName || "Study Material";
@@ -55,56 +59,58 @@ export function SubjectResourcesPage() {
 
 	return (
 		<>
-			<nav className="gp-breadcrumb" aria-label="Breadcrumb">
-				<Link to="/resources" className="gp-breadcrumb__link">
-					Resources
-				</Link>
-				<span className="gp-breadcrumb__sep" aria-hidden="true">/</span>
-				<span className="gp-badge gp-badge--primary">{data.subject.code}</span>
-				<span className="gp-breadcrumb__current">{data.subject.title}</span>
-			</nav>
+			<div className="gp-subject-sticky-bar">
+				<nav className="gp-breadcrumb" aria-label="Breadcrumb">
+					<Link to="/resources" className="gp-breadcrumb__link">
+						{t("nav.resources")}
+					</Link>
+					<span className="gp-breadcrumb__sep" aria-hidden="true">/</span>
+					<span className="gp-badge gp-badge--primary">{data.subject.code}</span>
+					<span className="gp-breadcrumb__current">{data.subject.title}</span>
+				</nav>
 
-			<div className="gp-seg-group gp-seg-group--full" role="tablist" aria-label="Subject resource sections">
-				<button
-					type="button"
-					role="tab"
-					aria-selected={activeTab === "materials"}
-					className={`gp-seg-group__item ${activeTab === "materials" ? "is-active" : ""}`.trim()}
-					onClick={() => selectTab("materials")}
-				>
-					📚 Study Material ({data.materials.length})
-				</button>
-				<button
-					type="button"
-					role="tab"
-					aria-selected={activeTab === "papers-pdf"}
-					className={`gp-seg-group__item ${activeTab === "papers-pdf" ? "is-active" : ""}`.trim()}
-					onClick={() => selectTab("papers-pdf")}
-				>
-					📄 Exam Papers PDF ({data.papers.length})
-				</button>
-				<button
-					type="button"
-					role="tab"
-					aria-selected={activeTab === "papers-html"}
-					className={`gp-seg-group__item ${activeTab === "papers-html" ? "is-active" : ""}`.trim()}
-					onClick={() => selectTab("papers-html")}
-				>
-					🌐 Exam Papers HTML ({htmlPapers.length})
-				</button>
-				<button
-					type="button"
-					role="tab"
-					aria-selected={activeTab === "lectures"}
-					className={`gp-seg-group__item ${activeTab === "lectures" ? "is-active" : ""}`.trim()}
-					onClick={() => selectTab("lectures")}
-				>
-					▶ Video Lectures ({lectures.length})
-				</button>
+				<div className="gp-seg-group gp-seg-group--full" role="tablist" aria-label="Subject resource sections">
+					<button
+						type="button"
+						role="tab"
+						aria-selected={activeTab === "materials"}
+						className={`gp-seg-group__item ${activeTab === "materials" ? "is-active" : ""}`.trim()}
+						onClick={() => selectTab("materials")}
+					>
+						📚 {t("subjectPage.tabMaterials", { count: data.materials.length })}
+					</button>
+					<button
+						type="button"
+						role="tab"
+						aria-selected={activeTab === "papers-pdf"}
+						className={`gp-seg-group__item ${activeTab === "papers-pdf" ? "is-active" : ""}`.trim()}
+						onClick={() => selectTab("papers-pdf")}
+					>
+						📄 {t("subjectPage.tabPapersPdf", { count: data.papers.length })}
+					</button>
+					<button
+						type="button"
+						role="tab"
+						aria-selected={activeTab === "papers-html"}
+						className={`gp-seg-group__item ${activeTab === "papers-html" ? "is-active" : ""}`.trim()}
+						onClick={() => selectTab("papers-html")}
+					>
+						🌐 {t("subjectPage.tabPapersHtml", { count: htmlPapers.length })}
+					</button>
+					<button
+						type="button"
+						role="tab"
+						aria-selected={activeTab === "lectures"}
+						className={`gp-seg-group__item ${activeTab === "lectures" ? "is-active" : ""}`.trim()}
+						onClick={() => selectTab("lectures")}
+					>
+						▶ {t("subjectPage.tabLectures", { count: lectures.length })}
+					</button>
 
-				<Link to={`/question-bank?subjectId=${data.subject.id}`} className="gp-btn gp-btn--primary gp-seg-group__cta">
-					🧠 Question Bank
-				</Link>
+					<Link to={`/question-bank?subjectId=${data.subject.id}`} className="gp-btn gp-btn--primary gp-seg-group__cta">
+						🧠 {t("subjectPage.questionBank")}
+					</Link>
+				</div>
 			</div>
 
 			{activeTab === "materials" && <StudyMaterialSection groupedMaterials={groupedMaterials} />}
@@ -196,17 +202,23 @@ export function SubjectResourcesPage() {
 										to={`/html-viewer?src=${encodeURIComponent(activeHtml.path)}&subjectId=${encodeURIComponent(data.subject.id)}&subject=${encodeURIComponent(data.subject.code)}`}
 										className="gp-btn gp-html-fs-btn"
 									>
-										⛶ Fullscreen
+										⛶ {t("subjectPage.fullscreen")}
 									</Link>
 								</nav>
-								<iframe
-									ref={htmlFrameRef}
-									className="gp-html-paper-frame"
-									style={{ height: `${htmlFrameHeight}px` }}
-									src={`${(import.meta.env.VITE_API_BASE_URL || "").replace(/\/+$/, "")}/api/catalog/html-paper?src=${encodeURIComponent(activeHtml.path)}`}
-									title={`${data.subject.code} Assembled HTML Question Paper`}
-									onLoad={syncFrameHeight}
-								/>
+								{htmlLoading ? (
+									<Card title={t("subjectPage.loadingHtml")}>{t("subjectPage.fetchingHtml")}</Card>
+								) : htmlError ? (
+									<Card title={t("subjectPage.errorHtml")}>{htmlError}</Card>
+								) : (
+									<iframe
+										ref={htmlFrameRef}
+										className="gp-html-paper-frame"
+										style={{ height: `${htmlFrameHeight}px` }}
+										srcDoc={htmlDoc}
+										title={`${data.subject.code} Assembled HTML Question Paper`}
+										onLoad={syncFrameHeight}
+									/>
+								)}
 							</div>
 						);
 					})()

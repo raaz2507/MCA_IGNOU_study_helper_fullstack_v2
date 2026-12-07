@@ -1,0 +1,38 @@
+{
+  "MCA_MCSL229_2023_JUN_SET1_Q1A": {
+    "question": "SECTION-A\n(Cloud Computing Lab)\nCreate a spreadsheet using Google sheets that contains employee salary information and calculate net salary. You may use the following labels and data:\n{{MEDIA:m1}} You need to compute DA, PF, TAX and Bet Salary using the following formula:\n\nDA = 20% of the Basic Salary\nPF = 10% of Basic Salary if Basic salary ≤ 30,000\n12% of Basic Salary if Basic salary > 30,000\nTAX = 10% of Basic Salary if Basic salary < 50,000\nTAX = 15% of Basic Salary if Basic salary ≥ 50,000\nNet Salary = Basic salary + DA + PF - TAX"
+  },
+  "MCA_MCSL229_2023_JUN_SET1_Q1B": {
+    "question": "List the feature of YouTube, a cloud Service. List the steps of uploading your own educational video(s) on YouTube. Also, list the appropriate settings to make it public."
+  },
+  "MCA_MCSL229_2023_JUN_SET1_Q2": {
+    "question": "SECTION B\n(Data Science Lab)\nThe weight of 10 students in the age group 15-20 is given in the following table:\n\n{{MEDIA:m1}}\n\nWrite R program (use the data given below) for the following:\n(i) Finding the minimum and maximum weight. [4]\n(ii) Create a grouped frequency distribution and relevant graph of frequency distribution for the data given in the table above. [8]\n(iii) Find the percentage of weights between 40 and 49. [8]"
+  },
+  "MCA_MCSL229_2023_JUN_SET2_Q1A": {
+    "question": "SECTION-A\n(Cloud Computing Lab)\nUse Google docs and create a document consisting of information about cloud computing. The document should include proper headings and page number. Store this document on the google drive and provide permission to view this document."
+  },
+  "MCA_MCSL229_2023_JUN_SET2_Q1B": {
+    "question": "Create a list of cloud services provided by AWS. List the steps to setup an Elastic compute cloud (EC2) instance."
+  },
+  "MCA_MCSL229_2023_JUN_SET2_Q2": {
+    "question": "SECTION-B\n(Data Science Lab)\n\nThe following data was collected to predict the weight of a person from his/her height:\n\n{{MEDIA:m1}}\n\nUse R programming to fit a linear regression line to predict the weight of a person using his/her height. Also, predict the weight of a person whose height is 165 cms."
+  },
+  "MCA_MCSL229_2023_JUN_SET3_Q1A": {
+    "question": "SECTION-A\n(Cloud Computing Lab)\nUse Google Slides and prepare 5 slides on the topic “Cloud Computing”. Share these slides in a group in edit mode."
+  },
+  "MCA_MCSL229_2023_JUN_SET3_Q1B": {
+    "question": "List the features of Oracle Virtual box. Also, list the steps of creating Virtual Machine (VM) on your computer."
+  },
+  "MCA_MCSL229_2023_JUN_SET3_Q2": {
+    "question": "SECTION B\n(Data Science Lab)\n\n2. Write R program for the following income data of 10 persons:\n\n{{MEDIA:m1}}\n\nWrite a R program to create a frequency distribution in the three classes:\n\n20,000 - 30,000\n\n30,000 - 40,000\n\n40,000 - 50,000\n\nAlso write R program to draw appropriate chart for the frequency distribution."
+  },
+  "MCA_MCSL229_2023_JUN_SET4_Q1A": {
+    "question": "SECTION-A\n(Cloud Computing Lab)\nCreate a document of your examination schedule using Google Docs and store locally on a Google drive with doc and pdf formats. Share this document in view mode."
+  },
+  "MCA_MCSL229_2023_JUN_SET4_Q1B": {
+    "question": "List the features of Just Cloud file storage and sharing solutions."
+  },
+  "MCA_MCSL229_2023_JUN_SET4_Q2": {
+    "question": "SECTION B\n(Data Science Lab)\n\n2. Consider the following data about study time in a day and final percentage of marks of 10 students:\n\n{{MEDIA:m1}}\n\nUse R programming to fit a linear regression line to predict the effect of study time on the final percentage of the students. Use this regression line to predict the final percentage of a student who studies for 5 hours every day."
+  }
+}

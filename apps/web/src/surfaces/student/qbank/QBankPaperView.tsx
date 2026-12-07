@@ -1,7 +1,7 @@
 import { formatQNum, parseQuestionPromptParts, renderInlineMathHtml } from "./qbank-format.js";
 import type { ProgressMap } from "./qbank-progress.js";
 import { RoughDiagram } from "./RoughDiagram.js";
-import { RoughPencilFrame, RoughPencilPill } from "./RoughSketch.js";
+import { RoughCheckCircle, RoughPencilFrame, RoughPencilPill, RoughStar } from "./RoughSketch.js";
 import type { QBankDataset, QBankPaperQuestionItem, QBankVariant } from "./qbank.types.js";
 
 function PenCircleMark() {
@@ -74,15 +74,6 @@ export function QBankPaperView({
 					const v = item.variant;
 					const { textLines, mediaSpecs } = parseQuestionPromptParts(v.questionText, v.media);
 					const marksDisplay = v.marksLabel ?? (v.marks !== undefined ? String(v.marks) : "");
-					const allSessions = [
-						{ questionCode: v.questionCode, session: v.session, qNum: v.qNum, isCurrent: true },
-						...item.otherAppearances.map((o) => ({
-							questionCode: o.questionCode,
-							session: o.session,
-							qNum: o.qNum,
-							isCurrent: false
-						}))
-					];
 					const isActiveDual = dualView?.conceptId === item.conceptId;
 
 					return (
@@ -121,14 +112,34 @@ export function QBankPaperView({
 
 							<RoughPencilFrame className="gp-pencil-margin-box">
 								<div className="gp-pencil-note-head">
-									{item.repeatCount > 1 ? (
+									<RoughPencilPill
+										fill="rgba(147, 197, 253, 0.34)"
+										stroke="rgba(30, 58, 138, 0.72)"
+										onClick={() =>
+											onOpenAnswer({
+												variant: v,
+												qNumLabel: item.qNum,
+												conceptId: item.conceptId,
+												conceptTitle: item.conceptTitle
+											})
+										}
+										title="Open Handwritten Answer Sheet"
+									>
+										<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+											<path d="M12 20h9" />
+											<path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z" />
+										</svg>
+										Show Answer
+									</RoughPencilPill>
+									{item.otherAppearances.length > 0 ? (
 										<RoughPencilPill
-											fill="rgba(253, 224, 71, 0.36)"
-											stroke="rgba(120, 113, 108, 0.72)"
+											fill="rgba(253, 224, 71, 0.38)"
+											stroke="rgba(120, 113, 108, 0.75)"
 											onClick={() => onOpenDualComparison(item.conceptId, v.questionCode)}
-											title="Click to see other years on right screen"
+											title="Show other years' similar questions in side panel"
 										>
-											Repeated {item.repeatCount} times · {item.dominantMatchType.toLowerCase()}
+											{item.otherAppearances.length} Similar
+											<span className="gp-pencil-chevron-icon" aria-hidden="true" />
 										</RoughPencilPill>
 									) : (
 										<RoughPencilPill
@@ -157,7 +168,8 @@ export function QBankPaperView({
 											}
 											title="Mark topic as Revised"
 										>
-											{progressMap[item.conceptId]?.revised ? "✓ Revised" : "○ Revise"}
+											<RoughCheckCircle checked={Boolean(progressMap[item.conceptId]?.revised)} />
+											<span>{progressMap[item.conceptId]?.revised ? "Revised" : "Revise"}</span>
 										</button>
 										<button
 											type="button"
@@ -169,38 +181,25 @@ export function QBankPaperView({
 											}
 											title="Bookmark topic for later"
 										>
-											{progressMap[item.conceptId]?.bookmarked ? "★ Saved" : "☆ Save"}
+											<RoughStar filled={Boolean(progressMap[item.conceptId]?.bookmarked)} />
+											<span>{progressMap[item.conceptId]?.bookmarked ? "Saved" : "Save"}</span>
 										</button>
 									</div>
 								</div>
 
-								{item.repeatCount > 1 && (
+								{item.otherAppearances.length > 0 && (
 									<div className="gp-pencil-years">
-										{allSessions.map((s) => {
-											const isYearSelected =
-												isActiveDual && dualView?.focusedQuestionCode
-													? dualView.focusedQuestionCode === s.questionCode
-													: s.isCurrent;
-											return isYearSelected ? (
-												<RoughPencilPill
-													key={s.questionCode}
-													fill="rgba(147, 197, 253, 0.34)"
-													stroke="rgba(59, 130, 246, 0.65)"
-													onClick={() => onOpenDualComparison(item.conceptId, v.questionCode, s.questionCode)}
-												>
-													{s.session} ({s.qNum})
-												</RoughPencilPill>
-											) : (
-												<button
-													key={s.questionCode}
-													type="button"
-													className="gp-pencil-year-link"
-													onClick={() => onOpenDualComparison(item.conceptId, v.questionCode, s.questionCode)}
-												>
-													{s.session} ({s.qNum})
-												</button>
-											);
-										})}
+										<span style={{ fontSize: "12px", color: "#64748b", marginRight: "4px" }}>Also asked:</span>
+										{item.otherAppearances.map((o) => (
+											<RoughPencilPill
+												key={o.questionCode}
+												fill="rgba(147, 197, 253, 0.22)"
+												stroke="rgba(59, 130, 246, 0.68)"
+												isButton={false}
+											>
+												{o.session} ({o.qNum})
+											</RoughPencilPill>
+										))}
 									</div>
 								)}
 							</RoughPencilFrame>

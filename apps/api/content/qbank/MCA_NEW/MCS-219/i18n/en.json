@@ -1,0 +1,500 @@
+{
+  "MCA_MCS219_2021_DEC_SET1_Q1A": {
+    "question": "What is object oriented analysis and design ? Explain its advantages."
+  },
+  "MCA_MCS219_2021_DEC_SET1_Q1B": {
+    "question": "What is Association ? What are the different types of association ? Explain with the help of an example of each."
+  },
+  "MCA_MCS219_2021_DEC_SET1_Q1C": {
+    "question": "What is Object Model ? Explain the use of object model in “software system development” with the help of an example."
+  },
+  "MCA_MCS219_2021_DEC_SET1_Q1D": {
+    "question": "What is activity diagram ? Explain its purpose with the help of an example."
+  },
+  "MCA_MCS219_2021_DEC_SET1_Q2A": {
+    "question": "What is DFD ? Briefly explain the symbols used in DFD. Draw DFD upto level 1 for “Online Library System”. Make necessary assumptions."
+  },
+  "MCA_MCS219_2021_DEC_SET1_Q2B": {
+    "question": "Explain the concepts of abstraction and encapsulation with the help of an example for each."
+  },
+  "MCA_MCS219_2021_DEC_SET1_Q3A": {
+    "question": "What is use case diagram ? Draw use case diagram for ATM cash withdrawal process."
+  },
+  "MCA_MCS219_2021_DEC_SET1_Q3B": {
+    "question": "An online library system provides facility for online membership on payment of subscription fee. This system provides facility of access and downloading the books and research articles. Draw class diagram for this system. Make necessary assumptions."
+  },
+  "MCA_MCS219_2021_DEC_SET1_Q4A": {
+    "question": "Explain mapping of ternary associations to database tables with the help of an example."
+  },
+  "MCA_MCS219_2021_DEC_SET1_Q4B": {
+    "question": "Explain dynamic modeling with the help of an example and a suitable diagram."
+  },
+  "MCA_MCS219_2021_DEC_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS219_2021_DEC_SET1_Q5A": {
+    "question": "Object ID and its advantages"
+  },
+  "MCA_MCS219_2021_DEC_SET1_Q5B": {
+    "question": "Collaboration diagram"
+  },
+  "MCA_MCS219_2021_DEC_SET1_Q5C": {
+    "question": "Design optimization"
+  },
+  "MCA_MCS219_2021_DEC_SET1_Q5D": {
+    "question": "Features of a good object design"
+  },
+  "MCA_MCS219_2022_DEC_SET1_Q1A": {
+    "question": "An online banking facility allows customers to check their balances and perform online transactions for purchase of goods. A customer should have an account with the bank in order to use this facility. Draw a class diagram for this system. Make necessary assumptions."
+  },
+  "MCA_MCS219_2022_DEC_SET1_Q1B": {
+    "question": "What is an event ? Explain with the help of an example. Also define the term scenario in this context. What is a state ? How is it related to an event ? Why do you draw a state chart diagram ? Explain the symbols used in state chart diagram with the help of an example diagram."
+  },
+  "MCA_MCS219_2022_DEC_SET1_Q1C": {
+    "question": "Explain the factors that impact the choice of algorithm in the context of object design. What are the tasks of designer while performing design optimisation ? Explain each task with the help of an example."
+  },
+  "MCA_MCS219_2022_DEC_SET1_Q1D": {
+    "question": "How can you map object classes to tables ? Explain with the help of an example. Also explain how you map one-to-many association to tables, with the help of an example."
+  },
+  "MCA_MCS219_2022_DEC_SET1_Q2A": {
+    "question": "What are the objectives of use-case diagram ? Draw a use-case diagram for book issue and return system in a library. Make suitable assumptions. How are interaction diagram different for use case diagrams ?"
+  },
+  "MCA_MCS219_2022_DEC_SET1_Q2B": {
+    "question": "What is the purpose of drawing component diagram ? Explain the graphical components that are used to draw a component diagram. Draw and explain component diagram of ATM system. Make suitable assumptions."
+  },
+  "MCA_MCS219_2022_DEC_SET1_Q3A": {
+    "question": "Explain the symbols that are used to draw a DFD. Draw and explain 1st level DFD for online shopping system. List any six limitations of DFDs."
+  },
+  "MCA_MCS219_2022_DEC_SET1_Q3B": {
+    "question": "Explain how large system can be decomposed into sub-systems using horizontal or vertical partition with the help of an example."
+  },
+  "MCA_MCS219_2022_DEC_SET1_Q4A": {
+    "question": "A university has post-graduate and under-graduate students. The post-graduate students can be research scholars or master degree students. The research scholar’s can be scholarship holder and without any scholarship. The post-graduate and under-graduate students can be hostlers (who stay in hostel) or day scholar (who do not stay in hostels). Draw the generalisation hierarchy of the student class."
+  },
+  "MCA_MCS219_2022_DEC_SET1_Q4B": {
+    "question": "What are abstract classes ? How can they be related to concrete classes ? Explain with the help of an example."
+  },
+  "MCA_MCS219_2022_DEC_SET1_Q4C": {
+    "question": "Draw an activity diagram for making an online banking transaction. Make suitable assumptions."
+  },
+  "MCA_MCS219_2022_DEC_SET1_Q4D": {
+    "question": "What is the significance of a good design documentation ? What should be the contents of a good design document ?"
+  },
+  "MCA_MCS219_2022_DEC_SET1_Q5": {
+    "question": "Explain the following with the help of an example :"
+  },
+  "MCA_MCS219_2022_DEC_SET1_Q5A": {
+    "question": "Implementation .......... of .......... one-to-one unidirectional association"
+  },
+  "MCA_MCS219_2022_DEC_SET1_Q5B": {
+    "question": "Persistency of data, process and object"
+  },
+  "MCA_MCS219_2022_DEC_SET1_Q5C": {
+    "question": "Extended three schema architecture for object model"
+  },
+  "MCA_MCS219_2022_DEC_SET1_Q5D": {
+    "question": "Collaboration diagram"
+  },
+  "MCA_MCS219_2022_JUN_SET1_Q1A": {
+    "question": "What is object orientation ? Explain the principles of object orientation. Also list the advantages of object orientation."
+  },
+  "MCA_MCS219_2022_JUN_SET1_Q1B": {
+    "question": "What is generalization ? How is it different from specialization ? Explain with the help of an example and diagram."
+  },
+  "MCA_MCS219_2022_JUN_SET1_Q1C": {
+    "question": "What is UML ? Explain the advantages of using UML. Draw a use case diagram for book issue and return in a library system. Make necessary assumptions."
+  },
+  "MCA_MCS219_2022_JUN_SET1_Q1D": {
+    "question": "What is association ? Explain the advantages of two-way association over one-way association, with the help of an example."
+  },
+  "MCA_MCS219_2022_JUN_SET1_Q2A": {
+    "question": "What is a class diagram ? Draw a class diagram for ''Online Banking System''. Make necessary assumptions."
+  },
+  "MCA_MCS219_2022_JUN_SET1_Q2B": {
+    "question": "What is DFD ? List the symbols used in DFD. Draw up to level 1 DFD for an ''Online Banking System''. Make necessary assumptions."
+  },
+  "MCA_MCS219_2022_JUN_SET1_Q3A": {
+    "question": "What is a dynamic model ? Explain any two UML diagrams used in dynamic modelling."
+  },
+  "MCA_MCS219_2022_JUN_SET1_Q3B": {
+    "question": "Explain how classes of a system are mapped to database tables, with the help of a suitable example and diagram."
+  },
+  "MCA_MCS219_2022_JUN_SET1_Q4A": {
+    "question": "Explain the concept of inheritance and polymorphism in OOAD, with the help of examples."
+  },
+  "MCA_MCS219_2022_JUN_SET1_Q4B": {
+    "question": "What is aggregation ? Why is it called a special kind of association ? Explain with the help of an example."
+  },
+  "MCA_MCS219_2022_JUN_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS219_2022_JUN_SET1_Q5A": {
+    "question": "State Diagram"
+  },
+  "MCA_MCS219_2022_JUN_SET1_Q5B": {
+    "question": "Object Design"
+  },
+  "MCA_MCS219_2022_JUN_SET1_Q5C": {
+    "question": "Implementing Association"
+  },
+  "MCA_MCS219_2022_JUN_SET1_Q5D": {
+    "question": "Integrity Constraints"
+  },
+  "MCA_MCS219_2023_DEC_SET1_Q1A": {
+    "question": "“Object Oriented Analysis and Design is better than Structured Analysis and Design.” Explain in detail. Justify the above statement."
+  },
+  "MCA_MCS219_2023_DEC_SET1_Q1B": {
+    "question": "What is UML ? What are its advantages ? Draw class diagram for an ATM system."
+  },
+  "MCA_MCS219_2023_DEC_SET1_Q1C": {
+    "question": "What is inheritance ? Explain advantages of inheritance."
+  },
+  "MCA_MCS219_2023_DEC_SET1_Q1D": {
+    "question": "What is an association ? Explain use of link in representation of association with the help of a diagram."
+  },
+  "MCA_MCS219_2023_DEC_SET1_Q1E": {
+    "question": "What is design documentation ? Briefly explain the features of a good design documentation."
+  },
+  "MCA_MCS219_2023_DEC_SET1_Q1F": {
+    "question": "What is a functional model ? Which diagram is used in functional modeling ? Explain in brief."
+  },
+  "MCA_MCS219_2023_DEC_SET1_Q2A": {
+    "question": "What is State Transition Diagram ? Draw State Transition Diagram for an ATM machine/system."
+  },
+  "MCA_MCS219_2023_DEC_SET1_Q2B": {
+    "question": "What is Generalization ? How is it different from Specialization ? Explain with an example using suitable UML diagrams."
+  },
+  "MCA_MCS219_2023_DEC_SET1_Q3A": {
+    "question": "What is a constraint ? Explain how constraints are shown in a class diagram."
+  },
+  "MCA_MCS219_2023_DEC_SET1_Q3B": {
+    "question": "What is serialization ? Explain its use."
+  },
+  "MCA_MCS219_2023_DEC_SET1_Q3C": {
+    "question": "Explain the difference between unidirectional and bidirectional association. Describe how bidirectional association is implemented."
+  },
+  "MCA_MCS219_2023_DEC_SET1_Q4A": {
+    "question": "What is a component diagram ? What are its advantages ? Draw component diagram for ATM system."
+  },
+  "MCA_MCS219_2023_DEC_SET1_Q4B": {
+    "question": "What is Aggregation ? Explain the use of aggregation in object oriented system design with the help of an example."
+  },
+  "MCA_MCS219_2023_DEC_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS219_2023_DEC_SET1_Q5A": {
+    "question": "Abstract class"
+  },
+  "MCA_MCS219_2023_DEC_SET1_Q5B": {
+    "question": "Use case Diagram"
+  },
+  "MCA_MCS219_2023_DEC_SET1_Q5C": {
+    "question": "Sequence Diagram"
+  },
+  "MCA_MCS219_2023_DEC_SET1_Q5D": {
+    "question": "Object Class and Database Tables"
+  },
+  "MCA_MCS219_2023_JUN_SET1_Q1A": {
+    "question": "An online admission system of a University provides facility to its prospective learner to apply for various UG and PG courses. During the application process applicants need to provide their basic details such as name, date of birth, mobile number, email-id and address. Also they need to upload their certificates for which system provides proper instructions and interfaces. Subsequent upon processing the applications received, university displays the list of selected candidates and also send them email regarding their selection. Applicants pay the fee online and their id cards are generated. Draw the following diagrams for this system. (You can make necessary assumptions, if required) :\n(i) Use case diagram [5]\n(ii) Class diagram [5]\n(iii) Sequence diagram [5]\n(iv) State diagram [5]"
+  },
+  "MCA_MCS219_2023_JUN_SET1_Q1B": {
+    "question": "What is DFD ? Draw upto level 1 DFD for the system described in Q1(a) above."
+  },
+  "MCA_MCS219_2023_JUN_SET1_Q1C": {
+    "question": "What is generalization ? Explain how generalization is different from aggregation with the help of class diagram for „Computer System‟."
+  },
+  "MCA_MCS219_2023_JUN_SET1_Q2A": {
+    "question": "Explain the concepts of links and association with the help of example. Also, discuss how associations are implemented."
+  },
+  "MCA_MCS219_2023_JUN_SET1_Q2B": {
+    "question": "What is activity diagram ? Draw activity diagram for online shopping of mobile charger."
+  },
+  "MCA_MCS219_2023_JUN_SET1_Q3A": {
+    "question": "What is deployment diagram ? What are components of deployment diagram ? Draw deployment diagram for “Online Admission System of a University”."
+  },
+  "MCA_MCS219_2023_JUN_SET1_Q3B": {
+    "question": "What is object diagram ? Draw and explain object diagram for Saving Accounts in a Bank."
+  },
+  "MCA_MCS219_2023_JUN_SET1_Q4A": {
+    "question": "What is concurrency control ? Explain need of concurrency control in a system with the help of an example."
+  },
+  "MCA_MCS219_2023_JUN_SET1_Q4B": {
+    "question": "Explain need of inheritance adjustment in designing of a system with the help of an example."
+  },
+  "MCA_MCS219_2023_JUN_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS219_2023_JUN_SET1_Q5A": {
+    "question": "Use of object ID"
+  },
+  "MCA_MCS219_2023_JUN_SET1_Q5B": {
+    "question": "Design Documentation"
+  },
+  "MCA_MCS219_2023_JUN_SET1_Q5C": {
+    "question": "Meta Data and Keys"
+  },
+  "MCA_MCS219_2023_JUN_SET1_Q5D": {
+    "question": "Basic philosophy of object orientation MCS–219 4,990"
+  },
+  "MCA_MCS219_2024_DEC_SET1_Q1A": {
+    "question": "Explain basic principles used in OOAD. How do these principles add flexibility, maintainability and extensibility to the software ?"
+  },
+  "MCA_MCS219_2024_DEC_SET1_Q1B": {
+    "question": "Categorize the following into class, objects, generalization, aggregation/association, inheritance and explain briefly about your choices :\n(i) Book\n(ii) Book-Author\n(iii) Printer\n(iv) Student–MCA student\n(v) Computer–Monitor"
+  },
+  "MCA_MCS219_2024_DEC_SET1_Q1C": {
+    "question": "What is state diagram ? Write components of a state diagram. Draw state diagram for Online Examination System."
+  },
+  "MCA_MCS219_2024_DEC_SET1_Q1D": {
+    "question": "What is association ? What are different types of association ? Explain with the help of examples using UML diagrams."
+  },
+  "MCA_MCS219_2024_DEC_SET1_Q2A": {
+    "question": "Draw DFDs upto level 2 for Online Examination System. Make necessary assumptions."
+  },
+  "MCA_MCS219_2024_DEC_SET1_Q2B": {
+    "question": "Draw class diagrams for Online Examination System. Make necessary assumptions."
+  },
+  "MCA_MCS219_2024_DEC_SET1_Q3A": {
+    "question": "What is use-case diagram ? Write the objectives of use-case diagram. Describe elements of use-case diagram with the help of an example."
+  },
+  "MCA_MCS219_2024_DEC_SET1_Q3B": {
+    "question": "What is system design ? Explain the primary tasks performed during the system design phase."
+  },
+  "MCA_MCS219_2024_DEC_SET1_Q4A": {
+    "question": "What is concurrency ? Explain with an example. Also, explain the need of concurrency management."
+  },
+  "MCA_MCS219_2024_DEC_SET1_Q4B": {
+    "question": "What is design optimization ? Explain its need."
+  },
+  "MCA_MCS219_2024_DEC_SET1_Q4C": {
+    "question": "What is serialization ? Where is it used, and why ?"
+  },
+  "MCA_MCS219_2024_DEC_SET1_Q4D": {
+    "question": "Explain how the object classes are mapped to database tables."
+  },
+  "MCA_MCS219_2024_DEC_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS219_2024_DEC_SET1_Q5A": {
+    "question": "Cohesion and coupling"
+  },
+  "MCA_MCS219_2024_DEC_SET1_Q5B": {
+    "question": "Dynamic Model"
+  },
+  "MCA_MCS219_2024_DEC_SET1_Q5C": {
+    "question": "Synchronous and asynchronous data flow in DFDs"
+  },
+  "MCA_MCS219_2024_DEC_SET1_Q5D": {
+    "question": "Immutable Association"
+  },
+  "MCA_MCS219_2024_JUN_SET1_Q1A": {
+    "question": "What is object oriented modeling ? List advantages of object oriented modeling. Explain various stages in object oriented modeling."
+  },
+  "MCA_MCS219_2024_JUN_SET1_Q1B": {
+    "question": "What is a time-critical system ? Explain, how objects communicate in time-critical system. Also, explain the need of synchronization in time-critical system."
+  },
+  "MCA_MCS219_2024_JUN_SET1_Q1C": {
+    "question": "What is persistent object ? How is it different from transient object ?"
+  },
+  "MCA_MCS219_2024_JUN_SET1_Q1D": {
+    "question": "What are derived attributes ? Discuss the role that they play in design-optimization ?"
+  },
+  "MCA_MCS219_2024_JUN_SET1_Q1E": {
+    "question": "What is association ? Explain one-to-one association with the help of a class diagram. Also, explain how it is implemented."
+  },
+  "MCA_MCS219_2024_JUN_SET1_Q2A": {
+    "question": "What is collaboration diagram ? Explain, how methods are created from collaboration diagram with the help of an example."
+  },
+  "MCA_MCS219_2024_JUN_SET1_Q2B": {
+    "question": "What is design-optimization ? Explain the tasks to be performed for design-optimization."
+  },
+  "MCA_MCS219_2024_JUN_SET1_Q3A": {
+    "question": "Define abstraction. Explain, how abstraction results in modularity. Also, explain the need of inheritance adjustments in the design process."
+  },
+  "MCA_MCS219_2024_JUN_SET1_Q3B": {
+    "question": "What is DFD ? Explain the advantages of using DFD. Draw 0-level and 1-level DFD’s for online examination system. Make necessary assumptions."
+  },
+  "MCA_MCS219_2024_JUN_SET1_Q4A": {
+    "question": "What is dynamic model ? Explain the use of dynamic model with the help of suitable diagrams."
+  },
+  "MCA_MCS219_2024_JUN_SET1_Q4B": {
+    "question": "What is use case diagram ? Explain various components of use case diagram. Draw a use case diagram for online examination system. Make necessary assumptions."
+  },
+  "MCA_MCS219_2024_JUN_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS219_2024_JUN_SET1_Q5A": {
+    "question": "Aggregation"
+  },
+  "MCA_MCS219_2024_JUN_SET1_Q5B": {
+    "question": "Integrity constraints"
+  },
+  "MCA_MCS219_2024_JUN_SET1_Q5C": {
+    "question": "Implementation of controls"
+  },
+  "MCA_MCS219_2024_JUN_SET1_Q5D": {
+    "question": "Object model"
+  },
+  "MCA_MCS219_2025_DEC_SET1_Q1": {
+    "question": "Design suitably an Hospital Management System which consists of several subsystems providing a variety of functions. Hospital Reception subsystem supports some of the job duties of the hospital receptionist. Receptionist .......... schedules .......... patient’s appointments and admission to the hospital, collects information from patient upon arrival or by phone. For inpatients (patients who stay-in), gets a bed allotted. Receptionist may also get and process patient’s payments, record them and provide receipts. She is also responsible to file insurance claims and generate medical reports. Make necessary assumptions and perform the following tasks for the description given above."
+  },
+  "MCA_MCS219_2025_DEC_SET1_Q1A": {
+    "question": "Design and draw use case diagrams."
+  },
+  "MCA_MCS219_2025_DEC_SET1_Q1B": {
+    "question": "Provide description for at least two use cases."
+  },
+  "MCA_MCS219_2025_DEC_SET1_Q1C": {
+    "question": "Draw the class diagram of the system."
+  },
+  "MCA_MCS219_2025_DEC_SET1_Q1D": {
+    "question": "Draw the sequence diagram of system."
+  },
+  "MCA_MCS219_2025_DEC_SET1_Q1E": {
+    "question": "Draw the state diagram for appointment process."
+  },
+  "MCA_MCS219_2025_DEC_SET1_Q1F": {
+    "question": "What is abstract class ? Explain why abstract classes are created."
+  },
+  "MCA_MCS219_2025_DEC_SET1_Q1G": {
+    "question": "What are boundary conditions ? How are they dealt while designing the system."
+  },
+  "MCA_MCS219_2025_DEC_SET1_Q2A": {
+    "question": "What are the different types of communication between objects ? Explain with examples."
+  },
+  "MCA_MCS219_2025_DEC_SET1_Q2B": {
+    "question": "What are the features of synchronization in UML ? Explain with an example."
+  },
+  "MCA_MCS219_2025_DEC_SET1_Q2C": {
+    "question": "Explain the purpose of state chart diagram. Give an example."
+  },
+  "MCA_MCS219_2025_DEC_SET1_Q3A": {
+    "question": "Draw the component diagram for the online banking system."
+  },
+  "MCA_MCS219_2025_DEC_SET1_Q3B": {
+    "question": "Draw the deployment diagram for the ATM system."
+  },
+  "MCA_MCS219_2025_DEC_SET1_Q3C": {
+    "question": "What are the advantages of sequence diagram ? Explain with an example."
+  },
+  "MCA_MCS219_2025_DEC_SET1_Q4A": {
+    "question": "Explain generalization-specialization relationship with an example."
+  },
+  "MCA_MCS219_2025_DEC_SET1_Q4B": {
+    "question": "Describe the dynamic model with an example."
+  },
+  "MCA_MCS219_2025_DEC_SET1_Q4C": {
+    "question": "What do you understand by a DFD (Data Flow Diagram) ? Explain the use of DFDs with an example."
+  },
+  "MCA_MCS219_2025_DEC_SET1_Q5A": {
+    "question": "Differentiate between Coupling and Cohesion."
+  },
+  "MCA_MCS219_2025_DEC_SET1_Q5B": {
+    "question": "What is object ID ? What are the advantages of using it ?"
+  },
+  "MCA_MCS219_2025_DEC_SET1_Q5C": {
+    "question": "Explain two-way associations in design model."
+  },
+  "MCA_MCS219_2025_DEC_SET1_Q5D": {
+    "question": "Differentiate between Aggregation and Composition. Also, give an example for each."
+  },
+  "MCA_MCS219_2025_JUN_SET1_Q1A": {
+    "question": "What is OOAD ? Briefly explain the advantages of OOAD."
+  },
+  "MCA_MCS219_2025_JUN_SET1_Q1B": {
+    "question": "What is abstraction in OOAD ? Explain why abstraction is used. Illustrate with the help of an example."
+  },
+  "MCA_MCS219_2025_JUN_SET1_Q1C": {
+    "question": "What is UML ? Draw hierarchy of UML-diagrams."
+  },
+  "MCA_MCS219_2025_JUN_SET1_Q1D": {
+    "question": "What is inheritance ? Explain the basic rules (semantic rules) for inheritance."
+  },
+  "MCA_MCS219_2025_JUN_SET1_Q1E": {
+    "question": "What is one-to-one association ?\n\nExplain with an example. Also, explain how one-to-one associations are implemented."
+  },
+  "MCA_MCS219_2025_JUN_SET1_Q2A": {
+    "question": "What is object modeling ? What is the output of object modeling ? Explain how an object diagram is created with the help of an example."
+  },
+  "MCA_MCS219_2025_JUN_SET1_Q2B": {
+    "question": "What is a use-case diagram ? Where can we use use-case diagrams ? Explain include dependency in use-case with the help of an example."
+  },
+  "MCA_MCS219_2025_JUN_SET1_Q3A": {
+    "question": "Explain an event, state and transition in context of state diagram with the help of an example."
+  },
+  "MCA_MCS219_2025_JUN_SET1_Q3B": {
+    "question": "What is the basic purpose of drawing a component diagram ? Draw component diagram for online Banking System and explain .......... it. Make .......... necessary assumptions."
+  },
+  "MCA_MCS219_2025_JUN_SET1_Q4A": {
+    "question": "What is DFD ? Draw DFDs upto 2nd level for Online Banking System. Also, briefly explain the meaning of balancing a DFD."
+  },
+  "MCA_MCS219_2025_JUN_SET1_Q4B": {
+    "question": "What is the need of a design documentation ? What are different types of it ? Also, explain features of a good design document."
+  },
+  "MCA_MCS219_2025_JUN_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS219_2025_JUN_SET1_Q5A": {
+    "question": "Collaboration diagram"
+  },
+  "MCA_MCS219_2025_JUN_SET1_Q5B": {
+    "question": "Data Persistence"
+  },
+  "MCA_MCS219_2025_JUN_SET1_Q5C": {
+    "question": "Mapping object classes to tables"
+  },
+  "MCA_MCS219_2025_JUN_SET1_Q5D": {
+    "question": "Class Diagram"
+  },
+  "MCA_MCS219_2026_JUN_SET1_Q1A": {
+    "question": "An ATM system is a system having many subsystems. The customer is asked to go through an authorization or login module for successful login. Once authorization is done, the customer proceeds to the transaction module. The transaction could be of different types such as withdrawal, check balance, print receipts, etc. The bank also gets involved depending on the nature of transaction. The system administrator is responsible for the system maintenance and shut down. Make necessary assumptions and perform the following for this system :\n(i) Draw use case diagrams. [5]\n(ii) Give description for at least two use cases.\n(iii) Draw the class diagram. [5]\n(iv) Draw the sequence diagram. [5]\n(v) Draw the state diagram. [5]"
+  },
+  "MCA_MCS219_2026_JUN_SET1_Q1B": {
+    "question": "What are basic building blocks of UML ? Explain."
+  },
+  "MCA_MCS219_2026_JUN_SET1_Q1C": {
+    "question": "What do you mean by constraints ? What are different types of constraints ? Explain."
+  },
+  "MCA_MCS219_2026_JUN_SET1_Q2A": {
+    "question": "What is an interaction diagram ? What are it objectives ? Discuss two types of interaction diagrams."
+  },
+  "MCA_MCS219_2026_JUN_SET1_Q2B": {
+    "question": "Draw an activity diagram for email processing system."
+  },
+  "MCA_MCS219_2026_JUN_SET1_Q2C": {
+    "question": "What is an Event ? Discuss the types of events with an example."
+  },
+  "MCA_MCS219_2026_JUN_SET1_Q3A": {
+    "question": "Define signals. How are signals modelled and how are exceptions handled ?"
+  },
+  "MCA_MCS219_2026_JUN_SET1_Q3B": {
+    "question": "What is DFD ? Explain the features of DFD. Draw DFDs upto 2nd level for online banking system."
+  },
+  "MCA_MCS219_2026_JUN_SET1_Q3C": {
+    "question": "What is object design ? What steps are involved in object design ?"
+  },
+  "MCA_MCS219_2026_JUN_SET1_Q4A": {
+    "question": "Design an object model for sales order system."
+  },
+  "MCA_MCS219_2026_JUN_SET1_Q4B": {
+    "question": "Describe the dynamic model with an example."
+  },
+  "MCA_MCS219_2026_JUN_SET1_Q4C": {
+    "question": "Draw the state diagram for mobile banking system."
+  },
+  "MCA_MCS219_2026_JUN_SET1_Q5": {
+    "question": "Write short note on the following :"
+  },
+  "MCA_MCS219_2026_JUN_SET1_Q5A": {
+    "question": "Advantages of OOAD"
+  },
+  "MCA_MCS219_2026_JUN_SET1_Q5B": {
+    "question": "Implementation of Association"
+  },
+  "MCA_MCS219_2026_JUN_SET1_Q5C": {
+    "question": "Sequence Diagram"
+  },
+  "MCA_MCS219_2026_JUN_SET1_Q5D": {
+    "question": "Design Documentation"
+  }
+}

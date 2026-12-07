@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { useTranslation } from "react-i18next";
 import { Link, useNavigate } from "react-router-dom";
 import { useProgram } from "../../core/program-context.js";
 import { studyDataService, type SubjectItem } from "../../core/study-data.service.js";
@@ -29,6 +30,7 @@ function groupSubjectsBySemester(subjects: SubjectItem[]): Array<[number, Subjec
 }
 
 export function HomePage() {
+	const { t } = useTranslation();
 	const navigate = useNavigate();
 	const { programs, selectedProgramId, setSelectedProgramId } = useProgram();
 	const [search, setSearch] = useState("");
@@ -153,21 +155,21 @@ export function HomePage() {
 												to={`/pdf-viewer?src=${encodeURIComponent(prog.programGuidePath)}&title=${encodeURIComponent(`${prog.code} Programme Guide`)}`}
 												className="gp-program-guide-row"
 											>
-												Programme Guide
+												{t("home.programmeGuide")}
 											</Link>
 										)}
 									</div>
 
 									<div className="gp-program-item__meta">
 										<span className="gp-program-item__stats">
-											{prog.totalSemesters} Semesters • {progSubjects.length} Subjects
+											{t("home.semestersCount", { count: prog.totalSemesters })} • {t("home.subjectsCount", { count: progSubjects.length })}
 										</span>
 										<button
 											type="button"
 											className="gp-program-open-btn"
 											onClick={() => handleSelectProgram(prog.id)}
 										>
-											<span>Open</span>
+											<span>{t("home.open")}</span>
 											<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
 												<path d="M9 18l6-6-6-6" />
 											</svg>

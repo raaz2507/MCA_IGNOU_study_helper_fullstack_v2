@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 3,
+  "programCode": "MCA_NEW",
+  "subjectCode": "MCSL-217",
+  "paperDefaults": {
+    "programTitle": "MASTER OF COMPUTER APPLICATIONS (MCA-NEW)",
+    "subjectLine": "Software Engineering Lab",
+    "time": "2 hour",
+    "maxMarks": 50,
+    "note": "1. There are two questions in this paper. Answer both the questions. Each question carries 20 marks 10 marks are for viva-voce."
+  },
+  "papers": [
+    {
+      "id": "mcsl217_2023_jun_set1",
+      "year": 2023,
+      "session": "June, 2023",
+      "items": [
+        {
+          "qNum": "1",
+          "questionCode": "MCA_MCSL217_2023_JUN_SET1_Q1"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCSL217_2023_JUN_SET1_Q2"
+        }
+      ],
+      "note": "1. There are two questions in this paper. Answer both the questions. Each question carries 20 marks 10 marks are for viva-voce."
+    },
+    {
+      "id": "mcsl217_2023_jun_set2",
+      "year": 2023,
+      "session": "June, 2023",
+      "items": [
+        {
+          "qNum": "1",
+          "questionCode": "MCA_MCSL217_2023_JUN_SET2_Q1"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCSL217_2023_JUN_SET2_Q2"
+        }
+      ],
+      "note": "1. There are two questions in this paper. Answer both the questions. Each question carries 20 marks 10 marks are for viva-voce."
+    },
+    {
+      "id": "mcsl217_2023_jun_set3",
+      "year": 2023,
+      "session": "June, 2023",
+      "items": [
+        {
+          "qNum": "1",
+          "questionCode": "MCA_MCSL217_2023_JUN_SET3_Q1"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCSL217_2023_JUN_SET3_Q2"
+        }
+      ],
+      "note": "1. There are two questions in this paper. Answer both the questions. Each question carries 20 marks. 10 marks are for viva-voce."
+    },
+    {
+      "id": "mcsl217_2023_jun_set4",
+      "year": 2023,
+      "session": "June, 2023",
+      "items": [
+        {
+          "qNum": "1",
+          "questionCode": "MCA_MCSL217_2023_JUN_SET4_Q1"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCSL217_2023_JUN_SET4_Q2"
+        }
+      ],
+      "note": "1. There are two questions in this paper. Answer both the questions. Each \nquestion carries 20 marks. 10 marks are for viva-voce."
+    }
+  ],
+  "questions": {
+    "MCA_MCSL217_2023_JUN_SET1_Q1": {
+      "nature": "CODING",
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCSL217_2023_JUN_SET1_Q2": {
+      "nature": "DIAGRAM",
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCSL217_2023_JUN_SET2_Q1": {
+      "nature": "CODING",
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCSL217_2023_JUN_SET2_Q2": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCSL217_2023_JUN_SET3_Q1": {
+      "nature": "CODING",
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCSL217_2023_JUN_SET3_Q2": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCSL217_2023_JUN_SET4_Q1": {
+      "nature": "CODING",
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCSL217_2023_JUN_SET4_Q2": {
+      "marks": 20,
+      "marksLabel": "20"
+    }
+  }
+}

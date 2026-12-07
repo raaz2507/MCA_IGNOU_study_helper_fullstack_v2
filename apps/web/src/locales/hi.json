@@ -1,0 +1,42 @@
+{
+  "brand": {
+    "tagline": "आपका MCA अध्ययन साथी"
+  },
+  "nav": {
+    "home": "होम",
+    "resources": "संसाधन",
+    "progress": "मेरी प्रगति",
+    "backup": "बैकअप और रीस्टोर",
+    "about": "परिचय",
+    "mobileProgress": "प्रगति",
+    "mobileBackup": "बैकअप",
+    "login": "लॉगिन",
+    "logout": "लॉगआउट"
+  },
+  "home": {
+    "open": "खोलें",
+    "programmeGuide": "प्रोग्राम गाइड",
+    "semestersCount": "{{count}} सेमेस्टर",
+    "subjectsCount": "{{count}} विषय"
+  },
+  "resources": {
+    "studyResources": "अध्ययन संसाधन",
+    "semester": "सेमेस्टर",
+    "type": "प्रकार",
+    "all": "सभी",
+    "theory": "थ्योरी",
+    "practical": "प्रैक्टिकल",
+    "project": "प्रोजेक्ट",
+    "semLabel": "सेम {{num}}"
+  },
+  "card": {
+    "questionPapers": "{{count}} प्रश्न पत्र",
+    "videoLectures": "वीडियो लेक्चर",
+    "videosCount": "{{count}} वीडियो",
+    "studyMaterial": "अध्ययन सामग्री",
+    "blocksUnits": "{{blocks}} ब्लॉक • {{units}} यूनिट",
+    "pdf": "PDF",
+    "html": "HTML",
+    "qbank": "प्रश्न बैंक"
+  }
+}

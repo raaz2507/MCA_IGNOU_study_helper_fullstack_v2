@@ -1,0 +1,26 @@
+{
+  "MCA_MCSL228_2023_JUN_SET1_Q1": {
+    "question": "Write a python program to implement Breadth First Search Algorithm."
+  },
+  "MCA_MCSL228_2023_JUN_SET1_Q2": {
+    "question": "Write a Python program to implement K-nearest Neighbor algorithm for data classification, choose dataset of your own choice."
+  },
+  "MCA_MCSL228_2023_JUN_SET2_Q1": {
+    "question": "Write a Python program to implement depth first search algorithm."
+  },
+  "MCA_MCSL228_2023_JUN_SET2_Q2": {
+    "question": "Write a Python program to implement linear regression on a data set of your choice."
+  },
+  "MCA_MCSL228_2023_JUN_SET3_Q1": {
+    "question": "Write a python program to implement A* Algorithm."
+  },
+  "MCA_MCSL228_2023_JUN_SET3_Q2": {
+    "question": "Write a Python program to implement Logistic Regression for data classification, choose dataset of your own choice."
+  },
+  "MCA_MCSL228_2023_JUN_SET4_Q1": {
+    "question": "Write a python program to implement Alph-Beta Pruning Algorithm."
+  },
+  "MCA_MCSL228_2023_JUN_SET4_Q2": {
+    "question": "Write a Python program to implement Naive Bayes Algorithm for data classification, choose data set of your own choice."
+  }
+}

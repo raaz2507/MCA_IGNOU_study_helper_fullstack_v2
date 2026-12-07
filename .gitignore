@@ -11,6 +11,11 @@ www/
 .env.local
 .env.*.local
 
+#android secrets
+*.jks
+keystore.properties
+
+
 # Database & Local Storage
 *.db
 *.db-shm

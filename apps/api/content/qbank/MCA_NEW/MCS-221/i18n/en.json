@@ -1,0 +1,482 @@
+{
+  "MCA_MCS221_2021_DEC_SET1_Q1A": {
+    "question": "Define a Data Warehouse. List and explain the four characteristics of a Data Warehouse."
+  },
+  "MCA_MCS221_2021_DEC_SET1_Q1B": {
+    "question": "Explain the following OLAP architectures and draw their architectural diagram :\n(i) Multidimensional Online Analytical Processing (MOLAP)\n(ii) Hybrid Online Analytical Processing (HOLAP)"
+  },
+  "MCA_MCS221_2021_DEC_SET1_Q1C": {
+    "question": "Define ''data cleaning'' which is a data preprocessing technique. In this context, explain the concept of Noisy data cleaning along with some suitable examples."
+  },
+  "MCA_MCS221_2021_DEC_SET1_Q1D": {
+    "question": "What is a Decision Tree ? How is it useful in classification ? With the help of an example, explain the process of construction of a decision tree and its representation."
+  },
+  "MCA_MCS221_2021_DEC_SET1_Q2A": {
+    "question": "What is Text Mining ? Where is it used ? Explain any two text mining techniques with the help of a suitable example for each."
+  },
+  "MCA_MCS221_2021_DEC_SET1_Q2B": {
+    "question": "In the context of mining multimedia data on the web, explain the following terms :\n(i) Page Rank\n(ii) Hits\n(iii) Page Layout Analysis\n(iv) Vision Page Segmentation"
+  },
+  "MCA_MCS221_2021_DEC_SET1_Q3A": {
+    "question": "Define a Data Lake. Explain the step-by-step process of creating a data lake."
+  },
+  "MCA_MCS221_2021_DEC_SET1_Q3B": {
+    "question": "With the help of an example, explain the star schema dimensional model."
+  },
+  "MCA_MCS221_2021_DEC_SET1_Q4A": {
+    "question": "What is Metadata ? What are its contents ? Justify how metadata can be an important component in Data Warehousing ? Also mention its types."
+  },
+  "MCA_MCS221_2021_DEC_SET1_Q4B": {
+    "question": "Explain the three components of ETL. Also mention how to improve the ETL performance."
+  },
+  "MCA_MCS221_2021_DEC_SET1_Q5": {
+    "question": "Write short notes on any four of the following :"
+  },
+  "MCA_MCS221_2021_DEC_SET1_Q5A": {
+    "question": "Data Marts"
+  },
+  "MCA_MCS221_2021_DEC_SET1_Q5B": {
+    "question": "Association Rule Generation"
+  },
+  "MCA_MCS221_2021_DEC_SET1_Q5C": {
+    "question": "Apriori Algorithm"
+  },
+  "MCA_MCS221_2021_DEC_SET1_Q5D": {
+    "question": "Clustering and its Methods"
+  },
+  "MCA_MCS221_2021_DEC_SET1_Q5E": {
+    "question": "Bayes' Theorem"
+  },
+  "MCA_MCS221_2022_DEC_SET1_Q1A": {
+    "question": "Define Dimensional Modelling. With reference to this, define the terms Facts, Fact Table, Dimensions and Dimensional Table. Give an example use-case and derive fact table and dimension tables."
+  },
+  "MCA_MCS221_2022_DEC_SET1_Q1B": {
+    "question": "With the help of a Data Warehouse Architecture diagram, explain the following components and their significance :\n(i) ETL\n(ii) Metadata\n(iii) Data Warehouse Access Tools\n(iv) Data Warehouse Reporting Layer"
+  },
+  "MCA_MCS221_2022_DEC_SET1_Q1C": {
+    "question": "Define a Decision Tree. With the help of an example, explain the construction and representation of decision tree. Also, mention its strengths and weaknesses."
+  },
+  "MCA_MCS221_2022_DEC_SET1_Q1D": {
+    "question": "Discuss the following categories of Data Mining Issues :\n(i) Mining Methodology and User Iteration Issues\n(ii) Performance-based Issues\n(iii) Diverse Data Types Issues"
+  },
+  "MCA_MCS221_2022_DEC_SET1_Q2A": {
+    "question": "Define Data Cleaning. Explain the ways and means of handling the Missing Values and Noisy Data while data preprocessing."
+  },
+  "MCA_MCS221_2022_DEC_SET1_Q2B": {
+    "question": "Write and explain the K-means algorithm for clustering. How does it work ?"
+  },
+  "MCA_MCS221_2022_DEC_SET1_Q3A": {
+    "question": "Why does dimensionality reduction of text need to be done ? Explain Tokenization process and Vector from text approach, with the help of a suitable example for each."
+  },
+  "MCA_MCS221_2022_DEC_SET1_Q3B": {
+    "question": "Enumerate the best practices for Data Warehouse Architecture."
+  },
+  "MCA_MCS221_2022_DEC_SET1_Q3C": {
+    "question": "Describe the following types of data marts :\n(i) Dependent data marts\n(ii) Independent data marts"
+  },
+  "MCA_MCS221_2022_DEC_SET1_Q4A": {
+    "question": "With the help of an example use-case, explain the Snowflake schema. List its advantages and disadvantages."
+  },
+  "MCA_MCS221_2022_DEC_SET1_Q4B": {
+    "question": "Define Web Mining. What kind of tasks can be performed using it ? Discuss its features and also a few applications."
+  },
+  "MCA_MCS221_2022_DEC_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS221_2022_DEC_SET1_Q5A": {
+    "question": "Data Transformation (with reference to data preprocessing)"
+  },
+  "MCA_MCS221_2022_DEC_SET1_Q5B": {
+    "question": "Cloud Data Warehousing"
+  },
+  "MCA_MCS221_2022_DEC_SET1_Q5C": {
+    "question": "Data Lake and its Architecture"
+  },
+  "MCA_MCS221_2022_DEC_SET1_Q5D": {
+    "question": "Data Warehouse Automation"
+  },
+  "MCA_MCS221_2022_JUN_SET1_Q1A": {
+    "question": "What is Association Rule Mining ? With reference to this, explain the concepts given below : \n(i) Support Count (ii) Frequent Item set\n(iii) Association Rule\n(iv) Rule Evaluation metrics"
+  },
+  "MCA_MCS221_2022_JUN_SET1_Q1B": {
+    "question": "Define classification. With the help of an example for each, explain the following classification models :\n(i) Descriptive modeling\n(ii) Predictive modeling"
+  },
+  "MCA_MCS221_2022_JUN_SET1_Q1C": {
+    "question": "Describe the snowflake schema multidimensional modeling technique. Give an example and illustrate it. List its pros and cons."
+  },
+  "MCA_MCS221_2022_JUN_SET1_Q1D": {
+    "question": "What is complex data modeling ? Where is this used ? Explain “Anchor” complex data model."
+  },
+  "MCA_MCS221_2022_JUN_SET1_Q2A": {
+    "question": "List and describe all the four types of OLAP operations."
+  },
+  "MCA_MCS221_2022_JUN_SET1_Q2B": {
+    "question": "Define text mining. Mention any three applications of it. What are the various techniques used to analyze the web-usage patterns ?"
+  },
+  "MCA_MCS221_2022_JUN_SET1_Q3A": {
+    "question": "Define a data warehouse. List and explain all the 3 types of data warehouses."
+  },
+  "MCA_MCS221_2022_JUN_SET1_Q3B": {
+    "question": "What is data transformation ? List and explain all the data transformation steps."
+  },
+  "MCA_MCS221_2022_JUN_SET1_Q4A": {
+    "question": "What is data mining ? List out the key differences between data warehousing and data mining. Mention any four applications of data mining."
+  },
+  "MCA_MCS221_2022_JUN_SET1_Q4B": {
+    "question": "What is ETL ? Why do you need ETL in data warehouses ? Also, explain how ETL works in Data Warehousing ?"
+  },
+  "MCA_MCS221_2022_JUN_SET1_Q5": {
+    "question": "Write short notes on any four of the following :"
+  },
+  "MCA_MCS221_2022_JUN_SET1_Q5A": {
+    "question": "OLTP"
+  },
+  "MCA_MCS221_2022_JUN_SET1_Q5B": {
+    "question": "Data Marts"
+  },
+  "MCA_MCS221_2022_JUN_SET1_Q5C": {
+    "question": "Web structure mining"
+  },
+  "MCA_MCS221_2022_JUN_SET1_Q5D": {
+    "question": "Cloud Data Warehousing"
+  },
+  "MCA_MCS221_2022_JUN_SET1_Q5E": {
+    "question": "Data Granularity"
+  },
+  "MCA_MCS221_2023_DEC_SET1_Q1A": {
+    "question": "With the help of a diagram, describe the Conceptual Architecture of Hadoop Data Warehouse."
+  },
+  "MCA_MCS221_2023_DEC_SET1_Q1B": {
+    "question": "Draw and explain star schema diagram and snow-flake schema diagram for the dimensions (Products, Customers, Time, Locations) and fact (Sales-Items) for the measures namely Quantity-sold and Amount-sold for a manufacturing company data warehouse dimensional modeling."
+  },
+  "MCA_MCS221_2023_DEC_SET1_Q1C": {
+    "question": "Define Noisy data while doing data pre-processing. Delete the noise with Binning smoothing techniques for the following details using partition in Bins (Equal-frequency) : 4, 2, 6, 10, 8, 16, 12, 24, 22, 14, 26 stored price details (in dollars)."
+  },
+  "MCA_MCS221_2023_DEC_SET1_Q1D": {
+    "question": "Define Clustering in Data Mining. Write and explain k-means clustering algorithm. List its advantages and disadvantages."
+  },
+  "MCA_MCS221_2023_DEC_SET1_Q2A": {
+    "question": "What is Web-Mining ? List various web-mining tasks. Also, discuss the following types of web-mining :\n(i) Web content mining\n(ii) Web usage mining"
+  },
+  "MCA_MCS221_2023_DEC_SET1_Q2B": {
+    "question": "With the help of an example, explain rule-based classification."
+  },
+  "MCA_MCS221_2023_DEC_SET1_Q2C": {
+    "question": "What are the various steps involved in building a classification model ? Explain with the help of an example."
+  },
+  "MCA_MCS221_2023_DEC_SET1_Q3A": {
+    "question": "With the help of an example, explain Market Basket Analysis."
+  },
+  "MCA_MCS221_2023_DEC_SET1_Q3B": {
+    "question": "Write and explain Apriori algorithm used to identify the most frequently occurring elements and meaningful associations in any dataset."
+  },
+  "MCA_MCS221_2023_DEC_SET1_Q3C": {
+    "question": "List and discuss any two popular data mining tools."
+  },
+  "MCA_MCS221_2023_DEC_SET1_Q4A": {
+    "question": "Discuss ETL and its need. Explain in detail, all the steps involved in ETL with the help of a suitable diagram."
+  },
+  "MCA_MCS221_2023_DEC_SET1_Q4B": {
+    "question": "List and explain any three key challenges of Data Warehouse."
+  },
+  "MCA_MCS221_2023_DEC_SET1_Q4C": {
+    "question": "With reference to Alex Gorelik, explain the following additional data lake stages :\n(i) Data Puddle\n(ii) Data Pond\n(iii) Data Lake\n(iv) Data Ocean"
+  },
+  "MCA_MCS221_2023_DEC_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS221_2023_DEC_SET1_Q5A": {
+    "question": "Aggregate fact table and derived dimensional tables"
+  },
+  "MCA_MCS221_2023_DEC_SET1_Q5B": {
+    "question": "Data swamp"
+  },
+  "MCA_MCS221_2023_DEC_SET1_Q5C": {
+    "question": "Data Preprocessing stages"
+  },
+  "MCA_MCS221_2023_DEC_SET1_Q5D": {
+    "question": "Agglomerative approach of Hierarchical method"
+  },
+  "MCA_MCS221_2023_JUN_SET1_Q1A": {
+    "question": "Discuss the following data preprocessing stages briefly :\n(i) Data Cleaning\n(ii) Data Integration\n(iii) Data Reduction\n(iv) Data Transformation"
+  },
+  "MCA_MCS221_2023_JUN_SET1_Q1B": {
+    "question": "Define Aggregate fact tables and derived dimension tables. What are their significance ? Give an example. Also mention their advantages and disadvantages."
+  },
+  "MCA_MCS221_2023_JUN_SET1_Q1C": {
+    "question": "Enumerate the key challenges in data warehouse design."
+  },
+  "MCA_MCS221_2023_JUN_SET1_Q1D": {
+    "question": "Differentiate between a data lake and a data warehouse."
+  },
+  "MCA_MCS221_2023_JUN_SET1_Q1E": {
+    "question": "Write and explain the Apriori algorithm to identify the most frequently occurring elements and meaningful associations in a dataset."
+  },
+  "MCA_MCS221_2023_JUN_SET1_Q2A": {
+    "question": "What is Cluster Analysis ? How is this used in Data Mining ? Give an example. Also mention few applications of cluster analysis in data mining."
+  },
+  "MCA_MCS221_2023_JUN_SET1_Q2B": {
+    "question": "List and discuss various types of Web-mining."
+  },
+  "MCA_MCS221_2023_JUN_SET1_Q3A": {
+    "question": "Explain the following techniques for Dimensionality Reduction : \n\n(i) Feature Selection \n\n(ii) Feature Extraction"
+  },
+  "MCA_MCS221_2023_JUN_SET1_Q3B": {
+    "question": "Discuss the layered implementation of ETL in a Data Warehouse."
+  },
+  "MCA_MCS221_2023_JUN_SET1_Q4A": {
+    "question": "Define OLAP. Differentiate between Multicube and Hypercube. Mention the applications of OLAP reporting system."
+  },
+  "MCA_MCS221_2023_JUN_SET1_Q4B": {
+    "question": "List and explain the following types of Data Warehouses :\n(i) Enterprise Data Warehouse (EDW)\n(ii) Operational Data Store"
+  },
+  "MCA_MCS221_2023_JUN_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS221_2023_JUN_SET1_Q5A": {
+    "question": "ELT vs. ETL"
+  },
+  "MCA_MCS221_2023_JUN_SET1_Q5B": {
+    "question": "Data Marts"
+  },
+  "MCA_MCS221_2023_JUN_SET1_Q5C": {
+    "question": "Applictions of Data Mining"
+  },
+  "MCA_MCS221_2023_JUN_SET1_Q5D": {
+    "question": "OLAP data cube operations"
+  },
+  "MCA_MCS221_2024_DEC_SET1_Q1A": {
+    "question": "Draw snowflake schema diagram for hotel occupancy, where there are four dimensions namely hotel details, room\n\ndetails, time and customer with two measures namely occupied rooms and vacant rooms. Also, explain the snowflake schema diagram. Assumptions can be made wherever necessary."
+  },
+  "MCA_MCS221_2024_DEC_SET1_Q1B": {
+    "question": "What is ETL in Data Warehousing ? Why do you need ETL ? Describe the layered implementation of ETL in a data warehouse."
+  },
+  "MCA_MCS221_2024_DEC_SET1_Q1C": {
+    "question": "What is Noisy Data ? How binning method solves the problem of noisy data ? Illustrate with an example."
+  },
+  "MCA_MCS221_2024_DEC_SET1_Q1D": {
+    "question": "Write and explain K-nearest neighbour’s algorithm. Write its advantages and disadvantages."
+  },
+  "MCA_MCS221_2024_DEC_SET1_Q2A": {
+    "question": "What is text mining ? With reference to text mining, explain the following techniques : \n(i) Information Extraction \n(ii) Text Summarization \n(iii) Text Categorization \n(iv) Text Clustering \nAlso, mention any four applications of text mining."
+  },
+  "MCA_MCS221_2024_DEC_SET1_Q2B": {
+    "question": "Explain the following clustering methods briefly : \n(i) Partitioning method \n(ii) Density-based method"
+  },
+  "MCA_MCS221_2024_DEC_SET1_Q3A": {
+    "question": "With reference to data warehousing, explain the following terms : \n(i) Metadata and Data warehousing (ii) Data Granularity\n(iii) Operational data store\n(iv) Data Mart"
+  },
+  "MCA_MCS221_2024_DEC_SET1_Q3B": {
+    "question": "Briefly explain the single-tier and three-tier data warehouse architectures with the help of a suitable diagram for each."
+  },
+  "MCA_MCS221_2024_DEC_SET1_Q4A": {
+    "question": "What is Data Mining ? Briefly explain the following data mining techniques with the help of an example for each :\n(i) Association Rule Mining\n(ii) Outlier Detection\n(iii) Regression Analysis"
+  },
+  "MCA_MCS221_2024_DEC_SET1_Q4B": {
+    "question": "Write and explain Apriori algorithm to identify the most frequently occurring elements and meaningful associations in a dataset."
+  },
+  "MCA_MCS221_2024_DEC_SET1_Q5": {
+    "question": "Write short notes on any four of the following :"
+  },
+  "MCA_MCS221_2024_DEC_SET1_Q5A": {
+    "question": "Mining multilevel association rules"
+  },
+  "MCA_MCS221_2024_DEC_SET1_Q5B": {
+    "question": "Data reduction (with reference to data pre-processing)"
+  },
+  "MCA_MCS221_2024_DEC_SET1_Q5C": {
+    "question": "Mining multimedia data on the web"
+  },
+  "MCA_MCS221_2024_DEC_SET1_Q5D": {
+    "question": "K-Medoids algorithm of clustering"
+  },
+  "MCA_MCS221_2024_DEC_SET1_Q5E": {
+    "question": "Rule-based classification"
+  },
+  "MCA_MCS221_2024_JUN_SET1_Q1A": {
+    "question": "With the help of a diagram, explain the real-time data warehouse architecture. Also, discuss its trade-off."
+  },
+  "MCA_MCS221_2024_JUN_SET1_Q1B": {
+    "question": "Describe fact constallation scheme. How is it different from snow-flake scheme ? With the help of an example explain fact constallation schema. Mention its advantages and limitations."
+  },
+  "MCA_MCS221_2024_JUN_SET1_Q1C": {
+    "question": "Write and explain K-NN classification algorithm in Data-Mining. Discuss its advantages and disadvantages."
+  },
+  "MCA_MCS221_2024_JUN_SET1_Q1D": {
+    "question": "Discuss vector space modeling for representing text documents. With reference to this modeling, explain TF-IDF and Inverse Document Frequency (IDF)."
+  },
+  "MCA_MCS221_2024_JUN_SET1_Q2A": {
+    "question": "Discuss various factors to be considered to improve the performance of ETL."
+  },
+  "MCA_MCS221_2024_JUN_SET1_Q2B": {
+    "question": "Define a Data Mart. How is it different from a centralized data warehouse ? Discuss the structure of Data Mart with the help of an example."
+  },
+  "MCA_MCS221_2024_JUN_SET1_Q2C": {
+    "question": "Discuss the following OLAP data cube operations : \n(i) Roll-up \n(ii) Drill-down."
+  },
+  "MCA_MCS221_2024_JUN_SET1_Q3A": {
+    "question": "Discuss the following Data Integration issues : \n(i) Schema Integration and object modeling \n(ii) Redundancy (iii) Detection and Resolution of Data Value Conflicts."
+  },
+  "MCA_MCS221_2024_JUN_SET1_Q3B": {
+    "question": "Write and explain Decision Tree Classifier algorithm with the help of an example."
+  },
+  "MCA_MCS221_2024_JUN_SET1_Q4A": {
+    "question": "Discuss Linear Discriminant Analysis (LDA) and Principal Component Analysis (PDA) feature extraction techniques."
+  },
+  "MCA_MCS221_2024_JUN_SET1_Q4B": {
+    "question": "Explain Association Rule Mining (ARM). Also, explain the two phases involved in ARM process with the help of an example."
+  },
+  "MCA_MCS221_2024_JUN_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS221_2024_JUN_SET1_Q5A": {
+    "question": "ELT and its need"
+  },
+  "MCA_MCS221_2024_JUN_SET1_Q5B": {
+    "question": "Metadata and Data Warehousing"
+  },
+  "MCA_MCS221_2024_JUN_SET1_Q5C": {
+    "question": "Rule based classification"
+  },
+  "MCA_MCS221_2024_JUN_SET1_Q5D": {
+    "question": "Naive-payes Classifier"
+  },
+  "MCA_MCS221_2025_DEC_SET1_Q1A": {
+    "question": "With the help of a block diagram, explain Extract, Transform and Loading (ETL) process of a Data Warehouse. Also, discuss how it is different from ELT process."
+  },
+  "MCA_MCS221_2025_DEC_SET1_Q1B": {
+    "question": "With the help of an example, explain the Binning method for solving the problem of Noisy data."
+  },
+  "MCA_MCS221_2025_DEC_SET1_Q1C": {
+    "question": "Discuss the following text transformation technique that help text sentences into numeric vectors : \"Bag-of-Words (BoW)\"\n\nAlso give an example. Mention the drawbacks of using BoW."
+  },
+  "MCA_MCS221_2025_DEC_SET1_Q1D": {
+    "question": "Write and explain the K-Nearest Neighbour’s Algorithm. Also mention its advantages and disadvantages."
+  },
+  "MCA_MCS221_2025_DEC_SET1_Q2A": {
+    "question": "What is clustering technique in Data Mining ? Give an example. Explain the following clustering methods briefly :\n\n(i) Density-based method\n(ii) Constraint-based method"
+  },
+  "MCA_MCS221_2025_DEC_SET1_Q2B": {
+    "question": "Explain briefly the following text preprocessing stages used in typical NLP system :\n\n(i) Segmentation (ii) Tokenization\n(iii) Removal of stop words\n(iv) Stemming"
+  },
+  "MCA_MCS221_2025_DEC_SET1_Q3A": {
+    "question": "Explain snowflake and fact constellation schemas of dimensional modeling in a Data Warehouse with the help of an example for each."
+  },
+  "MCA_MCS221_2025_DEC_SET1_Q3B": {
+    "question": "Describe briefly the following types of OLAP architectures along with a block diagram for each :\n(i) ROLAP architecture\n(ii) MOLAP architecture"
+  },
+  "MCA_MCS221_2025_DEC_SET1_Q4A": {
+    "question": "Explain Real-Time Data Warehouse (RTDW) architecture along with a block diagram. Give examples where these type of data warehouses are useful."
+  },
+  "MCA_MCS221_2025_DEC_SET1_Q4B": {
+    "question": "What are Data Marts ? How are they different from a Data Warehouse ? Discuss the design of the Data Marts."
+  },
+  "MCA_MCS221_2025_DEC_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS221_2025_DEC_SET1_Q5A": {
+    "question": "Data Lake"
+  },
+  "MCA_MCS221_2025_DEC_SET1_Q5B": {
+    "question": "Star Schema"
+  },
+  "MCA_MCS221_2025_DEC_SET1_Q5C": {
+    "question": "Market Basket Analysis"
+  },
+  "MCA_MCS221_2025_DEC_SET1_Q5D": {
+    "question": "Cloud Data Warehouse"
+  },
+  "MCA_MCS221_2025_JUN_SET1_Q1A": {
+    "question": "“Resampling method is a common approach that can be used for model selection in supervised learning.” With reference to resampling method, explain the following approaches :\n(i) K-fold cross validation\n(ii) Leave-one-out method\n(iii) Random split\n(iv) Time-based split"
+  },
+  "MCA_MCS221_2025_JUN_SET1_Q1B": {
+    "question": "What is frequent pattern mining ? Briefly explain the following classifications of frequent pattern mining along with an example for each : \n(i) Based on the levels of abstraction involved in the rule-set.\n(ii) Based on the types of values handled in the rule.\n(iii) Based on the kinds of rules to be mined."
+  },
+  "MCA_MCS221_2025_JUN_SET1_Q1C": {
+    "question": "What is Online Analytical Processing (OLAP) ? Explain briefly the following OLAP data cube operations with the help of an example for each : \n(i) Roll-up \n(ii) Drill-down \n(iii) Slice and Dice"
+  },
+  "MCA_MCS221_2025_JUN_SET1_Q1D": {
+    "question": "What is a star-schema dimensional modeling ? What are its characteristics ? Draw a star schema for four dimensions–Time, Item, Branch, Location with 2 measures namely 'Units-sold' and 'Amount-sold' and 'sales' is the Fact Table. Also, explain the star-schema diagram. Assumptions can be made wherever necessary."
+  },
+  "MCA_MCS221_2025_JUN_SET1_Q2A": {
+    "question": "With the help of a suitable diagram for each, explain Top-down Approach (proposed by Bill Inmon) and Bottom-up Approach (proposed by Kimball) of Data Warehouse design."
+  },
+  "MCA_MCS221_2025_JUN_SET1_Q2B": {
+    "question": "What are Datamarts ? How are they different from a Data Warehouse ? Write and explain all the steps involved in a datamart design."
+  },
+  "MCA_MCS221_2025_JUN_SET1_Q3A": {
+    "question": "Write and explain DBSCAN algorithm a density based method in clustering. Also, mention any two advantages and disadvantages."
+  },
+  "MCA_MCS221_2025_JUN_SET1_Q3B": {
+    "question": "What are outliers in data mining ? How are they handled ? Explain briefly any two outlier detection techniques."
+  },
+  "MCA_MCS221_2025_JUN_SET1_Q4A": {
+    "question": "What is a data lake ? Draw a diagram and explain all the four layers in data lake architecture."
+  },
+  "MCA_MCS221_2025_JUN_SET1_Q4B": {
+    "question": "With reference to HADOOP architecture, explain the following : \n(i) Name Node \n(ii) Data Nodes \n(iii) File System Namespace \n(iv) Data Replication"
+  },
+  "MCA_MCS221_2025_JUN_SET1_Q5": {
+    "question": "Write short notes on any four of the following :"
+  },
+  "MCA_MCS221_2025_JUN_SET1_Q5A": {
+    "question": "Data Warehouse key challenges"
+  },
+  "MCA_MCS221_2025_JUN_SET1_Q5B": {
+    "question": "Cloud Data Warehousing"
+  },
+  "MCA_MCS221_2025_JUN_SET1_Q5C": {
+    "question": "ELT and its benefits"
+  },
+  "MCA_MCS221_2025_JUN_SET1_Q5D": {
+    "question": "Data Mining Life Cycle"
+  },
+  "MCA_MCS221_2025_JUN_SET1_Q5E": {
+    "question": "Data Integration issues in Data Preprocessing"
+  },
+  "MCA_MCS221_2026_JUN_SET1_Q1A": {
+    "question": "With the help of a block diagram, explain the three-tier data warehouse\n\narchitecture. Also mention the best practices for designing the data warehouse architecture."
+  },
+  "MCA_MCS221_2026_JUN_SET1_Q1B": {
+    "question": "What are Aggregate Tables in dimensional modelling ? What is the need for building aggregate fact tables and derived dimension tables ? Explain with an example for each."
+  },
+  "MCA_MCS221_2026_JUN_SET1_Q1C": {
+    "question": "What is data-cleaning process ? How are the following treated during the data cleaning process :\n(i) Missing values\n(ii) Noisy data"
+  },
+  "MCA_MCS221_2026_JUN_SET1_Q1D": {
+    "question": "Write and explain Naive-Bayesian classification. Also, list the advantages and disadvantages of Naive Bayes classifier."
+  },
+  "MCA_MCS221_2026_JUN_SET1_Q2A": {
+    "question": "Write and explain Rule-based classification with the help of an example."
+  },
+  "MCA_MCS221_2026_JUN_SET1_Q2B": {
+    "question": "What are Receiver Operating Curves (ROC) ? How are ROC’s constructed/ plotted ? Explain various regions of an ROC graph. Distinguish between a perfect classifier, reasonable classifier and a poor classifier by looking into the ROC graphs."
+  },
+  "MCA_MCS221_2026_JUN_SET1_Q3A": {
+    "question": "Write and explain k-mediods or PAM (Partitioning Around Mediods) algorithm of partitioning method of clustering."
+  },
+  "MCA_MCS221_2026_JUN_SET1_Q3B": {
+    "question": "What is web-mining ? List its essential features. What kind of tasks can be performed using web-mining ? Also mention its types."
+  },
+  "MCA_MCS221_2026_JUN_SET1_Q4A": {
+    "question": "List and explain the applications of the following :\n(i) Data warehousing\n(ii) Data mining"
+  },
+  "MCA_MCS221_2026_JUN_SET1_Q4B": {
+    "question": "Discuss the following latest trends in data warehousing :\n(i) Data Lakes\n(ii) Data Swamp\n(iii) Cloud Data Warehouses"
+  },
+  "MCA_MCS221_2026_JUN_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS221_2026_JUN_SET1_Q5A": {
+    "question": "Data Warehouse Automation"
+  },
+  "MCA_MCS221_2026_JUN_SET1_Q5B": {
+    "question": "Multidimensional Operations (Roll-up, Drill-down Slice and Dice, Pivot)"
+  },
+  "MCA_MCS221_2026_JUN_SET1_Q5C": {
+    "question": "Decision tree approach"
+  },
+  "MCA_MCS221_2026_JUN_SET1_Q5D": {
+    "question": "DBSCAN cluster method"
+  }
+}

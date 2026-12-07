@@ -15,6 +15,10 @@ const app = createApp();
 
 before(async () => {
 	await initializeDatabase();
+	await db.delete(materialVariants);
+	await db.delete(studyMaterials);
+	await db.delete(subjects);
+	await db.delete(programs);
 	const progId = `prog-${Date.now()}`;
 	const subjId = `subj-${Date.now()}`;
 	const matId = `mat-${Date.now()}`;

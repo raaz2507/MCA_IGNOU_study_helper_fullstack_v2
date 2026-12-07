@@ -1,0 +1,75 @@
+{
+  "symbol_pua_map": {
+    "\u201e": "‘",
+    "\u201f": "’",
+    "\uf022": "∀",
+    "\uf024": "∃",
+    "\uf028": "(",
+    "\uf029": ")",
+    "\uf02b": "+",
+    "\uf02d": "-",
+    "\uf03c": "<",
+    "\uf03d": "=",
+    "\uf03e": ">",
+    "\uf051": "Θ",
+    "\uf053": "Σ",
+    "\uf057": "Ω",
+    "\uf066": "φ",
+    "\uf06a": "φ",
+    "\uf071": "θ",
+    "\uf07e": "~",
+    "\uf0a3": "≤",
+    "\uf0a7": "▪",
+    "\uf0ab": "↔",
+    "\uf0ae": "→",
+    "\uf0b3": "≥",
+    "\uf0b4": "×",
+    "\uf0b7": "•",
+    "\uf0b9": "≠",
+    "\uf0ba": "≡",
+    "\uf0c5": "⊕",
+    "\uf0c6": "φ",
+    "\uf0c7": "∩",
+    "\uf0c8": "∪",
+    "\uf0cc": "⊂",
+    "\uf0cd": "⊆",
+    "\uf0ce": "∈",
+    "\uf0cf": "∉",
+    "\uf0d6": "√",
+    "\uf0d9": "∧",
+    "\uf0da": "∨",
+    "\uf0db": "⇔",
+    "\uf0de": "⇒",
+    "\uf0e5": "∑"
+  },
+  "header_noise_patterns": [
+    "No\\.?\\s+of\\s+Printed\\s+Pages\\s*:.*",
+    "P\\.?\\s*T\\.?\\s*O\\.?",
+    "(?:\\[\\s*\\d+\\s*\\]\\s*)?(?:[A-Z]{1,4}\\s*[–-]\\s*\\d+\\s*/\\s*)?[A-Z]{2,5}\\s*[–-]\\s*\\d{2,4}(?:\\s+(?:\\[\\s*\\d+\\s*\\]|\\d+))?(?:\\s+P\\.?\\s*T\\.?\\s*O\\.?)?",
+    "\\[\\s*\\d+\\s*\\]",
+    "×\\s*×\\s*×.*",
+    "Question\\s*:|Questions\\s*:"
+  ],
+  "instruction_prefixes": [
+    "You may use",
+    "Write approximately",
+    "Note :"
+  ],
+  "fill_blank_min_spaces": 4,
+  "diagram_filter": {
+    "min_bytes": 900,
+    "min_width": 20,
+    "min_height": 15,
+    "min_attr_px": 12
+  },
+  "header_defaults": {
+    "time": "3 Hours",
+    "max_marks": 100,
+    "note": "Answer all questions.",
+    "program_keywords": [
+      "MASTER OF COMPUTER",
+      "BACHELOR OF COMPUTER",
+      "POST GRADUATE"
+    ]
+  }
+}

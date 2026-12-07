@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 3,
+  "programCode": "MCA_NEW",
+  "subjectCode": "MCSL-228",
+  "paperDefaults": {
+    "programTitle": "MASTER OF COMPUTER APPLICATION (MCA)",
+    "subjectLine": "MCSL-228 (Set-3) AI and Machine Learning Lab",
+    "time": "3 Hours",
+    "maxMarks": 100,
+    "note": "This question paper consists of a single question. The maximum marks in 40 and 10 marks is of viva-voce. Attempt both the parts of following question. Each part is of 20 marks."
+  },
+  "papers": [
+    {
+      "id": "mcsl228_2023_jun",
+      "year": 2023,
+      "session": "June, 2023",
+      "items": [
+        {
+          "qNum": "1",
+          "questionCode": "MCA_MCSL228_2023_JUN_SET1_Q1"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCSL228_2023_JUN_SET1_Q2"
+        }
+      ],
+      "note": "This question paper consists of a single question. The maximum marks in 40 and 10 marks is of viva-voce. Attempt both the parts of following question. Each part is of 20 marks."
+    },
+    {
+      "id": "mcsl228_2023_jun_set1",
+      "year": 2023,
+      "session": "June, 2023",
+      "items": [
+        {
+          "qNum": "1",
+          "questionCode": "MCA_MCSL228_2023_JUN_SET1_Q1"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCSL228_2023_JUN_SET1_Q2"
+        }
+      ],
+      "note": "This question paper consists of a single question. The maximum marks is 40 and 10 marks is of viva-voce."
+    },
+    {
+      "id": "mcsl228_2023_jun_set2",
+      "year": 2023,
+      "session": "June, 2023",
+      "items": [
+        {
+          "qNum": "1",
+          "questionCode": "MCA_MCSL228_2023_JUN_SET2_Q1"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCSL228_2023_JUN_SET2_Q2"
+        }
+      ],
+      "note": "This question paper consists of a single question. The maximum marks in 40 and 10 marks is of viva-voce. Attempt both the parts of following question. Each part is of 20 marks."
+    },
+    {
+      "id": "mcsl228_2023_jun_set3",
+      "year": 2023,
+      "session": "June, 2023",
+      "items": [
+        {
+          "qNum": "1",
+          "questionCode": "MCA_MCSL228_2023_JUN_SET3_Q1"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCSL228_2023_JUN_SET3_Q2"
+        }
+      ],
+      "note": "This question paper consists of a single question. The maximum marks in 40 and 10 marks is of viva-voce. Attempt both the parts of following question. Each part is of 20 marks."
+    },
+    {
+      "id": "mcsl228_2023_jun_set4",
+      "year": 2023,
+      "session": "June, 2023",
+      "items": [
+        {
+          "qNum": "1",
+          "questionCode": "MCA_MCSL228_2023_JUN_SET4_Q1"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCSL228_2023_JUN_SET4_Q2"
+        }
+      ],
+      "note": "This question paper consists of a single question. The maximum marks in 40 and 10 marks is of viva-voce. Attempt both the parts of following question. Each part is of 20 marks."
+    }
+  ],
+  "questions": {
+    "MCA_MCSL228_2023_JUN_SET1_Q1": {
+      "nature": "CODING",
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCSL228_2023_JUN_SET1_Q2": {
+      "nature": "CODING",
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCSL228_2023_JUN_SET2_Q1": {
+      "nature": "CODING",
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCSL228_2023_JUN_SET2_Q2": {
+      "nature": "CODING",
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCSL228_2023_JUN_SET3_Q1": {
+      "nature": "CODING",
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCSL228_2023_JUN_SET3_Q2": {
+      "nature": "CODING",
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCSL228_2023_JUN_SET4_Q1": {
+      "nature": "CODING",
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCSL228_2023_JUN_SET4_Q2": {
+      "nature": "CODING",
+      "marks": 20,
+      "marksLabel": "20"
+    }
+  }
+}

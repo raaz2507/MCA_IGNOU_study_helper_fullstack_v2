@@ -21,7 +21,8 @@ export function createApp() {
 	const app = express();
 
 	app.use(helmet());
-	app.use(cors({ origin: env.corsOrigin, credentials: true }));
+	const allowedOrigins = env.corsOrigin.split(",").map((s) => s.trim()).filter(Boolean);
+	app.use(cors({ origin: allowedOrigins, credentials: true }));
 	app.use(cookieParser());
 	app.use(express.json({ limit: "2mb" }));
 	app.use("/api", rateLimit({ windowMs: 60_000, limit: 300 }));

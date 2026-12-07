@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { HandwrittenSheet } from "@gyanpath/handwriting-engine";
 import { fetchConceptAnswer, type AnswerSection } from "./qbank.api.js";
 import type { QBankVariant, ReadingStyle } from "./qbank.types.js";
+import { RoughCircleBackButton } from "./RoughSketch.js";
 
 interface AnswerSheetModalProps {
 	subjectCode: string;
@@ -58,17 +59,11 @@ export function NotebookAnswerView({
 			<div className="gp-answersheet-modal" onClick={(e) => e.stopPropagation()}>
 				<div className="gp-answersheet-topbar">
 					<div className="gp-row" style={{ gap: "10px", alignItems: "center" }}>
-						<button
-							type="button"
-							className="gp-circle-back-btn"
+						<RoughCircleBackButton
 							onClick={onClose}
-							aria-label="Close Answer Sheet"
+							ariaLabel="Close Answer Sheet"
 							title="Close (Esc)"
-						>
-							<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-								<path d="M15 18l-6-6 6-6" />
-							</svg>
-						</button>
+						/>
 						<div>
 							<strong style={{ fontSize: "14px" }}>
 								{variant.session} · Q-{qNumLabel}

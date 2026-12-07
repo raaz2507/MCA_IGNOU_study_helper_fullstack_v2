@@ -1,0 +1,1131 @@
+{
+  "DIAG_001": {
+    "kind": "graph",
+    "directed": false,
+    "weighted": false,
+    "nodes": [
+      {
+        "id": "a",
+        "x": 50,
+        "y": 12
+      },
+      {
+        "id": "b",
+        "x": 22,
+        "y": 35
+      },
+      {
+        "id": "f",
+        "x": 78,
+        "y": 35
+      },
+      {
+        "id": "c",
+        "x": 22,
+        "y": 65
+      },
+      {
+        "id": "e",
+        "x": 78,
+        "y": 65
+      },
+      {
+        "id": "d",
+        "x": 50,
+        "y": 88
+      }
+    ],
+    "edges": [
+      {
+        "from": "a",
+        "to": "b"
+      },
+      {
+        "from": "a",
+        "to": "c"
+      },
+      {
+        "from": "a",
+        "to": "e"
+      },
+      {
+        "from": "a",
+        "to": "f"
+      },
+      {
+        "from": "b",
+        "to": "c"
+      },
+      {
+        "from": "c",
+        "to": "d"
+      },
+      {
+        "from": "c",
+        "to": "e"
+      },
+      {
+        "from": "d",
+        "to": "e"
+      },
+      {
+        "from": "e",
+        "to": "f"
+      }
+    ]
+  },
+  "DIAG_002": {
+    "kind": "circuit",
+    "gates": [
+      {
+        "id": "g1",
+        "type": "AND",
+        "inputs": [
+          "a",
+          "b"
+        ],
+        "output": "t1"
+      },
+      {
+        "id": "g2",
+        "type": "NOT",
+        "inputs": [
+          "t1"
+        ],
+        "output": "t2"
+      },
+      {
+        "id": "g3",
+        "type": "NOT",
+        "inputs": [
+          "c"
+        ],
+        "output": "t3"
+      },
+      {
+        "id": "g4",
+        "type": "AND",
+        "inputs": [
+          "t2",
+          "t3"
+        ],
+        "output": "o"
+      }
+    ]
+  },
+  "DIAG_003": {
+    "kind": "graph",
+    "directed": true,
+    "weighted": false,
+    "nodes": [
+      {
+        "id": "q0",
+        "label": "q₀",
+        "x": 28,
+        "y": 22,
+        "initial": true
+      },
+      {
+        "id": "q1",
+        "label": "q₁",
+        "x": 72,
+        "y": 22
+      },
+      {
+        "id": "q3",
+        "label": "q₃",
+        "x": 28,
+        "y": 72
+      },
+      {
+        "id": "q4",
+        "label": "q₄",
+        "x": 72,
+        "y": 72,
+        "accepting": true
+      }
+    ],
+    "edges": [
+      {
+        "from": "q0",
+        "to": "q1",
+        "label": "b"
+      },
+      {
+        "from": "q0",
+        "to": "q3",
+        "label": "a"
+      },
+      {
+        "from": "q1",
+        "to": "q3",
+        "label": "a"
+      },
+      {
+        "from": "q1",
+        "to": "q4",
+        "label": "b"
+      },
+      {
+        "from": "q3",
+        "to": "q4"
+      },
+      {
+        "from": "q3",
+        "to": "q3",
+        "label": "a, b"
+      },
+      {
+        "from": "q4",
+        "to": "q4",
+        "label": "a, b"
+      }
+    ]
+  },
+  "DIAG_004": {
+    "kind": "graph",
+    "title": "Graph for spanning tree",
+    "directed": false,
+    "weighted": false,
+    "nodes": [
+      {
+        "id": "A",
+        "x": 10.0,
+        "y": 20.0,
+        "label": "A"
+      },
+      {
+        "id": "E",
+        "x": 10.0,
+        "y": 80.0,
+        "label": "E"
+      },
+      {
+        "id": "B",
+        "x": 50.0,
+        "y": 50.0,
+        "label": "B"
+      },
+      {
+        "id": "D",
+        "x": 90.0,
+        "y": 20.0,
+        "label": "D"
+      },
+      {
+        "id": "C",
+        "x": 90.0,
+        "y": 80.0,
+        "label": "C"
+      }
+    ],
+    "edges": [
+      {
+        "from": "A",
+        "to": "E"
+      },
+      {
+        "from": "A",
+        "to": "B"
+      },
+      {
+        "from": "E",
+        "to": "B"
+      },
+      {
+        "from": "B",
+        "to": "D"
+      },
+      {
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "from": "D",
+        "to": "C"
+      }
+    ]
+  },
+  "DIAG_005": {
+    "kind": "graph",
+    "title": "G₁",
+    "directed": false,
+    "weighted": false,
+    "nodes": [
+      {
+        "id": "a",
+        "x": 25,
+        "y": 20,
+        "label": "a"
+      },
+      {
+        "id": "b",
+        "x": 75,
+        "y": 20,
+        "label": "b"
+      },
+      {
+        "id": "c",
+        "x": 75,
+        "y": 80,
+        "label": "c"
+      },
+      {
+        "id": "d",
+        "x": 25,
+        "y": 80,
+        "label": "d"
+      }
+    ],
+    "edges": [
+      {
+        "from": "a",
+        "to": "b"
+      },
+      {
+        "from": "b",
+        "to": "c"
+      },
+      {
+        "from": "c",
+        "to": "d"
+      },
+      {
+        "from": "d",
+        "to": "a"
+      },
+      {
+        "from": "a",
+        "to": "c"
+      },
+      {
+        "from": "b",
+        "to": "d"
+      }
+    ]
+  },
+  "DIAG_006": {
+    "kind": "graph",
+    "directed": false,
+    "weighted": false,
+    "nodes": [
+      {
+        "id": "a",
+        "x": 30.0,
+        "y": 80.0,
+        "label": "a"
+      },
+      {
+        "id": "b",
+        "x": 40.0,
+        "y": 90.0,
+        "label": "b"
+      },
+      {
+        "id": "c",
+        "x": 55.0,
+        "y": 90.0,
+        "label": "c"
+      },
+      {
+        "id": "d",
+        "x": 62.0,
+        "y": 80.0,
+        "label": "d"
+      },
+      {
+        "id": "e",
+        "x": 46.0,
+        "y": 65.0,
+        "label": "e"
+      }
+    ],
+    "edges": [
+      {
+        "from": "a",
+        "to": "b"
+      },
+      {
+        "from": "b",
+        "to": "c"
+      },
+      {
+        "from": "c",
+        "to": "d"
+      },
+      {
+        "from": "d",
+        "to": "e"
+      },
+      {
+        "from": "e",
+        "to": "a"
+      }
+    ]
+  },
+  "DIAG_007": {
+    "kind": "graph",
+    "directed": false,
+    "weighted": false,
+    "nodes": [
+      {
+        "id": "a",
+        "x": 30.0,
+        "y": 25.0
+      },
+      {
+        "id": "b",
+        "x": 30.0,
+        "y": 40.0
+      },
+      {
+        "id": "c",
+        "x": 50.0,
+        "y": 50.0
+      },
+      {
+        "id": "d",
+        "x": 65.0,
+        "y": 40.0
+      },
+      {
+        "id": "e",
+        "x": 65.0,
+        "y": 25.0
+      },
+      {
+        "id": "f",
+        "x": 50.0,
+        "y": 15.0
+      }
+    ],
+    "edges": [
+      {
+        "from": "f",
+        "to": "a"
+      },
+      {
+        "from": "f",
+        "to": "e"
+      },
+      {
+        "from": "a",
+        "to": "b"
+      },
+      {
+        "from": "b",
+        "to": "c"
+      },
+      {
+        "from": "a",
+        "to": "c"
+      },
+      {
+        "from": "a",
+        "to": "e"
+      },
+      {
+        "from": "c",
+        "to": "e"
+      },
+      {
+        "from": "c",
+        "to": "d"
+      },
+      {
+        "from": "d",
+        "to": "e"
+      }
+    ]
+  },
+  "DIAG_008": {
+    "kind": "graph",
+    "title": "G₂",
+    "directed": false,
+    "weighted": false,
+    "nodes": [
+      {
+        "id": "t",
+        "x": 50,
+        "y": 15,
+        "label": "t"
+      },
+      {
+        "id": "w",
+        "x": 50,
+        "y": 58,
+        "label": "w"
+      },
+      {
+        "id": "u",
+        "x": 18,
+        "y": 85,
+        "label": "u"
+      },
+      {
+        "id": "v",
+        "x": 82,
+        "y": 85,
+        "label": "v"
+      }
+    ],
+    "edges": [
+      {
+        "from": "t",
+        "to": "w"
+      },
+      {
+        "from": "t",
+        "to": "u"
+      },
+      {
+        "from": "t",
+        "to": "v"
+      },
+      {
+        "from": "w",
+        "to": "u"
+      },
+      {
+        "from": "w",
+        "to": "v"
+      },
+      {
+        "from": "u",
+        "to": "v"
+      }
+    ]
+  },
+  "DIAG_009": {
+    "kind": "graph",
+    "directed": true,
+    "weighted": true,
+    "nodes": [
+      {
+        "id": "1",
+        "x": 20.0,
+        "y": 20.0,
+        "label": "1"
+      },
+      {
+        "id": "2",
+        "x": 80.0,
+        "y": 20.0,
+        "label": "2"
+      },
+      {
+        "id": "3",
+        "x": 30.0,
+        "y": 80.0,
+        "label": "3"
+      },
+      {
+        "id": "4",
+        "x": 80.0,
+        "y": 80.0,
+        "label": "4"
+      }
+    ],
+    "edges": [
+      {
+        "from": "1",
+        "to": "2",
+        "weight": "9",
+        "curve": -22
+      },
+      {
+        "from": "2",
+        "to": "1",
+        "weight": "6",
+        "curve": -22
+      },
+      {
+        "from": "1",
+        "to": "3",
+        "weight": "-4"
+      },
+      {
+        "from": "3",
+        "to": "2",
+        "weight": "5"
+      },
+      {
+        "from": "2",
+        "to": "4",
+        "weight": "2"
+      },
+      {
+        "from": "4",
+        "to": "3",
+        "weight": "1"
+      }
+    ]
+  },
+  "DIAG_010": {
+    "kind": "graph",
+    "directed": true,
+    "weighted": false,
+    "nodes": [
+      {
+        "id": "1",
+        "x": 20.0,
+        "y": 50.0,
+        "label": "1",
+        "initial": true,
+        "accepting": false
+      },
+      {
+        "id": "2",
+        "x": 55.0,
+        "y": 50.0,
+        "label": "2",
+        "initial": false,
+        "accepting": true
+      },
+      {
+        "id": "3",
+        "x": 85.0,
+        "y": 50.0,
+        "label": "3",
+        "initial": false,
+        "accepting": false
+      }
+    ],
+    "edges": [
+      {
+        "from": "1",
+        "to": "2",
+        "label": "1"
+      },
+      {
+        "from": "1",
+        "to": "1",
+        "label": "0"
+      },
+      {
+        "from": "2",
+        "to": "2",
+        "label": "0"
+      },
+      {
+        "from": "2",
+        "to": "3",
+        "label": ""
+      },
+      {
+        "from": "3",
+        "to": "3",
+        "label": "0, 1"
+      }
+    ]
+  },
+  "DIAG_011": {
+    "kind": "graph",
+    "directed": false,
+    "weighted": false,
+    "nodes": [
+      {
+        "id": "n1",
+        "x": 50.0,
+        "y": 20.0,
+        "label": ""
+      },
+      {
+        "id": "n2",
+        "x": 30.0,
+        "y": 40.0,
+        "label": ""
+      },
+      {
+        "id": "n3",
+        "x": 70.0,
+        "y": 40.0,
+        "label": ""
+      },
+      {
+        "id": "n4",
+        "x": 30.0,
+        "y": 80.0,
+        "label": ""
+      },
+      {
+        "id": "n5",
+        "x": 70.0,
+        "y": 80.0,
+        "label": ""
+      }
+    ],
+    "edges": [
+      {
+        "from": "n1",
+        "to": "n2"
+      },
+      {
+        "from": "n1",
+        "to": "n3"
+      },
+      {
+        "from": "n1",
+        "to": "n4"
+      },
+      {
+        "from": "n1",
+        "to": "n5"
+      },
+      {
+        "from": "n2",
+        "to": "n3"
+      },
+      {
+        "from": "n2",
+        "to": "n4"
+      },
+      {
+        "from": "n2",
+        "to": "n5"
+      },
+      {
+        "from": "n3",
+        "to": "n4"
+      },
+      {
+        "from": "n3",
+        "to": "n5"
+      },
+      {
+        "from": "n4",
+        "to": "n5"
+      }
+    ]
+  },
+  "DIAG_012": {
+    "kind": "table",
+    "rows": [
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "1"
+      ],
+      [
+        "1",
+        "0",
+        "1"
+      ],
+      [
+        "1",
+        "1",
+        "0"
+      ]
+    ],
+    "headerRows": [
+      [
+        {
+          "text": "I/P",
+          "colspan": 2
+        },
+        {
+          "text": "O/P"
+        }
+      ],
+      [
+        {
+          "text": "A"
+        },
+        {
+          "text": "B"
+        },
+        {
+          "text": "Sum"
+        }
+      ]
+    ]
+  },
+  "DIAG_013": {
+    "kind": "graph",
+    "directed": false,
+    "weighted": false,
+    "nodes": [
+      {
+        "id": "v1",
+        "x": 50.0,
+        "y": 15.0,
+        "label": "V1"
+      },
+      {
+        "id": "v2",
+        "x": 65.0,
+        "y": 45.0,
+        "label": "V2"
+      },
+      {
+        "id": "v3",
+        "x": 60.0,
+        "y": 75.0,
+        "label": "V3"
+      },
+      {
+        "id": "v4",
+        "x": 50.0,
+        "y": 90.0,
+        "label": "V4"
+      },
+      {
+        "id": "v5",
+        "x": 40.0,
+        "y": 75.0,
+        "label": "V5"
+      },
+      {
+        "id": "v6",
+        "x": 35.0,
+        "y": 45.0,
+        "label": "V6"
+      }
+    ],
+    "edges": [
+      {
+        "from": "v6",
+        "to": "v1"
+      },
+      {
+        "from": "v1",
+        "to": "v2"
+      },
+      {
+        "from": "v2",
+        "to": "v3"
+      },
+      {
+        "from": "v3",
+        "to": "v4"
+      },
+      {
+        "from": "v4",
+        "to": "v5"
+      },
+      {
+        "from": "v5",
+        "to": "v6"
+      },
+      {
+        "from": "v1",
+        "to": "v3"
+      },
+      {
+        "from": "v1",
+        "to": "v5"
+      },
+      {
+        "from": "v3",
+        "to": "v5"
+      }
+    ]
+  },
+  "DIAG_014": {
+    "kind": "graph",
+    "directed": true,
+    "weighted": false,
+    "nodes": [
+      {
+        "id": "1",
+        "x": 20.0,
+        "y": 50.0,
+        "label": "1",
+        "initial": true,
+        "accepting": false
+      },
+      {
+        "id": "2",
+        "x": 50.0,
+        "y": 30.0,
+        "label": "2",
+        "initial": false,
+        "accepting": false
+      },
+      {
+        "id": "3",
+        "x": 50.0,
+        "y": 70.0,
+        "label": "3",
+        "initial": false,
+        "accepting": false
+      },
+      {
+        "id": "4",
+        "x": 80.0,
+        "y": 50.0,
+        "label": "4",
+        "initial": false,
+        "accepting": true
+      }
+    ],
+    "edges": [
+      {
+        "from": "1",
+        "to": "2",
+        "label": "a"
+      },
+      {
+        "from": "1",
+        "to": "3",
+        "label": "b"
+      },
+      {
+        "from": "2",
+        "to": "2",
+        "label": "b"
+      },
+      {
+        "from": "2",
+        "to": "4",
+        "label": "a"
+      },
+      {
+        "from": "3",
+        "to": "3",
+        "label": "a"
+      },
+      {
+        "from": "3",
+        "to": "4",
+        "label": "b"
+      },
+      {
+        "from": "4",
+        "to": "4",
+        "label": "a, b"
+      }
+    ]
+  },
+  "DIAG_015": {
+    "kind": "graph",
+    "directed": false,
+    "weighted": false,
+    "nodes": [
+      {
+        "id": "n1",
+        "x": 28,
+        "y": 15,
+        "label": ""
+      },
+      {
+        "id": "n2",
+        "x": 24,
+        "y": 40,
+        "label": ""
+      },
+      {
+        "id": "n3",
+        "x": 26,
+        "y": 65,
+        "label": ""
+      },
+      {
+        "id": "n4",
+        "x": 27,
+        "y": 88,
+        "label": ""
+      },
+      {
+        "id": "n5",
+        "x": 76,
+        "y": 22,
+        "label": ""
+      },
+      {
+        "id": "n6",
+        "x": 68,
+        "y": 52,
+        "label": ""
+      },
+      {
+        "id": "n7",
+        "x": 67,
+        "y": 82,
+        "label": ""
+      }
+    ],
+    "edges": [
+      {
+        "from": "n1",
+        "to": "n6"
+      },
+      {
+        "from": "n2",
+        "to": "n6"
+      },
+      {
+        "from": "n3",
+        "to": "n5"
+      },
+      {
+        "from": "n3",
+        "to": "n7"
+      },
+      {
+        "from": "n4",
+        "to": "n7"
+      }
+    ]
+  },
+  "DIAG_016": {
+    "kind": "graph",
+    "directed": false,
+    "weighted": false,
+    "nodes": [
+      {
+        "id": "s",
+        "x": 10.0,
+        "y": 50.0,
+        "label": "s"
+      },
+      {
+        "id": "u",
+        "x": 30.0,
+        "y": 20.0,
+        "label": "u"
+      },
+      {
+        "id": "v",
+        "x": 30.0,
+        "y": 80.0,
+        "label": "v"
+      },
+      {
+        "id": "w",
+        "x": 55.0,
+        "y": 20.0,
+        "label": "w"
+      },
+      {
+        "id": "x",
+        "x": 55.0,
+        "y": 80.0,
+        "label": "x"
+      },
+      {
+        "id": "y",
+        "x": 80.0,
+        "y": 20.0,
+        "label": "y"
+      },
+      {
+        "id": "z",
+        "x": 80.0,
+        "y": 80.0,
+        "label": "z"
+      },
+      {
+        "id": "t",
+        "x": 95.0,
+        "y": 20.0,
+        "label": "t"
+      }
+    ],
+    "edges": [
+      {
+        "from": "s",
+        "to": "u"
+      },
+      {
+        "from": "s",
+        "to": "v"
+      },
+      {
+        "from": "u",
+        "to": "v"
+      },
+      {
+        "from": "u",
+        "to": "w"
+      },
+      {
+        "from": "v",
+        "to": "x"
+      },
+      {
+        "from": "w",
+        "to": "x"
+      },
+      {
+        "from": "w",
+        "to": "y"
+      },
+      {
+        "from": "x",
+        "to": "z"
+      },
+      {
+        "from": "y",
+        "to": "z"
+      },
+      {
+        "from": "y",
+        "to": "t"
+      }
+    ]
+  },
+  "DIAG_017": {
+    "kind": "graph",
+    "directed": true,
+    "weighted": false,
+    "nodes": [
+      {
+        "id": "1",
+        "x": 20.0,
+        "y": 50.0,
+        "label": "1",
+        "initial": true,
+        "accepting": false
+      },
+      {
+        "id": "2",
+        "x": 50.0,
+        "y": 50.0,
+        "label": "2",
+        "initial": false,
+        "accepting": false
+      },
+      {
+        "id": "3",
+        "x": 80.0,
+        "y": 50.0,
+        "label": "3",
+        "initial": false,
+        "accepting": true
+      }
+    ],
+    "edges": [
+      {
+        "from": "1",
+        "to": "1",
+        "label": "0"
+      },
+      {
+        "from": "1",
+        "to": "2",
+        "label": "1"
+      },
+      {
+        "from": "2",
+        "to": "2",
+        "label": "0"
+      },
+      {
+        "from": "2",
+        "to": "3",
+        "label": "1"
+      },
+      {
+        "from": "3",
+        "to": "3",
+        "label": "0,1"
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "MCA_MCSL216_2023_JUN_SET1_Q1A": {
+    "question": "Implement Fractional Knapsack algorithm and find out optimal result for the problem instance given below:\n(P1, P2, P3, P4, P5) = (20, 30, 40, 32, 55)\n(W1, W2, W3, W4, W5) = (5, 8, 10, 12, 15)\nGiven Maximum Knapsack capacity = 20"
+  },
+  "MCA_MCSL216_2023_JUN_SET1_Q1B": {
+    "question": "Implement multiplication of two matrices A[4, 4] and B[4, 4] and calculate following:\n(i) How many times the innermost and the outermost loop will run?\n(ii) Total number of multiplication and additions in computing the multiplication of given matrices."
+  },
+  "MCA_MCSL216_2023_JUN_SET1_Q2": {
+    "question": "Design a form for booking room through a Hotel website. The form should have relevant fields (make suitable assumptions). Further, the form should have Submit and Reset button. Now, perform following:"
+  },
+  "MCA_MCSL216_2023_JUN_SET1_Q2A": {
+    "question": "Use java script to validate all the fields in the form."
+  },
+  "MCA_MCSL216_2023_JUN_SET1_Q2B": {
+    "question": "Submit button should enter the data of fields in the database."
+  },
+  "MCA_MCSL216_2023_JUN_SET1_Q2C": {
+    "question": "Error message should be shown if text field is left blank."
+  },
+  "MCA_MCSL216_2023_JUN_SET1_Q2D": {
+    "question": "Reset button should reset all the fields to blank."
+  },
+  "MCA_MCSL216_2023_JUN_SET2_Q1A": {
+    "question": "Implement the task scheduling algorithm on your system to minimize the total amount of time spent in the system for the following problem: {{MEDIA:m1}}"
+  },
+  "MCA_MCSL216_2023_JUN_SET2_Q1B": {
+    "question": "Implement Bubble sort algorithm for the following list of numbers:\n\n55, 25, 15, 40, 60, 35, 17, 65, 75, 10\n\nCalculate the following:\n(i) Number of exchange operations, performed.\n(ii) Number of times comparison operation is performed.\n(iii) Number of times inner and outer loop will iterate."
+  },
+  "MCA_MCSL216_2023_JUN_SET2_Q2": {
+    "question": "Design a form to reserve seat in a tourist bus, through its website. The forum should have relevant fields (make suitable assumptions). The form should have submit and reset button. Now, perform following:"
+  },
+  "MCA_MCSL216_2023_JUN_SET2_Q2A": {
+    "question": "Use java script to validate all the fields in the form."
+  },
+  "MCA_MCSL216_2023_JUN_SET2_Q2B": {
+    "question": "Submit button should enter the data of fields in to the database."
+  },
+  "MCA_MCSL216_2023_JUN_SET2_Q2C": {
+    "question": "Error message should be shown if any text field is left blank."
+  },
+  "MCA_MCSL216_2023_JUN_SET2_Q2D": {
+    "question": "Reset button should reset all the fields to blank."
+  },
+  "MCA_MCSL216_2023_JUN_SET3_Q1A": {
+    "question": "Implement Huffman's coding algorithm and run on the problem instance given below:\n{{MEDIA:m1}}"
+  },
+  "MCA_MCSL216_2023_JUN_SET3_Q1B": {
+    "question": "Implement Selection sort algorithm to sort the following list of numbers\n\n55, 25, 15, 40, 60, 35, 17, 65, 75, 10\n\nCalculate the following:\n(i) Number of exchange operations performed.\n(ii) Number of times comparison operation performed.\n(iii) Number of times the inner and the outer loops will iterate."
+  },
+  "MCA_MCSL216_2023_JUN_SET3_Q2": {
+    "question": "Design a form to take admission in any course offered by any university through its website. The form should have relevant fields (make suitable assumptions). The form should have submit and re-set button. Now perform the following:"
+  },
+  "MCA_MCSL216_2023_JUN_SET3_Q2A": {
+    "question": "Use java script to validate all the fields in the form."
+  },
+  "MCA_MCSL216_2023_JUN_SET3_Q2B": {
+    "question": "Submit button should enter data of fields in to the database."
+  },
+  "MCA_MCSL216_2023_JUN_SET3_Q2C": {
+    "question": "Error message should be shown if any text field is left blank."
+  },
+  "MCA_MCSL216_2023_JUN_SET3_Q2D": {
+    "question": "Reset button should reset all the fields to blank."
+  },
+  "MCA_MCSL216_2023_JUN_SET4_Q1A": {
+    "question": "Implement Fractional Knapsack algorithm and find out optimal result for the following problem:\n(P1, P2, P3, P4, P5) = (15, 5, 20, 8, 7)\n(W1, W2, W3, W4, W5) = (3, 4, 6, 8, 2)\nMaximum Knapsack capacity = 20"
+  },
+  "MCA_MCSL216_2023_JUN_SET4_Q1B": {
+    "question": "Implement Merge sort algorithm to sort the following list of numbers:\n200, 150, 50, 100, 25, 75, 10, 5"
+  },
+  "MCA_MCSL216_2023_JUN_SET4_Q2": {
+    "question": "Design a form for student satisfaction survey for various course offered by some department of some University. The form should have relevant fields (make suitable assumptions). The form should have submit and reset button. Now, perform the following:"
+  },
+  "MCA_MCSL216_2023_JUN_SET4_Q2A": {
+    "question": "Use java script to validate all the fields in the form."
+  },
+  "MCA_MCSL216_2023_JUN_SET4_Q2B": {
+    "question": "Submit button should enter the data of fields in the database."
+  },
+  "MCA_MCSL216_2023_JUN_SET4_Q2C": {
+    "question": "Error message should be shown if text field is left blank."
+  },
+  "MCA_MCSL216_2023_JUN_SET4_Q2D": {
+    "question": "Reset button should reset all the fields to blank."
+  }
+}

@@ -1,6 +1,7 @@
 import { and, asc, count, eq, ne } from "drizzle-orm";
 import { db } from "../../config/db.js";
 import { liveResourceIndex } from "../../core/live-resource-index.js";
+import { hasQBankConceptsForSubject } from "./qbank-content.repository.js";
 import { lectures, papers, programs, semesters, studyMaterials, subjects } from "../../infrastructure/database/schema.js";
 
 export class CatalogRepository {
@@ -112,7 +113,7 @@ export class CatalogRepository {
 						semester: existing?.semester ?? ls.semester,
 						type: existing?.type ?? ls.type,
 						folderPath: ls.folderPath,
-						questionBankEnabled: existing?.questionBankEnabled ?? true,
+						questionBankEnabled: hasQBankConceptsForSubject(existing?.code ?? ls.code),
 						status,
 						createdAt: existing?.createdAt ?? now,
 						updatedAt: existing?.updatedAt ?? now
@@ -149,7 +150,7 @@ export class CatalogRepository {
 					semester: ls.semester,
 					type: ls.type,
 					folderPath: ls.folderPath,
-					questionBankEnabled: true,
+					questionBankEnabled: hasQBankConceptsForSubject(ls.code),
 					status: "PUBLISHED" as const,
 					createdAt: now,
 					updatedAt: now

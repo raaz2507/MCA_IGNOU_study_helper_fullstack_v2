@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>PYQpdf2html — IGNOU Question Paper Dashboard</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header>
+    <span class="brand">PYQpdf2html Dashboard</span>
+    <span style="font-size:12px; color:var(--muted);">Dynamic Catalog &bull; Gemini Vision &bull; Side-by-Side Preview</span>
+    <span style="flex:1"></span>
+    <select id="themeSelect" style="width:auto;padding:4px 8px;font-size:12px;" title="Dashboard Theme">
+      <option value="dark">Theme: Dark</option>
+      <option value="light">Theme: Light</option>
+      <option value="sepia">Theme: Sepia</option>
+    </select>
+    <span id="apiUsagePill" class="badge" style="background:var(--card);color:var(--accent);margin-right:4px;" title="Session Gemini API usage">API: 0 calls | 0 tokens</span>
+    <span id="apiKeyPill" class="badge">Checking API Key...</span>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div>
+        <label>1. Program</label>
+        <select id="progSelect"></select>
+      </div>
+      <div>
+        <label>2. Subject</label>
+        <select id="subjSelect"></select>
+      </div>
+      <div style="display:flex; align-items:center; justify-content:space-between;">
+        <label style="margin:0;">3. Question Papers (PDFs)</label>
+        <div class="btn-row">
+          <button onclick="selectAll(true)" style="padding:3px 8px;font-size:11px;">All</button>
+          <button onclick="selectPending()" style="padding:3px 8px;font-size:11px;">Pending</button>
+          <button onclick="selectAll(false)" style="padding:3px 8px;font-size:11px;">Clear</button>
+        </div>
+      </div>
+      <div class="pdf-list" id="pdfList"></div>
+      <div>
+        <label>4. Layout / Extraction Mode</label>
+        <select id="modeSelect">
+          <option value="acrobat_html">Acrobat HTML + Selective AI (Fastest)</option>
+          <option value="local_auto">2-Layer: Auto (0-API Text + Crop Diagrams)</option>
+          <option value="local_1col">2-Layer: Force 1-Column (0-API Text)</option>
+          <option value="local_2col">2-Layer: Force 2-Column (0-API Text)</option>
+          <option value="hybrid_ai">AI Hybrid (Text-Only + WebP Vision)</option>
+          <option value="full_vision">AI Full Vision (WebP every page)</option>
+        </select>
+      </div>
+      <label style="display:flex; align-items:center; gap:6px; margin:0; font-size:12px; color:var(--text); cursor:pointer;">
+        <input type="checkbox" id="forceCb" /> Re-extract (ignore cache)
+      </label>
+      <div class="btn-row">
+        <button class="primary" id="processBtn" style="flex:1;">1. Extract Selected</button>
+        <button class="danger" id="stopBtn" disabled>Stop</button>
+      </div>
+      <div class="btn-row">
+        <button id="resolveBtn" style="flex:1; background:#7c3aed; border-color:#7c3aed;">2. Resolve Diagrams (API &amp; Cleanup)</button>
+      </div>
+      <div class="btn-row">
+        <button class="success" id="exportBtn" style="flex:1;">3. Export Validated to Q-Bank</button>
+      </div>
+    </aside>
+
+    <section class="main-area">
+      <div class="topbar">
+        <button class="tab-btn active" id="tabPreviewBtn" onclick="switchTab('preview')">Side-by-Side Preview</button>
+        <button class="tab-btn" id="tabLogsBtn" onclick="switchTab('logs')">Prompt &amp; Live Logs</button>
+        <span style="margin-left:12px; font-size:12px; color:var(--muted);">Left PDF:</span>
+        <button class="tab-btn active" id="pdfModeImgBtn" onclick="setPdfViewMode('images')" style="padding:4px 8px;font-size:12px;">Images</button>
+        <button class="tab-btn" id="pdfModePdfBtn" onclick="setPdfViewMode('pdf')" style="padding:4px 8px;font-size:12px;">Selectable PDF</button>
+        <span style="flex:1"></span>
+        <span id="activePaperLabel" style="font-size:13px; color:var(--muted);">Select a PDF to preview</span>
+      </div>
+
+      <div class="progress-strip">
+        <div class="bar-wrap"><div class="bar-fill" id="progressBar"></div></div>
+        <span id="progressText">Idle</span>
+        <span id="errorBanner" style="color:var(--err); margin-left:auto;"></span>
+      </div>
+
+      <div class="split-preview" id="previewView">
+        <div class="pane" id="pdfPane"><p style="color:var(--muted);">Click any PDF on the left to inspect its pages.</p></div>
+        <div class="pane" id="htmlPane"><p style="color:var(--muted);">Converted HTML &amp; Validation will appear here.</p></div>
+      </div>
+
+      <div class="prompt-logs-view hidden" id="logsView">
+        <div class="panel-box">
+          <div style="display:flex; align-items:center; gap:8px;">
+            <strong>Active Gemini Vision Prompt</strong>
+            <span style="flex:1"></span>
+            <span id="promptMsg" style="font-size:12px; color:var(--ok);"></span>
+            <button onclick="resetPrompt()">Reset Default</button>
+            <button class="primary" onclick="savePrompt()">Save Prompt</button>
+          </div>
+          <textarea id="promptEditor" style="flex:1; resize:none; font-family:Consolas,monospace; font-size:12px;"></textarea>
+        </div>
+        <div class="panel-box">
+          <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+            <strong>Live Execution Logs</strong>
+            <select id="logLevelFilter" style="width:auto; padding:4px 8px; font-size:12px;" onchange="renderLogs()">
+              <option value="ALL">All Logs</option>
+              <option value="ERROR">Errors Only</option>
+              <option value="WARN">Warnings Only</option>
+              <option value="OK">Success Only</option>
+            </select>
+            <input id="logSearch" type="text" placeholder="Search logs..." oninput="renderLogs()" style="background:#0f172a; color:var(--text); border:1px solid var(--border); border-radius:6px; padding:4px 8px; font-size:12px; width:170px;" />
+            <label style="display:inline-flex; align-items:center; gap:5px; font-size:12px; color:var(--muted); cursor:pointer;">
+              <input id="autoScrollCb" type="checkbox" onchange="toggleAutoScroll(this.checked)" />
+              Auto-scroll
+            </label>
+            <span style="flex:1"></span>
+            <span id="copyLogMsg" style="font-size:12px; color:var(--ok);"></span>
+            <button onclick="copyLogs()" style="padding:4px 10px; font-size:12px;">Copy Logs</button>
+          </div>
+          <pre class="logs-pre" id="logsBox">No logs yet.</pre>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

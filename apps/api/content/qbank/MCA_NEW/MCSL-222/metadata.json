@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 3,
+  "programCode": "MCA_NEW",
+  "subjectCode": "MCSL-222",
+  "paperDefaults": {
+    "programTitle": "MASTER OF COMPUTER APPLICATIONS (MCA-NEW)",
+    "subjectLine": "MCSL-222: OOAD and Web Technologies Lab",
+    "time": "2 hours",
+    "maxMarks": 50,
+    "note": "1. There are two sections in this paper.\n2. Each section is of one hour duration.\n3. Attempt only that section(s) in which you are not yet successful."
+  },
+  "papers": [
+    {
+      "id": "mcsl222_2023_jun_set1",
+      "year": 2023,
+      "session": "June, 2023",
+      "items": [
+        {
+          "qNum": "1",
+          "questionCode": "MCA_MCSL222_2023_JUN_SET1_Q1"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCSL222_2023_JUN_SET1_Q2"
+        }
+      ],
+      "note": "1. There are two sections in this paper.\n2. Each section is of one hour duration.\n3. Attempt only that section(s) in which you are not yet successful."
+    },
+    {
+      "id": "mcsl222_2023_jun_set2",
+      "year": 2023,
+      "session": "June, 2023",
+      "items": [
+        {
+          "qNum": "1",
+          "questionCode": "MCA_MCSL222_2023_JUN_SET2_Q1"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCSL222_2023_JUN_SET2_Q2"
+        }
+      ],
+      "note": "1. There are two sections in this paper.\n2. Each section is of one hour duration.\n3. Attempt only that section(s) in which you are not yet successful."
+    },
+    {
+      "id": "mcsl222_2023_jun_set3",
+      "year": 2023,
+      "session": "June, 2023",
+      "items": [
+        {
+          "qNum": "1",
+          "questionCode": "MCA_MCSL222_2023_JUN_SET3_Q1"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCSL222_2023_JUN_SET3_Q2"
+        }
+      ],
+      "note": "1. There are two sections in this paper.\n2. Each section is of 1 hour duration.\n3. Attempt only that section(s) in which you are not yet successful."
+    },
+    {
+      "id": "mcsl222_2023_jun_set4",
+      "year": 2023,
+      "session": "June, 2023",
+      "items": [
+        {
+          "qNum": "1",
+          "questionCode": "MCA_MCSL222_2023_JUN_SET4_Q1"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCSL222_2023_JUN_SET4_Q2"
+        }
+      ],
+      "note": "1. There are two sections in this paper.\n2. Each section is of 1 hour duration.\n3. Attempt only that section(s) in which you are not yet successful."
+    }
+  ],
+  "questions": {
+    "MCA_MCSL222_2023_JUN_SET1_Q1": {
+      "nature": "DIAGRAM",
+      "marks": 25,
+      "marksLabel": "20+5"
+    },
+    "MCA_MCSL222_2023_JUN_SET1_Q2": {
+      "nature": "CODING",
+      "marks": 25,
+      "marksLabel": "20+5"
+    },
+    "MCA_MCSL222_2023_JUN_SET2_Q1": {
+      "nature": "DIAGRAM",
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCSL222_2023_JUN_SET2_Q2": {
+      "nature": "CODING",
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCSL222_2023_JUN_SET3_Q1": {
+      "nature": "DIAGRAM",
+      "marks": 25,
+      "marksLabel": "20+5=25"
+    },
+    "MCA_MCSL222_2023_JUN_SET3_Q2": {
+      "nature": "CODING",
+      "marks": 25,
+      "marksLabel": "20+5=25"
+    },
+    "MCA_MCSL222_2023_JUN_SET4_Q1": {
+      "nature": "DIAGRAM",
+      "marks": 25,
+      "marksLabel": "20+5",
+      "media": [
+        {
+          "id": "m1",
+          "diagramId": "DIAG_001"
+        }
+      ]
+    },
+    "MCA_MCSL222_2023_JUN_SET4_Q2": {
+      "nature": "CODING",
+      "marks": 25,
+      "marksLabel": "20+5=25"
+    }
+  }
+}

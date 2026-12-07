@@ -4,16 +4,19 @@ import { ThemeSwitcher } from "@gyanpath/shared/ui";
 import { useAuth } from "../../core/auth-context.js";
 import { useProgram } from "../../core/program-context.js";
 import { ScrollToTopButton } from "./ScrollToTopButton.js";
+import { useTranslation } from "react-i18next";
+import { LanguageSwitcher } from "../../components/LanguageSwitcher.js";
 
 const NAV_LINKS = [
-	{ to: "/", label: "Home", mobileLabel: "Home", icon: "home" },
-	{ to: "/resources", label: "Resources", mobileLabel: "Resources", icon: "resources" },
-	{ to: "/progress", label: "My Progress", mobileLabel: "Progress", icon: "progress" },
-	{ to: "/backup", label: "Backup & Restore", mobileLabel: "Backup", icon: "backup" },
-	{ to: "/about", label: "About", mobileLabel: "About", icon: "about" }
+	{ to: "/", labelKey: "nav.home", mobileLabelKey: "nav.home", icon: "home" },
+	{ to: "/resources", labelKey: "nav.resources", mobileLabelKey: "nav.resources", icon: "resources" },
+	{ to: "/progress", labelKey: "nav.progress", mobileLabelKey: "nav.mobileProgress", icon: "progress" },
+	{ to: "/backup", labelKey: "nav.backup", mobileLabelKey: "nav.mobileBackup", icon: "backup" },
+	{ to: "/about", labelKey: "nav.about", mobileLabelKey: "nav.about", icon: "about" }
 ];
 
 export function StudentLayout() {
+	const { t } = useTranslation();
 	const { user, logout } = useAuth();
 	const { programs, selectedProgramId, setSelectedProgramId } = useProgram();
 	const [headerHidden, setHeaderHidden] = useState(false);
@@ -68,7 +71,7 @@ export function StudentLayout() {
 										<span className="gp-brand-gyan">Gyan</span>
 										<span className="gp-brand-path">Path</span>
 									</span>
-									<span className="gp-brand__tag">Your MCA study companion</span>
+									<span className="gp-brand__tag">{t("brand.tagline")}</span>
 								</span>
 							</NavLink>
 
@@ -90,6 +93,7 @@ export function StudentLayout() {
 
 						<div className="gp-header__actions">
 							<ThemeSwitcher />
+							<LanguageSwitcher />
 							{user ? (
 								<div className="gp-account-menu" ref={menuRef}>
 									<button
@@ -133,14 +137,14 @@ export function StudentLayout() {
 													void logout();
 												}}
 											>
-												Logout
+												{t("nav.logout")}
 											</button>
 										</div>
 									)}
 								</div>
 							) : (
 								<NavLink to="/login" className="gp-btn gp-btn--primary">
-									Login
+									{t("nav.login")}
 								</NavLink>
 							)}
 						</div>
@@ -150,7 +154,7 @@ export function StudentLayout() {
 				<nav className="gp-subnav" aria-label="Main navigation">
 					<div className="gp-subnav__inner">
 						<NavLink to="/" end className={({ isActive }) => `gp-subnav__desktop-only ${isActive ? "active" : ""}`.trim()}>
-							Home
+							{t("nav.home")}
 						</NavLink>
 
 						<div className="gp-subnav__section gp-subnav__section--program">
@@ -169,22 +173,22 @@ export function StudentLayout() {
 								</select>
 							)}
 							<NavLink to="/resources" className={({ isActive }) => (isActive ? "active" : "")}>
-								Resources
+								{t("nav.resources")}
 							</NavLink>
 						</div>
 
 						<div className="gp-subnav__section gp-subnav__section--student gp-subnav__desktop-only">
 							<NavLink to="/progress" className={({ isActive }) => (isActive ? "active" : "")}>
-								My Progress
+								{t("nav.progress")}
 							</NavLink>
 							<NavLink to="/backup" className={({ isActive }) => (isActive ? "active" : "")}>
-								Backup &amp; Restore
+								{t("nav.backup")}
 							</NavLink>
 						</div>
 
 						<div className="gp-subnav__end gp-subnav__desktop-only">
 							<NavLink to="/about" className={({ isActive }) => (isActive ? "active" : "")}>
-								About
+								{t("nav.about")}
 							</NavLink>
 						</div>
 					</div>
@@ -199,17 +203,17 @@ export function StudentLayout() {
 				<div className="gp-footer__inner">
 					<div className="gp-footer__brand">
 						<strong>GyanPath</strong>
-						<p>Question papers, practicals and study material in one place.</p>
+						<p>{t("footer.summary")}</p>
 						<p className="gp-footer__disclaimer">
-							This is an independent study helper, not an official IGNOU application.
+							{t("footer.disclaimer")}
 						</p>
 					</div>
 
 					<div className="gp-share-card">
 						<img className="gp-share-card__qr" src="/images/gyanpath-qr.png" alt="GyanPath Share QR Code" />
 						<div className="gp-share-card__body">
-							<h3>Share GyanPath</h3>
-							<p>Share GyanPath with fellow IGNOU MCA students.</p>
+							<h3>{t("footer.shareTitle")}</h3>
+							<p>{t("footer.shareDesc")}</p>
 							<div className="gp-share-card__actions">
 								<a
 									className="gp-btn"
@@ -234,13 +238,16 @@ export function StudentLayout() {
 					<nav className="gp-footer__nav" aria-label="Footer navigation">
 						{NAV_LINKS.map((item) => (
 							<NavLink key={item.to} to={item.to} end={item.to === "/"} className="gp-btn">
-								{item.label}
+								{t(item.labelKey)}
 							</NavLink>
 						))}
 					</nav>
 				</div>
 				<div className="gp-footer__credit">
-					Developed by <strong>Rajaanha</strong> <span className="gp-heart" aria-hidden="true">❤️</span>
+					{t("footer.developedByPrefix") && <>{t("footer.developedByPrefix")} </>}
+					<strong>Rajaanha</strong>
+					{t("footer.developedBySuffix") && <> {t("footer.developedBySuffix")}</>}{" "}
+					<span className="gp-heart" aria-hidden="true">❤️</span>
 				</div>
 			</footer>
 
@@ -253,7 +260,7 @@ export function StudentLayout() {
 						data-icon={item.icon}
 						className={({ isActive }) => (isActive ? "active" : "")}
 					>
-						<span>{item.mobileLabel}</span>
+						<span>{t(item.mobileLabelKey)}</span>
 					</NavLink>
 				))}
 			</nav>

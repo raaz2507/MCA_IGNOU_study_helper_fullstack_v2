@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { studyDataService, type HtmlPaperItem } from "../../core/study-data.service.js";
+import { useHtmlPaperDoc } from "../../core/useHtmlPaperDoc.js";
 
 export function HtmlPaperViewerPage() {
 	const navigate = useNavigate();
@@ -11,6 +12,15 @@ export function HtmlPaperViewerPage() {
 	const frameRef = useRef<HTMLIFrameElement | null>(null);
 	const [sections, setSections] = useState<HtmlPaperItem["sections"]>([]);
 	const [activeSectionId, setActiveSectionId] = useState<string>("");
+	const [subjectTitle, setSubjectTitle] = useState<string>("");
+	const { htmlDoc, loading, error } = useHtmlPaperDoc(src);
+
+	useEffect(() => {
+		if (!subjectId) return;
+		void studyDataService.getSubjectResources(subjectId, "en").then((res) => {
+			setSubjectTitle(res.subject.title || "");
+		}).catch(() => {});
+	}, [subjectId]);
 
 	useEffect(() => {
 		if (!subjectId || !src) return;
@@ -45,24 +55,20 @@ export function HtmlPaperViewerPage() {
 		return (
 			<div className="gp-pdf-fullscreen">
 				<header className="gp-pdf-topbar">
-					<button type="button" className="gp-btn" onClick={handleBack}>← Back</button>
+					<button type="button" className="gp-pdf-back-btn" onClick={handleBack} aria-label="Go back" title="Back" />
 				</header>
 				<div style={{ padding: "1.5rem" }}>No HTML paper specified.</div>
 			</div>
 		);
 	}
 
-	const baseUrl = (import.meta.env.VITE_API_BASE_URL || "").replace(/\/+$/, "");
-	const streamUrl = `${baseUrl}/api/catalog/html-paper?src=${encodeURIComponent(src)}`;
-
 	return (
 		<div className="gp-pdf-fullscreen">
 			<header className="gp-pdf-topbar gp-html-viewer-bar">
-				<div className="gp-row">
-					<button type="button" className="gp-btn" onClick={handleBack}>
-						← Back
-					</button>
+				<div className="gp-pdf-topbar__left">
+					<button type="button" className="gp-pdf-back-btn" onClick={handleBack} aria-label="Go back" title="Back" />
 					{subjectCode && <span className="gp-badge gp-badge--primary">{subjectCode}</span>}
+					{subjectTitle && <span className="gp-pdf-topbar__title">{subjectTitle}</span>}
 				</div>
 
 				{sections.length > 0 && (
@@ -81,12 +87,18 @@ export function HtmlPaperViewerPage() {
 				)}
 			</header>
 
-			<iframe
-				ref={frameRef}
-				className="gp-html-frame-full"
-				src={streamUrl}
-				title={subjectCode ? `${subjectCode} HTML Question Paper` : "HTML Question Paper"}
-			/>
+			{loading ? (
+				<div style={{ padding: "1.5rem" }}>Loading HTML paper...</div>
+			) : error ? (
+				<div style={{ padding: "1.5rem" }}>{error}</div>
+			) : (
+				<iframe
+					ref={frameRef}
+					className="gp-html-frame-full"
+					srcDoc={htmlDoc}
+					title={subjectCode ? `${subjectCode} HTML Question Paper` : "HTML Question Paper"}
+				/>
+			)}
 		</div>
 	);
 }

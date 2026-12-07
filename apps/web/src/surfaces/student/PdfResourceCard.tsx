@@ -1,3 +1,4 @@
+import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import type { LanguageCode, ResourceVariant } from "@gyanpath/shared";
 
@@ -21,13 +22,14 @@ function formatBytes(bytes?: number | null): string {
 }
 
 export function PdfResourceCard({ session, availableLanguages, variant }: PdfResourceCardProps) {
+	const { t } = useTranslation();
 	const viewerHref = variant
 		? `/pdf-viewer?src=${encodeURIComponent(variant.path)}&title=${encodeURIComponent(`${session} Question Paper`)}`
 		: null;
 	const langLabel = variant
 		? (LANGUAGE_LABELS[variant.language] ?? variant.language.toUpperCase())
 		: availableLanguages[0]?.toUpperCase() ?? "EN";
-	const pageText = typeof variant?.pageCount === "number" && variant.pageCount > 0 ? `${variant.pageCount} Pages` : "—";
+	const pageText = typeof variant?.pageCount === "number" && variant.pageCount > 0 ? t("pdfCard.pagesCount", { count: variant.pageCount }) : "—";
 	const sizeText = formatBytes(variant?.sizeBytes);
 
 	const content = (
@@ -38,16 +40,16 @@ export function PdfResourceCard({ session, availableLanguages, variant }: PdfRes
 			</div>
 
 			<span className="gp-pdf-card__hover-pill" aria-hidden="true">
-				Open in PDF Reader
+				{t("pdfCard.openReader")}
 			</span>
 
 			<div className="gp-pdf-card__meta">
 				<div className="gp-pdf-card__meta-cell">
-					<span>Pages</span>
+					<span>{t("pdfCard.pages")}</span>
 					<strong>{pageText}</strong>
 				</div>
 				<div className="gp-pdf-card__meta-cell">
-					<span>Size</span>
+					<span>{t("pdfCard.size")}</span>
 					<strong>{sizeText}</strong>
 				</div>
 			</div>

@@ -1,3 +1,4 @@
+import "./i18n/index.js";
 import "@gyanpath/shared/styles/tokens.css";
 import "@gyanpath/shared/styles/ui.css";
 import "./styles/student-layout.css";

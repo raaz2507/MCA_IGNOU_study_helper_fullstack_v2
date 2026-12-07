@@ -1,0 +1,878 @@
+{
+  "schemaVersion": 3,
+  "programCode": "MCA_NEW",
+  "subjectCode": "MCS-225",
+  "paperDefaults": {
+    "programTitle": "MASTER OF COMPUTER APPLICATIONS (MCA) (NEW)",
+    "subjectLine": "MCS-225 : ACCOUNTANCY AND FINANCIAL MANAGEMENT",
+    "time": "3 Hours",
+    "maxMarks": 100,
+    "note": "Attempt any five questions. All questions carry equal marks."
+  },
+  "papers": [
+    {
+      "id": "mcs225_2022_dec",
+      "year": 2022,
+      "session": "Dec, 2022",
+      "items": [
+        {
+          "qNum": "1",
+          "questionCode": "MCA_MCS225_2022_DEC_SET1_Q1"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCS225_2022_DEC_SET1_Q2"
+        },
+        {
+          "qNum": "3",
+          "questionCode": "MCA_MCS225_2022_DEC_SET1_Q3"
+        },
+        {
+          "qNum": "4",
+          "questionCode": "MCA_MCS225_2022_DEC_SET1_Q4"
+        },
+        {
+          "qNum": "5",
+          "questionCode": "MCA_MCS225_2022_DEC_SET1_Q5"
+        },
+        {
+          "qNum": "6",
+          "questionCode": "MCA_MCS225_2022_DEC_SET1_Q6"
+        },
+        {
+          "qNum": "7",
+          "questionCode": "MCA_MCS225_2022_DEC_SET1_Q7"
+        },
+        {
+          "qNum": "8",
+          "questionCode": "MCA_MCS225_2022_DEC_SET1_Q8"
+        }
+      ],
+      "note": "Attempt any five questions. All questions carry equal marks."
+    },
+    {
+      "id": "mcs225_2022_jun",
+      "year": 2022,
+      "session": "June, 2022",
+      "items": [
+        {
+          "qNum": "1",
+          "questionCode": "MCA_MCS225_2022_JUN_SET1_Q1"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCS225_2022_JUN_SET1_Q2"
+        },
+        {
+          "qNum": "3",
+          "questionCode": "MCA_MCS225_2022_JUN_SET1_Q3"
+        },
+        {
+          "qNum": "4",
+          "questionCode": "MCA_MCS225_2022_JUN_SET1_Q4"
+        },
+        {
+          "qNum": "5",
+          "questionCode": "MCA_MCS225_2022_JUN_SET1_Q5"
+        },
+        {
+          "qNum": "6",
+          "questionCode": "MCA_MCS225_2022_JUN_SET1_Q6"
+        },
+        {
+          "qNum": "7",
+          "questionCode": "MCA_MCS225_2022_JUN_SET1_Q7"
+        },
+        {
+          "qNum": "8",
+          "questionCode": "MCA_MCS225_2022_JUN_SET1_Q8"
+        }
+      ],
+      "note": "Attempt any five questions. All questions carry equal marks."
+    },
+    {
+      "id": "mcs225_2023_dec",
+      "year": 2023,
+      "session": "Dec, 2023",
+      "items": [
+        {
+          "qNum": "1",
+          "questionCode": "MCA_MCS225_2023_DEC_SET1_Q1"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCS225_2023_DEC_SET1_Q2"
+        },
+        {
+          "qNum": "2a",
+          "questionCode": "MCA_MCS225_2023_DEC_SET1_Q2A"
+        },
+        {
+          "qNum": "2b",
+          "questionCode": "MCA_MCS225_2023_DEC_SET1_Q2B"
+        },
+        {
+          "qNum": "2c",
+          "questionCode": "MCA_MCS225_2023_DEC_SET1_Q2C"
+        },
+        {
+          "qNum": "2d",
+          "questionCode": "MCA_MCS225_2023_DEC_SET1_Q2D"
+        },
+        {
+          "qNum": "3",
+          "questionCode": "MCA_MCS225_2023_DEC_SET1_Q3"
+        },
+        {
+          "qNum": "4",
+          "questionCode": "MCA_MCS225_2023_DEC_SET1_Q4"
+        },
+        {
+          "qNum": "5",
+          "questionCode": "MCA_MCS225_2023_DEC_SET1_Q5"
+        },
+        {
+          "qNum": "6",
+          "questionCode": "MCA_MCS225_2023_DEC_SET1_Q6"
+        },
+        {
+          "qNum": "7",
+          "questionCode": "MCA_MCS225_2023_DEC_SET1_Q7"
+        },
+        {
+          "qNum": "8",
+          "questionCode": "MCA_MCS225_2023_DEC_SET1_Q8"
+        }
+      ],
+      "note": "Attempt any five questions. All questions carry equal marks."
+    },
+    {
+      "id": "mcs225_2023_jun",
+      "year": 2023,
+      "session": "June, 2023",
+      "items": [
+        {
+          "qNum": "1",
+          "questionCode": "MCA_MCS225_2023_JUN_SET1_Q1"
+        },
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCS225_2023_JUN_SET1_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCS225_2023_JUN_SET1_Q1B"
+        },
+        {
+          "qNum": "1c",
+          "questionCode": "MCA_MCS225_2023_JUN_SET1_Q1C"
+        },
+        {
+          "qNum": "1d",
+          "questionCode": "MCA_MCS225_2023_JUN_SET1_Q1D"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCS225_2023_JUN_SET1_Q2"
+        },
+        {
+          "qNum": "3",
+          "questionCode": "MCA_MCS225_2023_JUN_SET1_Q3"
+        },
+        {
+          "qNum": "4",
+          "questionCode": "MCA_MCS225_2023_JUN_SET1_Q4"
+        },
+        {
+          "qNum": "5",
+          "questionCode": "MCA_MCS225_2023_JUN_SET1_Q5"
+        },
+        {
+          "qNum": "6",
+          "questionCode": "MCA_MCS225_2023_JUN_SET1_Q6"
+        },
+        {
+          "qNum": "7",
+          "questionCode": "MCA_MCS225_2023_JUN_SET1_Q7"
+        },
+        {
+          "qNum": "8",
+          "questionCode": "MCA_MCS225_2023_JUN_SET1_Q8"
+        }
+      ],
+      "note": "Attempt any five questions. All questions carry equal marks."
+    },
+    {
+      "id": "mcs225_2024_dec",
+      "year": 2024,
+      "session": "Dec, 2024",
+      "items": [
+        {
+          "qNum": "1",
+          "questionCode": "MCA_MCS225_2024_DEC_SET1_Q1"
+        },
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCS225_2024_DEC_SET1_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCS225_2024_DEC_SET1_Q1B"
+        },
+        {
+          "qNum": "1c",
+          "questionCode": "MCA_MCS225_2024_DEC_SET1_Q1C"
+        },
+        {
+          "qNum": "1d",
+          "questionCode": "MCA_MCS225_2024_DEC_SET1_Q1D"
+        },
+        {
+          "qNum": "1e",
+          "questionCode": "MCA_MCS225_2024_DEC_SET1_Q1E"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCS225_2024_DEC_SET1_Q2"
+        },
+        {
+          "qNum": "2a",
+          "questionCode": "MCA_MCS225_2024_DEC_SET1_Q2A"
+        },
+        {
+          "qNum": "2b",
+          "questionCode": "MCA_MCS225_2024_DEC_SET1_Q2B"
+        },
+        {
+          "qNum": "2c",
+          "questionCode": "MCA_MCS225_2024_DEC_SET1_Q2C"
+        },
+        {
+          "qNum": "2d",
+          "questionCode": "MCA_MCS225_2024_DEC_SET1_Q2D"
+        },
+        {
+          "qNum": "3",
+          "questionCode": "MCA_MCS225_2024_DEC_SET1_Q3"
+        },
+        {
+          "qNum": "4a",
+          "questionCode": "MCA_MCS225_2024_DEC_SET1_Q4A"
+        },
+        {
+          "qNum": "4b",
+          "questionCode": "MCA_MCS225_2024_DEC_SET1_Q4B"
+        },
+        {
+          "qNum": "5",
+          "questionCode": "MCA_MCS225_2024_DEC_SET1_Q5"
+        },
+        {
+          "qNum": "6",
+          "questionCode": "MCA_MCS225_2024_DEC_SET1_Q6"
+        },
+        {
+          "qNum": "7",
+          "questionCode": "MCA_MCS225_2024_DEC_SET1_Q7"
+        },
+        {
+          "qNum": "8",
+          "questionCode": "MCA_MCS225_2024_DEC_SET1_Q8"
+        }
+      ],
+      "note": "Attempt any five questions. All questions carry equal marks."
+    },
+    {
+      "id": "mcs225_2024_jun",
+      "year": 2024,
+      "session": "June, 2024",
+      "items": [
+        {
+          "qNum": "1",
+          "questionCode": "MCA_MCS225_2024_JUN_SET1_Q1"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCS225_2024_JUN_SET1_Q2"
+        },
+        {
+          "qNum": "3",
+          "questionCode": "MCA_MCS225_2024_JUN_SET1_Q3"
+        },
+        {
+          "qNum": "4",
+          "questionCode": "MCA_MCS225_2024_JUN_SET1_Q4"
+        },
+        {
+          "qNum": "5",
+          "questionCode": "MCA_MCS225_2024_JUN_SET1_Q5"
+        },
+        {
+          "qNum": "6",
+          "questionCode": "MCA_MCS225_2024_JUN_SET1_Q6"
+        },
+        {
+          "qNum": "7",
+          "questionCode": "MCA_MCS225_2024_JUN_SET1_Q7"
+        },
+        {
+          "qNum": "8",
+          "questionCode": "MCA_MCS225_2024_JUN_SET1_Q8"
+        },
+        {
+          "qNum": "8a",
+          "questionCode": "MCA_MCS225_2024_JUN_SET1_Q8A"
+        },
+        {
+          "qNum": "8b",
+          "questionCode": "MCA_MCS225_2024_JUN_SET1_Q8B"
+        },
+        {
+          "qNum": "8c",
+          "questionCode": "MCA_MCS225_2024_JUN_SET1_Q8C"
+        },
+        {
+          "qNum": "8d",
+          "questionCode": "MCA_MCS225_2024_JUN_SET1_Q8D"
+        }
+      ],
+      "note": "Attempt any five questions. All questions carry equal marks."
+    },
+    {
+      "id": "mcs225_2025_dec",
+      "year": 2025,
+      "session": "Dec, 2025",
+      "items": [
+        {
+          "qNum": "1",
+          "questionCode": "MCA_MCS225_2025_DEC_SET1_Q1"
+        },
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCS225_2025_DEC_SET1_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCS225_2025_DEC_SET1_Q1B"
+        },
+        {
+          "qNum": "1c",
+          "questionCode": "MCA_MCS225_2025_DEC_SET1_Q1C"
+        },
+        {
+          "qNum": "1d",
+          "questionCode": "MCA_MCS225_2025_DEC_SET1_Q1D"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCS225_2025_DEC_SET1_Q2"
+        },
+        {
+          "qNum": "3",
+          "questionCode": "MCA_MCS225_2025_DEC_SET1_Q3"
+        },
+        {
+          "qNum": "3a",
+          "questionCode": "MCA_MCS225_2025_DEC_SET1_Q3A"
+        },
+        {
+          "qNum": "3b",
+          "questionCode": "MCA_MCS225_2025_DEC_SET1_Q3B"
+        },
+        {
+          "qNum": "3c",
+          "questionCode": "MCA_MCS225_2025_DEC_SET1_Q3C"
+        },
+        {
+          "qNum": "3d",
+          "questionCode": "MCA_MCS225_2025_DEC_SET1_Q3D"
+        },
+        {
+          "qNum": "4",
+          "questionCode": "MCA_MCS225_2025_DEC_SET1_Q4"
+        },
+        {
+          "qNum": "5a",
+          "questionCode": "MCA_MCS225_2025_DEC_SET1_Q5A"
+        },
+        {
+          "qNum": "5b",
+          "questionCode": "MCA_MCS225_2025_DEC_SET1_Q5B"
+        },
+        {
+          "qNum": "6",
+          "questionCode": "MCA_MCS225_2025_DEC_SET1_Q6"
+        },
+        {
+          "qNum": "6a",
+          "questionCode": "MCA_MCS225_2025_DEC_SET1_Q6A"
+        },
+        {
+          "qNum": "6b",
+          "questionCode": "MCA_MCS225_2025_DEC_SET1_Q6B"
+        },
+        {
+          "qNum": "7",
+          "questionCode": "MCA_MCS225_2025_DEC_SET1_Q7"
+        },
+        {
+          "qNum": "8",
+          "questionCode": "MCA_MCS225_2025_DEC_SET1_Q8"
+        },
+        {
+          "qNum": "8a",
+          "questionCode": "MCA_MCS225_2025_DEC_SET1_Q8A"
+        },
+        {
+          "qNum": "8b",
+          "questionCode": "MCA_MCS225_2025_DEC_SET1_Q8B"
+        },
+        {
+          "qNum": "8c",
+          "questionCode": "MCA_MCS225_2025_DEC_SET1_Q8C"
+        },
+        {
+          "qNum": "8d",
+          "questionCode": "MCA_MCS225_2025_DEC_SET1_Q8D"
+        }
+      ],
+      "note": "Answer any five questions. All questions carry equal marks."
+    },
+    {
+      "id": "mcs225_2025_jun",
+      "year": 2025,
+      "session": "June, 2025",
+      "items": [
+        {
+          "qNum": "1",
+          "questionCode": "MCA_MCS225_2025_JUN_SET1_Q1"
+        },
+        {
+          "qNum": "1a",
+          "questionCode": "MCA_MCS225_2025_JUN_SET1_Q1A"
+        },
+        {
+          "qNum": "1b",
+          "questionCode": "MCA_MCS225_2025_JUN_SET1_Q1B"
+        },
+        {
+          "qNum": "1c",
+          "questionCode": "MCA_MCS225_2025_JUN_SET1_Q1C"
+        },
+        {
+          "qNum": "1d",
+          "questionCode": "MCA_MCS225_2025_JUN_SET1_Q1D"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCS225_2025_JUN_SET1_Q2"
+        },
+        {
+          "qNum": "3",
+          "questionCode": "MCA_MCS225_2025_JUN_SET1_Q3"
+        },
+        {
+          "qNum": "4",
+          "questionCode": "MCA_MCS225_2025_JUN_SET1_Q4"
+        },
+        {
+          "qNum": "5",
+          "questionCode": "MCA_MCS225_2025_JUN_SET1_Q5"
+        },
+        {
+          "qNum": "6",
+          "questionCode": "MCA_MCS225_2025_JUN_SET1_Q6"
+        },
+        {
+          "qNum": "7",
+          "questionCode": "MCA_MCS225_2025_JUN_SET1_Q7"
+        },
+        {
+          "qNum": "8",
+          "questionCode": "MCA_MCS225_2025_JUN_SET1_Q8"
+        },
+        {
+          "qNum": "8a",
+          "questionCode": "MCA_MCS225_2025_JUN_SET1_Q8A"
+        },
+        {
+          "qNum": "8b",
+          "questionCode": "MCA_MCS225_2025_JUN_SET1_Q8B"
+        },
+        {
+          "qNum": "8c",
+          "questionCode": "MCA_MCS225_2025_JUN_SET1_Q8C"
+        },
+        {
+          "qNum": "8d",
+          "questionCode": "MCA_MCS225_2025_JUN_SET1_Q8D"
+        }
+      ],
+      "note": "(i) Attempt any five questions.\n(ii) All questions carry equal marks."
+    },
+    {
+      "id": "mcs225_2026_jun",
+      "year": 2026,
+      "session": "June, 2026",
+      "items": [
+        {
+          "qNum": "1",
+          "questionCode": "MCA_MCS225_2026_JUN_SET1_Q1"
+        },
+        {
+          "qNum": "2",
+          "questionCode": "MCA_MCS225_2026_JUN_SET1_Q2"
+        },
+        {
+          "qNum": "3",
+          "questionCode": "MCA_MCS225_2026_JUN_SET1_Q3"
+        },
+        {
+          "qNum": "4",
+          "questionCode": "MCA_MCS225_2026_JUN_SET1_Q4"
+        },
+        {
+          "qNum": "5",
+          "questionCode": "MCA_MCS225_2026_JUN_SET1_Q5"
+        },
+        {
+          "qNum": "6",
+          "questionCode": "MCA_MCS225_2026_JUN_SET1_Q6"
+        },
+        {
+          "qNum": "7",
+          "questionCode": "MCA_MCS225_2026_JUN_SET1_Q7"
+        },
+        {
+          "qNum": "8",
+          "questionCode": "MCA_MCS225_2026_JUN_SET1_Q8"
+        }
+      ],
+      "note": "(i) Attempt any five questions. (ii) All questions carry equal marks."
+    }
+  ],
+  "questions": {
+    "MCA_MCS225_2022_DEC_SET1_Q1": {
+      "nature": "NUMERICAL",
+      "marks": 20,
+      "media": [
+        {
+          "id": "m1",
+          "diagramId": "DIAG_001"
+        }
+      ]
+    },
+    "MCA_MCS225_2022_DEC_SET1_Q2": {},
+    "MCA_MCS225_2022_DEC_SET1_Q3": {},
+    "MCA_MCS225_2022_DEC_SET1_Q4": {},
+    "MCA_MCS225_2022_DEC_SET1_Q5": {},
+    "MCA_MCS225_2022_DEC_SET1_Q6": {},
+    "MCA_MCS225_2022_DEC_SET1_Q7": {},
+    "MCA_MCS225_2022_DEC_SET1_Q8": {},
+    "MCA_MCS225_2022_JUN_SET1_Q1": {
+      "nature": "NUMERICAL",
+      "marks": 20,
+      "marksLabel": "20",
+      "media": [
+        {
+          "id": "m1",
+          "diagramId": "DIAG_002"
+        }
+      ]
+    },
+    "MCA_MCS225_2022_JUN_SET1_Q2": {},
+    "MCA_MCS225_2022_JUN_SET1_Q3": {},
+    "MCA_MCS225_2022_JUN_SET1_Q4": {},
+    "MCA_MCS225_2022_JUN_SET1_Q5": {},
+    "MCA_MCS225_2022_JUN_SET1_Q6": {},
+    "MCA_MCS225_2022_JUN_SET1_Q7": {},
+    "MCA_MCS225_2022_JUN_SET1_Q8": {},
+    "MCA_MCS225_2023_DEC_SET1_Q1": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2023_DEC_SET1_Q2": {
+      "marks": 20,
+      "marksLabel": "4×5=20"
+    },
+    "MCA_MCS225_2023_DEC_SET1_Q2A": {},
+    "MCA_MCS225_2023_DEC_SET1_Q2B": {},
+    "MCA_MCS225_2023_DEC_SET1_Q2C": {},
+    "MCA_MCS225_2023_DEC_SET1_Q2D": {},
+    "MCA_MCS225_2023_DEC_SET1_Q3": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2023_DEC_SET1_Q4": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2023_DEC_SET1_Q5": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2023_DEC_SET1_Q6": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2023_DEC_SET1_Q7": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2023_DEC_SET1_Q8": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2023_JUN_SET1_Q1": {
+      "marks": 20,
+      "marksLabel": "5×4=20"
+    },
+    "MCA_MCS225_2023_JUN_SET1_Q1A": {},
+    "MCA_MCS225_2023_JUN_SET1_Q1B": {},
+    "MCA_MCS225_2023_JUN_SET1_Q1C": {},
+    "MCA_MCS225_2023_JUN_SET1_Q1D": {},
+    "MCA_MCS225_2023_JUN_SET1_Q2": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2023_JUN_SET1_Q3": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2023_JUN_SET1_Q4": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2023_JUN_SET1_Q5": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2023_JUN_SET1_Q6": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2023_JUN_SET1_Q7": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2023_JUN_SET1_Q8": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2024_DEC_SET1_Q1": {
+      "marks": 20,
+      "marksLabel": "4×5=20"
+    },
+    "MCA_MCS225_2024_DEC_SET1_Q1A": {},
+    "MCA_MCS225_2024_DEC_SET1_Q1B": {},
+    "MCA_MCS225_2024_DEC_SET1_Q1C": {},
+    "MCA_MCS225_2024_DEC_SET1_Q1D": {},
+    "MCA_MCS225_2024_DEC_SET1_Q1E": {},
+    "MCA_MCS225_2024_DEC_SET1_Q2": {
+      "marks": 20,
+      "marksLabel": "5×4=20"
+    },
+    "MCA_MCS225_2024_DEC_SET1_Q2A": {},
+    "MCA_MCS225_2024_DEC_SET1_Q2B": {},
+    "MCA_MCS225_2024_DEC_SET1_Q2C": {},
+    "MCA_MCS225_2024_DEC_SET1_Q2D": {},
+    "MCA_MCS225_2024_DEC_SET1_Q3": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2024_DEC_SET1_Q4A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS225_2024_DEC_SET1_Q4B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS225_2024_DEC_SET1_Q5": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2024_DEC_SET1_Q6": {
+      "nature": "NUMERICAL",
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2024_DEC_SET1_Q7": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2024_DEC_SET1_Q8": {
+      "marks": 20,
+      "marksLabel": "4×5=20"
+    },
+    "MCA_MCS225_2024_JUN_SET1_Q1": {
+      "nature": "NUMERICAL",
+      "marks": 20,
+      "marksLabel": "4×5=20",
+      "media": [
+        {
+          "id": "m1",
+          "diagramId": "DIAG_003"
+        },
+        {
+          "id": "m2",
+          "diagramId": "DIAG_004"
+        }
+      ]
+    },
+    "MCA_MCS225_2024_JUN_SET1_Q2": {
+      "marks": 20,
+      "marksLabel": "5+5+10"
+    },
+    "MCA_MCS225_2024_JUN_SET1_Q3": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2024_JUN_SET1_Q4": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2024_JUN_SET1_Q5": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2024_JUN_SET1_Q6": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2024_JUN_SET1_Q7": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2024_JUN_SET1_Q8": {
+      "marks": 20,
+      "marksLabel": "4×5=20"
+    },
+    "MCA_MCS225_2024_JUN_SET1_Q8A": {},
+    "MCA_MCS225_2024_JUN_SET1_Q8B": {},
+    "MCA_MCS225_2024_JUN_SET1_Q8C": {},
+    "MCA_MCS225_2024_JUN_SET1_Q8D": {},
+    "MCA_MCS225_2025_DEC_SET1_Q1": {
+      "marks": 20,
+      "marksLabel": "4×5=20"
+    },
+    "MCA_MCS225_2025_DEC_SET1_Q1A": {},
+    "MCA_MCS225_2025_DEC_SET1_Q1B": {},
+    "MCA_MCS225_2025_DEC_SET1_Q1C": {},
+    "MCA_MCS225_2025_DEC_SET1_Q1D": {},
+    "MCA_MCS225_2025_DEC_SET1_Q2": {
+      "marks": 20,
+      "marksLabel": "10+10"
+    },
+    "MCA_MCS225_2025_DEC_SET1_Q3": {
+      "marks": 20,
+      "marksLabel": "4×5=20"
+    },
+    "MCA_MCS225_2025_DEC_SET1_Q3A": {},
+    "MCA_MCS225_2025_DEC_SET1_Q3B": {},
+    "MCA_MCS225_2025_DEC_SET1_Q3C": {},
+    "MCA_MCS225_2025_DEC_SET1_Q3D": {},
+    "MCA_MCS225_2025_DEC_SET1_Q4": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2025_DEC_SET1_Q5A": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS225_2025_DEC_SET1_Q5B": {
+      "marks": 10,
+      "marksLabel": "10"
+    },
+    "MCA_MCS225_2025_DEC_SET1_Q6": {
+      "marks": 20,
+      "marksLabel": "10+10"
+    },
+    "MCA_MCS225_2025_DEC_SET1_Q6A": {},
+    "MCA_MCS225_2025_DEC_SET1_Q6B": {},
+    "MCA_MCS225_2025_DEC_SET1_Q7": {
+      "marks": 20,
+      "marksLabel": "10+10"
+    },
+    "MCA_MCS225_2025_DEC_SET1_Q8": {
+      "marks": 20,
+      "marksLabel": "4×5=20"
+    },
+    "MCA_MCS225_2025_DEC_SET1_Q8A": {},
+    "MCA_MCS225_2025_DEC_SET1_Q8B": {},
+    "MCA_MCS225_2025_DEC_SET1_Q8C": {},
+    "MCA_MCS225_2025_DEC_SET1_Q8D": {},
+    "MCA_MCS225_2025_JUN_SET1_Q1": {
+      "marks": 20,
+      "marksLabel": "4×5=20"
+    },
+    "MCA_MCS225_2025_JUN_SET1_Q1A": {},
+    "MCA_MCS225_2025_JUN_SET1_Q1B": {},
+    "MCA_MCS225_2025_JUN_SET1_Q1C": {},
+    "MCA_MCS225_2025_JUN_SET1_Q1D": {},
+    "MCA_MCS225_2025_JUN_SET1_Q2": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2025_JUN_SET1_Q3": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2025_JUN_SET1_Q4": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2025_JUN_SET1_Q5": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2025_JUN_SET1_Q6": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2025_JUN_SET1_Q7": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2025_JUN_SET1_Q8": {
+      "marks": 20,
+      "marksLabel": "4×5=20"
+    },
+    "MCA_MCS225_2025_JUN_SET1_Q8A": {},
+    "MCA_MCS225_2025_JUN_SET1_Q8B": {},
+    "MCA_MCS225_2025_JUN_SET1_Q8C": {},
+    "MCA_MCS225_2025_JUN_SET1_Q8D": {},
+    "MCA_MCS225_2026_JUN_SET1_Q1": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2026_JUN_SET1_Q2": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2026_JUN_SET1_Q3": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2026_JUN_SET1_Q4": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2026_JUN_SET1_Q5": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2026_JUN_SET1_Q6": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2026_JUN_SET1_Q7": {
+      "marks": 20,
+      "marksLabel": "20"
+    },
+    "MCA_MCS225_2026_JUN_SET1_Q8": {
+      "marks": 20,
+      "marksLabel": "4×5=20"
+    }
+  }
+}

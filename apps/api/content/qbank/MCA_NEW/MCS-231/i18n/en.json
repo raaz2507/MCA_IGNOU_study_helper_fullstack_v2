@@ -1,0 +1,290 @@
+{
+  "MCA_MCS231_2022_DEC_SET1_Q1A": {
+    "question": "What is Frequency Division Multiplexing (FDM) ? What are its advantages, disadvantages and applications ?"
+  },
+  "MCA_MCS231_2022_DEC_SET1_Q1B": {
+    "question": "What is GPRS ? Explain its features. Also, list the services offered by it."
+  },
+  "MCA_MCS231_2022_DEC_SET1_Q1C": {
+    "question": "What is LTE ? Explain its features."
+  },
+  "MCA_MCS231_2022_DEC_SET1_Q1D": {
+    "question": "Write a short note on the Adhoc Networks."
+  },
+  "MCA_MCS231_2022_DEC_SET1_Q2A": {
+    "question": "What is a cellular network ? Explain its various components."
+  },
+  "MCA_MCS231_2022_DEC_SET1_Q2B": {
+    "question": "Explain mobile computing architecture with the help of a diagram."
+  },
+  "MCA_MCS231_2022_DEC_SET1_Q3A": {
+    "question": "List any five applications of mobile computing."
+  },
+  "MCA_MCS231_2022_DEC_SET1_Q3B": {
+    "question": "Explain J2EE architecture."
+  },
+  "MCA_MCS231_2022_DEC_SET1_Q4A": {
+    "question": "Explain the functions of a mobile operating system."
+  },
+  "MCA_MCS231_2022_DEC_SET1_Q4B": {
+    "question": "Explain the features of an integrated development platform for mobile apps."
+  },
+  "MCA_MCS231_2022_DEC_SET1_Q5A": {
+    "question": "Explain the features of iOS."
+  },
+  "MCA_MCS231_2022_DEC_SET1_Q5B": {
+    "question": "Explain the features of XML."
+  },
+  "MCA_MCS231_2023_DEC_SET1_Q1A": {
+    "question": "What is Time Division Multiplexing (TDM) ? What are its advantages, disadvantages and applications ?"
+  },
+  "MCA_MCS231_2023_DEC_SET1_Q1B": {
+    "question": "What is a Cellular Network ? Under what conditions frequency reuse is possible by different cells in the network ?"
+  },
+  "MCA_MCS231_2023_DEC_SET1_Q1C": {
+    "question": "What are Smart Sensors ? What are the instances where mobile devices interact with their surroundings with the help of sensors ?"
+  },
+  "MCA_MCS231_2023_DEC_SET1_Q1D": {
+    "question": "Write a short note on Mobile Device Database Management."
+  },
+  "MCA_MCS231_2023_DEC_SET1_Q2A": {
+    "question": "List various steps in the development of a Mobile App. What are the various components of an Enterprise Mobile Application ?"
+  },
+  "MCA_MCS231_2023_DEC_SET1_Q2B": {
+    "question": "Write a short note on XML."
+  },
+  "MCA_MCS231_2023_DEC_SET1_Q3A": {
+    "question": "What is J2ME ? Explain main components of J2ME."
+  },
+  "MCA_MCS231_2023_DEC_SET1_Q3B": {
+    "question": "Write a short note on Android."
+  },
+  "MCA_MCS231_2023_DEC_SET1_Q4A": {
+    "question": "Explain the features of integrated development platforms that are used for Mobile App development."
+  },
+  "MCA_MCS231_2023_DEC_SET1_Q4B": {
+    "question": "Explain any five features of Mobile Communications."
+  },
+  "MCA_MCS231_2023_DEC_SET1_Q5A": {
+    "question": "Explain the design considerations for Mobile Computing."
+  },
+  "MCA_MCS231_2023_DEC_SET1_Q5B": {
+    "question": "Write a short note on Smart Appliances."
+  },
+  "MCA_MCS231_2023_JUN_SET1_Q1A": {
+    "question": "What is Time Division Multiplexing (TDM) ? What are the advantages, disadvantages and applications ?"
+  },
+  "MCA_MCS231_2023_JUN_SET1_Q1B": {
+    "question": "What is GSM technology ? Explain its advantages and disadvantages."
+  },
+  "MCA_MCS231_2023_JUN_SET1_Q1C": {
+    "question": "What is a 4G network ? Explain its features."
+  },
+  "MCA_MCS231_2023_JUN_SET1_Q1D": {
+    "question": "What is WIMAX ? Explain its features."
+  },
+  "MCA_MCS231_2023_JUN_SET1_Q2A": {
+    "question": "What is Data Synchronization ? Explain it."
+  },
+  "MCA_MCS231_2023_JUN_SET1_Q2B": {
+    "question": "Write a short note on Mobile Commerce."
+  },
+  "MCA_MCS231_2023_JUN_SET1_Q3A": {
+    "question": "Draw and explain Android architecture."
+  },
+  "MCA_MCS231_2023_JUN_SET1_Q3B": {
+    "question": "Explain various components of J2ME."
+  },
+  "MCA_MCS231_2023_JUN_SET1_Q4A": {
+    "question": "What is guided transmission ? How does it differ from unguided transmission ? Give example(s)."
+  },
+  "MCA_MCS231_2023_JUN_SET1_Q4B": {
+    "question": "Explain any two reasons for weakening of figural strength after transmission."
+  },
+  "MCA_MCS231_2023_JUN_SET1_Q5A": {
+    "question": "What is an antenna ? What is its functionality ? On what factor(s) does its size depend on ?"
+  },
+  "MCA_MCS231_2023_JUN_SET1_Q5B": {
+    "question": "What is CDMA ? How does it differ from GSM ?"
+  },
+  "MCA_MCS231_2024_DEC_SET1_Q1A": {
+    "question": "What do you understand by mobility in mobile computing ? Explain different features of mobile computing."
+  },
+  "MCA_MCS231_2024_DEC_SET1_Q1B": {
+    "question": "Explain GPRS along with its features. Describe the services offered by GPRS."
+  },
+  "MCA_MCS231_2024_DEC_SET1_Q1C": {
+    "question": "“Mobile computing often involves the use of TCP and UDP.” Compare and contrast these two protocols."
+  },
+  "MCA_MCS231_2024_DEC_SET1_Q1D": {
+    "question": "Write a short note about cells used in GSM. Explain the features of GSM."
+  },
+  "MCA_MCS231_2024_DEC_SET1_Q2A": {
+    "question": "Draw a neat diagram for mobile computing architecture. Briefly explain it."
+  },
+  "MCA_MCS231_2024_DEC_SET1_Q2B": {
+    "question": "Elaborate the process of handing over control of a mobile device to a neighbouring cell. Discuss Soft Handover and Hard Handover."
+  },
+  "MCA_MCS231_2024_DEC_SET1_Q3A": {
+    "question": "Explain the features of 5G Network.\n\nDescribe its advantages."
+  },
+  "MCA_MCS231_2024_DEC_SET1_Q3B": {
+    "question": "Explain Mobile Device Data Store methods."
+  },
+  "MCA_MCS231_2024_DEC_SET1_Q4A": {
+    "question": "Explain the objective of mobile IP. Explain the working of mobile IP with the help of a diagram."
+  },
+  "MCA_MCS231_2024_DEC_SET1_Q4B": {
+    "question": "Describe the concept of mobile cloud computing and its advantages for users."
+  },
+  "MCA_MCS231_2024_DEC_SET1_Q5A": {
+    "question": "Explain data replication methods."
+  },
+  "MCA_MCS231_2024_DEC_SET1_Q5B": {
+    "question": "Explain thick and thin client architectures."
+  },
+  "MCA_MCS231_2024_JUN_SET1_Q1A": {
+    "question": "What is Wavelength Division Multiplexing ? What are its advantages, disadvantages and applications ?"
+  },
+  "MCA_MCS231_2024_JUN_SET1_Q1B": {
+    "question": "Explain WLAN Wi-Fi IEEE 802.11x networks."
+  },
+  "MCA_MCS231_2024_JUN_SET1_Q1C": {
+    "question": "What are Actuators ? Give some examples of Actuators found in Robots."
+  },
+  "MCA_MCS231_2024_JUN_SET1_Q1D": {
+    "question": "Explain the architecture patterns for mobile device data store methods."
+  },
+  "MCA_MCS231_2024_JUN_SET1_Q2A": {
+    "question": "Explain the architecture of a content management application."
+  },
+  "MCA_MCS231_2024_JUN_SET1_Q2B": {
+    "question": "What do you mean by XML parsing ? Explain with an example."
+  },
+  "MCA_MCS231_2024_JUN_SET1_Q3A": {
+    "question": "Explain the architecture of J2EE."
+  },
+  "MCA_MCS231_2024_JUN_SET1_Q3B": {
+    "question": "Write a short note on SWIFT."
+  },
+  "MCA_MCS231_2024_JUN_SET1_Q4A": {
+    "question": "Explain the architecture of iOS."
+  },
+  "MCA_MCS231_2024_JUN_SET1_Q4B": {
+    "question": "Explain various phases of development process of a mobile application."
+  },
+  "MCA_MCS231_2024_JUN_SET1_Q5A": {
+    "question": "What is GPRS ? Explain its features."
+  },
+  "MCA_MCS231_2024_JUN_SET1_Q5B": {
+    "question": "What are adhoc networks ? Explain their advantages."
+  },
+  "MCA_MCS231_2025_DEC_SET1_Q1A": {
+    "question": "What is Wavelength Division Multiplexing (WDM) ? What are its advantages, disadvantages and applications ?"
+  },
+  "MCA_MCS231_2025_DEC_SET1_Q1B": {
+    "question": "What is a Cellular Network ? Under what conditions frequency reuse is possible by different cells in the network ?\n\nA–34/MCS–231 P. T. O."
+  },
+  "MCA_MCS231_2025_DEC_SET1_Q1C": {
+    "question": "What is a 4G Network ? How does it differ from a 3G Network ? What are its advantages ? Also, explain its features."
+  },
+  "MCA_MCS231_2025_DEC_SET1_Q1D": {
+    "question": "What are Adhoc Networks ? Explain their features. Also, explain their advantages and disadvantages."
+  },
+  "MCA_MCS231_2025_DEC_SET1_Q2A": {
+    "question": "Explain Mobile Computing Architecture with the help of a diagram."
+  },
+  "MCA_MCS231_2025_DEC_SET1_Q2B": {
+    "question": "Explain the functions of a Mobile Operating System."
+  },
+  "MCA_MCS231_2025_DEC_SET1_Q3A": {
+    "question": "What are actuators ? Give some examples of actuators, found in Robots."
+  },
+  "MCA_MCS231_2025_DEC_SET1_Q3B": {
+    "question": "What do you mean by XML parsing ? Explain with an example."
+  },
+  "MCA_MCS231_2025_DEC_SET1_Q4A": {
+    "question": "Explain the features of an Integrated Development Platform for Mobile Apps."
+  },
+  "MCA_MCS231_2025_DEC_SET1_Q4B": {
+    "question": "Explain the features of iOS."
+  },
+  "MCA_MCS231_2025_DEC_SET1_Q5A": {
+    "question": "What is CDMA ? How does it differ from GSM ?"
+  },
+  "MCA_MCS231_2025_DEC_SET1_Q5B": {
+    "question": "What is an antenna ? What is its functionality ? On what factor(s) does its size depend ?"
+  },
+  "MCA_MCS231_2025_JUN_SET1_Q1A": {
+    "question": "Discuss the design considerations for mobile computing with a focus on operating system considerations and their impact."
+  },
+  "MCA_MCS231_2025_JUN_SET1_Q1B": {
+    "question": "Define WDM. Describe its advantages, disadvantages along with applications."
+  },
+  "MCA_MCS231_2025_JUN_SET1_Q1C": {
+    "question": "What is Wireless Application Protocol (WAP) ? How does it work ? Discuss WAP Protocol stack."
+  },
+  "MCA_MCS231_2025_JUN_SET1_Q1D": {
+    "question": "With reference to Smart Client Architecture, explain the following approaches :\n(i) Thick Client Architecture\n(ii) Thin Client Architecture"
+  },
+  "MCA_MCS231_2025_JUN_SET1_Q2A": {
+    "question": "Describe the working of three-way handshake in TCP-protocol and give its key features."
+  },
+  "MCA_MCS231_2025_JUN_SET1_Q2B": {
+    "question": "Draw the diagram to depict the process of End-to-End connection in Mobile TCP. Give advantages of Mobile TCP."
+  },
+  "MCA_MCS231_2025_JUN_SET1_Q3A": {
+    "question": "List and explain mobile device data store methods, briefly."
+  },
+  "MCA_MCS231_2025_JUN_SET1_Q3B": {
+    "question": "Define virtual network. Explain the types of virtual network and give its advantages."
+  },
+  "MCA_MCS231_2025_JUN_SET1_Q4A": {
+    "question": "Explain three-tier architecture for mobile computing."
+  },
+  "MCA_MCS231_2025_JUN_SET1_Q4B": {
+    "question": "Explain the types of synchronization methods between mobile client and remote server."
+  },
+  "MCA_MCS231_2025_JUN_SET1_Q5A": {
+    "question": "Compare and contrast the features and advantages of FDM and TDM in the context to mobile communication."
+  },
+  "MCA_MCS231_2025_JUN_SET1_Q5B": {
+    "question": "Elaborate the method used for dynamic grouping of mobile devices to improve performance and to optimize the energy consumption."
+  },
+  "MCA_MCS231_2026_JUN_SET1_Q1A": {
+    "question": "Explain the purpose of multiplexing in mobile communication. Describe the types of multiplexing."
+  },
+  "MCA_MCS231_2026_JUN_SET1_Q1B": {
+    "question": "Discuss the features and services offered by General Packet Radio Service (GPRS)."
+  },
+  "MCA_MCS231_2026_JUN_SET1_Q1C": {
+    "question": "Explain the types of virtual network and give their advantages."
+  },
+  "MCA_MCS231_2026_JUN_SET1_Q1D": {
+    "question": "Discuss the advantages of data synchronization in mobile devices and explain common data synchronization formats."
+  },
+  "MCA_MCS231_2026_JUN_SET1_Q2A": {
+    "question": "Describe the process of establishing communication via call from mobile to PSTN and mobile to mobile."
+  },
+  "MCA_MCS231_2026_JUN_SET1_Q2B": {
+    "question": "Discuss the design considerations for mobile computing in view of operating system and its impact on application development."
+  },
+  "MCA_MCS231_2026_JUN_SET1_Q3A": {
+    "question": "Explain components of IP Security (IP-Sec.). How it enhances the security in mobile networks ?"
+  },
+  "MCA_MCS231_2026_JUN_SET1_Q3B": {
+    "question": "Describe the improvements, 4G bring to mobile networks. Discuss advantages of 4G."
+  },
+  "MCA_MCS231_2026_JUN_SET1_Q4A": {
+    "question": "Discuss the challenges associated with mobile device database management. Describe mobile device data storage methods."
+  },
+  "MCA_MCS231_2026_JUN_SET1_Q4B": {
+    "question": "Explain how VoIP works and its significance in mobile networks."
+  },
+  "MCA_MCS231_2026_JUN_SET1_Q5A": {
+    "question": "Draw diagram for End to End TCP connection and explain the steps of snooping TCP."
+  },
+  "MCA_MCS231_2026_JUN_SET1_Q5B": {
+    "question": "Describe Smart Client Architecture with the help of a diagram and explain its key principle."
+  }
+}

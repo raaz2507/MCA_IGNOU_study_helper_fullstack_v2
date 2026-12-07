@@ -1,0 +1,342 @@
+{
+  "DIAG_001": {
+    "kind": "table",
+    "rows": [
+      [
+        "Capital",
+        "",
+        "5,59,380"
+      ],
+      [
+        "Plant and Machinery",
+        "3,30,000",
+        ""
+      ],
+      [
+        "Fixtures and Fittings",
+        "10,320",
+        ""
+      ],
+      [
+        "Fuel and Power for factory",
+        "3,252",
+        ""
+      ],
+      [
+        "Office Salaries",
+        "22,470",
+        ""
+      ],
+      [
+        "Electric expense of factory",
+        "2,352",
+        ""
+      ],
+      [
+        "Travelling exp.",
+        "5,550",
+        ""
+      ],
+      [
+        "Carriage on Sales",
+        "5,760",
+        ""
+      ],
+      [
+        "Cash at bank",
+        "13,470",
+        ""
+      ],
+      [
+        "Cash in hand",
+        "408",
+        ""
+      ],
+      [
+        "Debtors",
+        "2,86,800",
+        ""
+      ],
+      [
+        "Purchases",
+        "4,99,740",
+        ""
+      ],
+      [
+        "Factory wages",
+        "59,490",
+        ""
+      ],
+      [
+        "Rent and Rates",
+        "10,590",
+        ""
+      ],
+      [
+        "Office expenses",
+        "16,668",
+        ""
+      ],
+      [
+        "Carriage on purchase",
+        "5,382",
+        ""
+      ],
+      [
+        "Discount",
+        "2,532",
+        ""
+      ],
+      [
+        "Drawings",
+        "40,920",
+        ""
+      ],
+      [
+        "Stock as on 1/04/2021",
+        "1,30,350",
+        ""
+      ],
+      [
+        "Manufacturing expenses",
+        "16,080",
+        ""
+      ],
+      [
+        "Sales",
+        "",
+        "7,57,062"
+      ],
+      [
+        "Sales Return",
+        "44,532",
+        ""
+      ],
+      [
+        "Creditors",
+        "",
+        "1,36,080"
+      ],
+      [
+        "Purchase Returns",
+        "",
+        "19,032"
+      ],
+      [
+        "Bills Payable",
+        "",
+        "38,532"
+      ],
+      [
+        "Insurance",
+        "3,420",
+        ""
+      ],
+      [
+        "Total",
+        "15,10,086",
+        "15,10,086"
+      ]
+    ],
+    "headerRows": [
+      [
+        {
+          "text": ""
+        },
+        {
+          "text": "Dr."
+        },
+        {
+          "text": "Cr."
+        }
+      ],
+      [
+        {
+          "text": "Particulars"
+        },
+        {
+          "text": "Amount (₹)"
+        },
+        {
+          "text": "Amount (₹)"
+        }
+      ]
+    ]
+  },
+  "DIAG_002": {
+    "kind": "table",
+    "headers": [
+      "Particulars",
+      "Amount (Dr.) (₹)",
+      "Particulars",
+      "Amount (Cr.) (₹)"
+    ],
+    "rows": [
+      [
+        "Stock",
+        "48,000",
+        "Bank loan",
+        "13,200"
+      ],
+      [
+        "Building",
+        "72,000",
+        "Creditors",
+        "34,800"
+      ],
+      [
+        "Debtors",
+        "51,000",
+        "Capital",
+        "96,000"
+      ],
+      [
+        "Machinery",
+        "30,000",
+        "Sales",
+        "3,90,000"
+      ],
+      [
+        "Drawings",
+        "12,000",
+        "Discount",
+        "1,200"
+      ],
+      [
+        "Purchases",
+        "2,70,000",
+        "Purchases returns",
+        "2,400"
+      ],
+      [
+        "Insurance",
+        "4,500",
+        "Commission",
+        "2,250"
+      ],
+      [
+        "Trade Expenses",
+        "10,800",
+        "Provision for bad debts",
+        "1,200"
+      ],
+      [
+        "Sales return",
+        "1,800",
+        "Bills payable",
+        "6,000"
+      ],
+      [
+        "Salaries",
+        "24,600",
+        "",
+        ""
+      ],
+      [
+        "Carriage inwards",
+        "3,750",
+        "",
+        ""
+      ],
+      [
+        "Bad Debts",
+        "900",
+        "",
+        ""
+      ],
+      [
+        "Bills receivable",
+        "13,500",
+        "",
+        ""
+      ],
+      [
+        "Cash",
+        "4,200",
+        "",
+        ""
+      ],
+      [
+        "",
+        "5,47,050",
+        "",
+        "5,47,050"
+      ]
+    ]
+  },
+  "DIAG_003": {
+    "kind": "table",
+    "title": "Balance Sheet as at 31st March, 2023",
+    "headers": [
+      "",
+      "₹"
+    ],
+    "rows": [
+      [
+        "Equity Share Capital",
+        "20,00,000"
+      ],
+      [
+        "10% Preference Share Capital",
+        "4,00,000"
+      ],
+      [
+        "Reserve Fund",
+        "16,00,000"
+      ],
+      [
+        "9% Debentures",
+        "8,00,000"
+      ],
+      [
+        "Sundry Creditors",
+        "12,00,000"
+      ],
+      [
+        "Profit and Loss A/c :\n2021-22       40,000\n2022-23     8,00,000",
+        "8,40,000"
+      ],
+      [
+        "Total",
+        "68,40,000"
+      ]
+    ]
+  },
+  "DIAG_004": {
+    "kind": "table",
+    "headers": [
+      "",
+      "₹"
+    ],
+    "rows": [
+      [
+        "Fixed Assets",
+        "35,00,000"
+      ],
+      [
+        "Investments",
+        "10,00,000"
+      ],
+      [
+        "Stock",
+        "12,00,000"
+      ],
+      [
+        "Sundry Debtors",
+        "5,40,000"
+      ],
+      [
+        "Bank Balance",
+        "2,80,000"
+      ],
+      [
+        "Preliminary Expenses",
+        "3,20,000"
+      ],
+      [
+        "Total",
+        "68,40,000"
+      ]
+    ]
+  }
+}

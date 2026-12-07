@@ -1,0 +1,42 @@
+{
+  "brand": {
+    "tagline": "Your MCA study companion"
+  },
+  "nav": {
+    "home": "Home",
+    "resources": "Resources",
+    "progress": "My Progress",
+    "backup": "Backup & Restore",
+    "about": "About",
+    "mobileProgress": "Progress",
+    "mobileBackup": "Backup",
+    "login": "Login",
+    "logout": "Logout"
+  },
+  "home": {
+    "open": "Open",
+    "programmeGuide": "Programme Guide",
+    "semestersCount": "{{count}} Semesters",
+    "subjectsCount": "{{count}} Subjects"
+  },
+  "resources": {
+    "studyResources": "Study Resources",
+    "semester": "Semester",
+    "type": "Type",
+    "all": "All",
+    "theory": "Theory",
+    "practical": "Practical",
+    "project": "Project",
+    "semLabel": "Sem {{num}}"
+  },
+  "card": {
+    "questionPapers": "{{count}} Question Papers",
+    "videoLectures": "Video Lectures",
+    "videosCount": "{{count}} Videos",
+    "studyMaterial": "Study Material",
+    "blocksUnits": "{{blocks}} Blocks • {{units}} Units",
+    "pdf": "PDF",
+    "html": "HTML",
+    "qbank": "Q-Bank"
+  }
+}

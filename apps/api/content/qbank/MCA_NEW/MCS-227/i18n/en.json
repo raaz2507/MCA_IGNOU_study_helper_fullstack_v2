@@ -1,0 +1,401 @@
+{
+  "MCA_MCS227_2022_DEC_SET1_Q1A": {
+    "question": "What is resource provisioning in cloud computing ? Explain the static and dynamic approaches of resource provisioning. Mention their advantages and disadvantages."
+  },
+  "MCA_MCS227_2022_DEC_SET1_Q1B": {
+    "question": "Define Load Balancing. Explain the following algorithms with reference to load balancing :\n(i) Static algorithm approach\n(ii) Weighted Round Robin"
+  },
+  "MCA_MCS227_2022_DEC_SET1_Q1C": {
+    "question": "Discuss the following baseline technologies of IoT :\n(i) Security in IoT\n(ii) IoT Analytics\n(iii) IoT Processors\n(iv) IoT Standards and Ecosystems"
+  },
+  "MCA_MCS227_2022_DEC_SET1_Q1D": {
+    "question": "Define Edge Computing. Draw a block diagram of Cloud-Fog-Edge collaboration and explain all its layers."
+  },
+  "MCA_MCS227_2022_DEC_SET1_Q2A": {
+    "question": "What is scalability in Cloud Computing ? Explain the following strategies of scaling :\n(i) Proactive Scaling\n(ii) Reactive Scaling"
+  },
+  "MCA_MCS227_2022_DEC_SET1_Q2B": {
+    "question": "Define VM (Virtual Machine) sizing. Discuss the two ways to do VM sizing."
+  },
+  "MCA_MCS227_2022_DEC_SET1_Q2C": {
+    "question": "Mention any five applications of Cloud Computing."
+  },
+  "MCA_MCS227_2022_DEC_SET1_Q3A": {
+    "question": "Define a sensor with reference to an IoT device. Explain various characteristics of sensors. Also, mention and explain any four classifications of sensors."
+  },
+  "MCA_MCS227_2022_DEC_SET1_Q3B": {
+    "question": "Explain the following computing components used in laboratories of IoT/Cloud :\n(i) Arduino\n(ii) Raspberry Pi"
+  },
+  "MCA_MCS227_2022_DEC_SET1_Q4A": {
+    "question": "Discuss the following Service Delivery Models of Cloud, with an example for each :\n(i) Platform as a Service (PaaS)\n(ii) Infrastructure as a Service (IaaS)"
+  },
+  "MCA_MCS227_2022_DEC_SET1_Q4B": {
+    "question": "“Cloud Computing offers a variety of deployment models, a network connection viewpoint will be used to examine Cloud deployment models and their accessible components.” With reference to this statement, discuss the following types of network connectivities :\n(i) Public Inter Cloud Networking\n(ii) Private Intra Cloud Networking"
+  },
+  "MCA_MCS227_2022_DEC_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS227_2022_DEC_SET1_Q5A": {
+    "question": "Applications of Fog Computing"
+  },
+  "MCA_MCS227_2022_DEC_SET1_Q5B": {
+    "question": "Desktop Level Virtualization"
+  },
+  "MCA_MCS227_2022_DEC_SET1_Q5C": {
+    "question": "Actuator and its any three types"
+  },
+  "MCA_MCS227_2022_DEC_SET1_Q5D": {
+    "question": "Zigbee, NFC and RFID connectivity technologies used in IoT applications"
+  },
+  "MCA_MCS227_2022_JUN_SET1_Q1A": {
+    "question": "Define Cloud Computing. List and explain the four categories of cloud deployment models."
+  },
+  "MCA_MCS227_2022_JUN_SET1_Q1B": {
+    "question": "Define resource sharing in cloud computing. Explain the implementation of single tenancy and multi-tenancy types of resource sharing in cloud computing."
+  },
+  "MCA_MCS227_2022_JUN_SET1_Q1C": {
+    "question": "What is Internet of Things (IoT) ? What are the characteristics ? Also explain industrial IoT, infrastructure IoT and internet of military things (IoMT) categories of IoT."
+  },
+  "MCA_MCS227_2022_JUN_SET1_Q1D": {
+    "question": "Explain the differences between Fog computing and Edge computing. Draw the block diagram of 3-layer architecture of fog computing and explain all its layers."
+  },
+  "MCA_MCS227_2022_JUN_SET1_Q2A": {
+    "question": "Differentiate between cluster, grid and cloud computing with respect to its characteristics, physical structure, hardware, resources, applications, networking and scalability features."
+  },
+  "MCA_MCS227_2022_JUN_SET1_Q2B": {
+    "question": "What is Auto scaling in cloud ? Write and explain fixed amount auto scaling algorithm."
+  },
+  "MCA_MCS227_2022_JUN_SET1_Q3A": {
+    "question": "Define resource pooling in cloud environment. In this context, explain the following :\n(i) Server Pools\n(ii) Storage Pools\n(iii) Network Pools"
+  },
+  "MCA_MCS227_2022_JUN_SET1_Q3B": {
+    "question": "With the help of a block diagram, explain the 4-levels in a cloud architecture."
+  },
+  "MCA_MCS227_2022_JUN_SET1_Q4A": {
+    "question": "Define virtualization. Explain its underlying abstraction. Also mention the features provided by virtualization environment."
+  },
+  "MCA_MCS227_2022_JUN_SET1_Q4B": {
+    "question": "Explain the following communication protocols with reference to the IoT devices :\n(i) IPv6\n(ii) MQTT\n(iii) CoAP\n(iv) XMPP"
+  },
+  "MCA_MCS227_2022_JUN_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS227_2022_JUN_SET1_Q5A": {
+    "question": "Multihoming and its types"
+  },
+  "MCA_MCS227_2022_JUN_SET1_Q5B": {
+    "question": "Horizontal scaling in cloud environment"
+  },
+  "MCA_MCS227_2022_JUN_SET1_Q5C": {
+    "question": "Challenges in cloud computing"
+  },
+  "MCA_MCS227_2022_JUN_SET1_Q5D": {
+    "question": "Applications of edge computing"
+  },
+  "MCA_MCS227_2023_DEC_SET1_Q1A": {
+    "question": "With reference to the Cloud Architecture, explain the following layers :\n(i) Client access layer\n(ii) Internet connectivity leyer\n(iii) Cloud service management layer\n(iv) Layer of physical resources"
+  },
+  "MCA_MCS227_2023_DEC_SET1_Q1B": {
+    "question": "What is load-balancing ? Why is it imperative in cloud computing to balance the cloud-load ? Also, explain briefly hardware-based load balancer and virtual load balancer."
+  },
+  "MCA_MCS227_2023_DEC_SET1_Q1C": {
+    "question": "List and explain any ten emerging IoT technologies."
+  },
+  "MCA_MCS227_2023_DEC_SET1_Q1D": {
+    "question": "What is Edge Computing ? Explain its working with the help of a use-case."
+  },
+  "MCA_MCS227_2023_DEC_SET1_Q2A": {
+    "question": "Explain the following IoT-connectivity technologies :\n(i) Zigbee\n(ii) Z-wave\n(iii) RFID\n(iv) NFC"
+  },
+  "MCA_MCS227_2023_DEC_SET1_Q2B": {
+    "question": "With reference to cloud-security, explain the following :\n(i) Identity management\n(ii) Access control mechanism"
+  },
+  "MCA_MCS227_2023_DEC_SET1_Q3A": {
+    "question": "Explain any five applications of cloud computing."
+  },
+  "MCA_MCS227_2023_DEC_SET1_Q3B": {
+    "question": "Write a short note on utility computing."
+  },
+  "MCA_MCS227_2023_DEC_SET1_Q3C": {
+    "question": "Explain the evolution of cloud computing."
+  },
+  "MCA_MCS227_2023_DEC_SET1_Q3D": {
+    "question": "Describe briefly the Hybrid-Cloud Deployment Model."
+  },
+  "MCA_MCS227_2023_DEC_SET1_Q4A": {
+    "question": "What is machine or server level virtualization ? Briefly explain the following types of server level virtualization :\n(i) Hypervisor\n(ii) Full-virtualization"
+  },
+  "MCA_MCS227_2023_DEC_SET1_Q4B": {
+    "question": "Explain the following sensors used in IoT devices along with its features and applications :\n(i) Image sensors\n(ii) Chemical sensors\n(iii) Acceleration sensors\n(iv) Proximity sensors"
+  },
+  "MCA_MCS227_2023_DEC_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS227_2023_DEC_SET1_Q5A": {
+    "question": "Actuators and its types"
+  },
+  "MCA_MCS227_2023_DEC_SET1_Q5B": {
+    "question": "MQTT, CoAP and XMPP IoT protocols"
+  },
+  "MCA_MCS227_2023_DEC_SET1_Q5C": {
+    "question": "Challenges of IoT"
+  },
+  "MCA_MCS227_2023_DEC_SET1_Q5D": {
+    "question": "Applications of fog computing"
+  },
+  "MCA_MCS227_2023_JUN_SET1_Q1A": {
+    "question": "What is cloud computing service delivery models ? List and explain any four service delivery models."
+  },
+  "MCA_MCS227_2023_JUN_SET1_Q1B": {
+    "question": "Explain the following scaling strategies :\n(i) Proactive scaling\n(ii) Reactive scaling\n(iii) Combinational scaling\nAlso, compare proactive and reactive scaling with reference to the suitability, working, cost and implementation parameters."
+  },
+  "MCA_MCS227_2023_JUN_SET1_Q1C": {
+    "question": "Explain all the four components, which support IoT system, with the help of a sample block diagram."
+  },
+  "MCA_MCS227_2023_JUN_SET1_Q1D": {
+    "question": "What is fog computing ? Explain the working of its along with any use case. Also, mention it advantages."
+  },
+  "MCA_MCS227_2023_JUN_SET1_Q2A": {
+    "question": "Define edge computing. Also, briefly explain the working of edge computing."
+  },
+  "MCA_MCS227_2023_JUN_SET1_Q2B": {
+    "question": "What is Virtualization ? Explain its underlying abstraction. Also, mention its important characteristics."
+  },
+  "MCA_MCS227_2023_JUN_SET1_Q3A": {
+    "question": "Compare and contrast cluster, grid and cloud computing with reference to characteristics, physical structure, hardware, resources, applications, networking and scalability parameters."
+  },
+  "MCA_MCS227_2023_JUN_SET1_Q3B": {
+    "question": "What is load balancing ? What is its functionality ? Explain the following load-balancers along with their features :\n(i) Network load balancer\n(ii) Application load balancer"
+  },
+  "MCA_MCS227_2023_JUN_SET1_Q4A": {
+    "question": "Define a sensor with reference to an IoT device. Explain its characteristics. List and explain any four IoT sensors along with their functions in the IoT devices."
+  },
+  "MCA_MCS227_2023_JUN_SET1_Q4B": {
+    "question": "What is cloud security ? What are the threats to cloud security ? Explain various information security methods is cloud computing."
+  },
+  "MCA_MCS227_2023_JUN_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS227_2023_JUN_SET1_Q5A": {
+    "question": "Public and private clouds"
+  },
+  "MCA_MCS227_2023_JUN_SET1_Q5B": {
+    "question": "Challenges in cloud computing"
+  },
+  "MCA_MCS227_2023_JUN_SET1_Q5C": {
+    "question": "Hierarchical structure of cloud"
+  },
+  "MCA_MCS227_2023_JUN_SET1_Q5D": {
+    "question": "Use case of edge computing MCS–227 3,330"
+  },
+  "MCA_MCS227_2024_DEC_SET1_Q1A": {
+    "question": "What are the key characteristics that define cloud computing, and how to they differentiate cloud services from traditional computing model ?"
+  },
+  "MCA_MCS227_2024_DEC_SET1_Q1B": {
+    "question": "How does virtualization operate at the machine or server level ? What are the key distinctions among full virtualization, para-virtualization and hardware-assisted virtualization ?"
+  },
+  "MCA_MCS227_2024_DEC_SET1_Q1C": {
+    "question": "What are the benefits of Security as a Service (SECaaS) ? How does SECaaS enhance overall cloud security ?"
+  },
+  "MCA_MCS227_2024_DEC_SET1_Q1D": {
+    "question": "Compare and contrast popular open-source IoT platforms. Highlight key features, scalability and customization capabilities to assist organizations in making informed decisions when selecting a platform for their IoT projects."
+  },
+  "MCA_MCS227_2024_DEC_SET1_Q2A": {
+    "question": "What are the effective strategies to mitigate security issues in IoT environments ? Briefly discuss approaches such as encryption, secure device management and regular software updates to ensure the resilience of IoT system against cyber threats."
+  },
+  "MCA_MCS227_2024_DEC_SET1_Q2B": {
+    "question": "What are the key features of a smart grid ? How do these features contribute to the overall efficiency and resilience of energy distribution system ?"
+  },
+  "MCA_MCS227_2024_DEC_SET1_Q3A": {
+    "question": "Differentiate between Infrastructure as a Service (IaaS), Platform as a Service (PaaS) and Software as a Service (SaaS) in cloud computing."
+  },
+  "MCA_MCS227_2024_DEC_SET1_Q3B": {
+    "question": "What are the fundamental differences between static and dynamic resource provisioning ? How do these approaches address the challenges of resource allocation and scalability in cloud computing environment ?"
+  },
+  "MCA_MCS227_2024_DEC_SET1_Q4A": {
+    "question": "How does auto-scaling contribute to optimizing resource utilization in the context of both vertical scaling and horizontal scaling ?"
+  },
+  "MCA_MCS227_2024_DEC_SET1_Q4B": {
+    "question": "How does the concept of edge computing relate to the IoT and what advantages does it offer in terms of data processing and response time for IoT application ?"
+  },
+  "MCA_MCS227_2024_DEC_SET1_Q5": {
+    "question": "Write short notes on the following :\n(i) IoT security challenges\n(ii) Horizontal vs. Vertical scaling\n(iii) Fog vs. Edge computing\n(iv) Technologies used for M2M Communication"
+  },
+  "MCA_MCS227_2024_JUN_SET1_Q1A": {
+    "question": "Define Type-1 and Type-2 hypervisors in virtualization, highlighting their differences and use cases. How do they contribute to effective resource utilization in cloud environment ?"
+  },
+  "MCA_MCS227_2024_JUN_SET1_Q1B": {
+    "question": "What are the main characteristics and advantages of public, private and hybrid cloud deployment models ? How does an organization decide which development model in most suitable for its specific business requirements ?"
+  },
+  "MCA_MCS227_2024_JUN_SET1_Q1C": {
+    "question": "What are the primary advantages that an organization can derive from adopting cloud computing ? Additionally, Could you offer real-world examples illustrating how business leverage cloud services to enhance efficiency, scalability and flexibility ?"
+  },
+  "MCA_MCS227_2024_JUN_SET1_Q1D": {
+    "question": "What do you mean by Edge-Computing ? How does it differs from cloud and Fog computing ? In what scenarios does edge computing Excel ?"
+  },
+  "MCA_MCS227_2024_JUN_SET1_Q2A": {
+    "question": "What are the key challenges in Fog-Computing ? Explain the commonly used strategies and technologies development to overcome security, scalability, and resource management, by ensuring the reliability of Fog computing environments."
+  },
+  "MCA_MCS227_2024_JUN_SET1_Q2B": {
+    "question": "What are the primary security challenges associated with IoT devices and networks ? What strategies and technologies are essential for addressing these challenges and ensuring a secure IoT environment ?"
+  },
+  "MCA_MCS227_2024_JUN_SET1_Q3A": {
+    "question": "What are the application and key challenges of IoT in smart transportation ? How does IoT contribute to improving efficiency; safety and sustainability in modern transport systems ?"
+  },
+  "MCA_MCS227_2024_JUN_SET1_Q3B": {
+    "question": "What is scaling in cloud computing ? Describe Proactive and Reactive scaling strategies."
+  },
+  "MCA_MCS227_2024_JUN_SET1_Q4A": {
+    "question": "Explain the architecture of Resource pooling. How are server, storage and network pools structured in cloud environments ? Discuss the significance of each pool in achieving efficient resource ultilization."
+  },
+  "MCA_MCS227_2024_JUN_SET1_Q4B": {
+    "question": "What do you mean by Resource Sharing ? Explain tenancy at different level of cloud services."
+  },
+  "MCA_MCS227_2024_JUN_SET1_Q5": {
+    "question": "Write short notes on the following :"
+  },
+  "MCA_MCS227_2024_JUN_SET1_Q5A": {
+    "question": "Scaling Strategies"
+  },
+  "MCA_MCS227_2024_JUN_SET1_Q5B": {
+    "question": "Resource Provisioning"
+  },
+  "MCA_MCS227_2024_JUN_SET1_Q5C": {
+    "question": "IoT security"
+  },
+  "MCA_MCS227_2024_JUN_SET1_Q5D": {
+    "question": "Grid computing vs. Cloud computing"
+  },
+  "MCA_MCS227_2025_DEC_SET1_Q1A": {
+    "question": "Explain the evolution of cloud computing and its impact on modern IT infrastructure."
+  },
+  "MCA_MCS227_2025_DEC_SET1_Q1B": {
+    "question": "What is Edge Computing ? Draw the architecture diagram of edge computing including all of its components and explain it."
+  },
+  "MCA_MCS227_2025_DEC_SET1_Q1C": {
+    "question": "What are fundamental components of IoT application development framework ? Explain them briefly."
+  },
+  "MCA_MCS227_2025_DEC_SET1_Q1D": {
+    "question": "Explain the role of virtualization in cloud computing. Compare full-virtualization with para-virtualization."
+  },
+  "MCA_MCS227_2025_DEC_SET1_Q2A": {
+    "question": "What are the challenges in cloud security ? Explain different security mechanisms."
+  },
+  "MCA_MCS227_2025_DEC_SET1_Q2B": {
+    "question": "Discuss the concept of cloud data storage and different storage models."
+  },
+  "MCA_MCS227_2025_DEC_SET1_Q2C": {
+    "question": "Explain the concept of auto-scaling in cloud computing."
+  },
+  "MCA_MCS227_2025_DEC_SET1_Q3A": {
+    "question": "Discuss different IoT communication protocols and their applications."
+  },
+  "MCA_MCS227_2025_DEC_SET1_Q3B": {
+    "question": "What is VM sizing ? Briefly describe any three common types of VM sizing techniques."
+  },
+  "MCA_MCS227_2025_DEC_SET1_Q4A": {
+    "question": "Compare and contrast cloud, edge and fog computing."
+  },
+  "MCA_MCS227_2025_DEC_SET1_Q4B": {
+    "question": "Discuss real-time applications of IoT in healthcare and smart cities."
+  },
+  "MCA_MCS227_2025_DEC_SET1_Q4C": {
+    "question": "What is the role of Load Balancer in cloud and how does it works ? Briefly explain."
+  },
+  "MCA_MCS227_2025_DEC_SET1_Q5A": {
+    "question": "What are the key challenges in IoT security ? Discuss various mitigation strategies."
+  },
+  "MCA_MCS227_2025_DEC_SET1_Q5B": {
+    "question": "Explain the integration of cloud computing with IoT and its advantages."
+  },
+  "MCA_MCS227_2025_DEC_SET1_Q5C": {
+    "question": "Write short notes on the following :\n(i) Hypervisor\n(ii) Load Balancing as a Service (LBaaS)"
+  },
+  "MCA_MCS227_2025_JUN_SET1_Q1A": {
+    "question": "Define Cloud Computing. List and explain the four categories of Cloud Deployment models."
+  },
+  "MCA_MCS227_2025_JUN_SET1_Q1B": {
+    "question": "Define Virtual Machine (VM) sizing.\n\nExplain any one way to do VM sizing."
+  },
+  "MCA_MCS227_2025_JUN_SET1_Q1C": {
+    "question": "What is ‘Edge Computing’ ? Explain its working."
+  },
+  "MCA_MCS227_2025_JUN_SET1_Q1D": {
+    "question": "Discuss the challenges is IoT Application Development."
+  },
+  "MCA_MCS227_2025_JUN_SET1_Q2A": {
+    "question": "What is meant by ‘Resource Sharing’ in Cloud Computing ? Explain its implementation of single tenancy and multi-tenancy types of Resource Sharing in Cloud Computing."
+  },
+  "MCA_MCS227_2025_JUN_SET1_Q2B": {
+    "question": "List and explain any ten IoT technologies."
+  },
+  "MCA_MCS227_2025_JUN_SET1_Q3A": {
+    "question": "Define a sensor with reference to an IoT device. Explain its characteristics. Explain any two IoT sensors along with their functions in the IoT devices."
+  },
+  "MCA_MCS227_2025_JUN_SET1_Q3B": {
+    "question": "What is Fog Computing ? Also, explain Desktop Level Virtualization."
+  },
+  "MCA_MCS227_2025_JUN_SET1_Q4A": {
+    "question": "Write and explain fixed amount auto-scaling algorithm."
+  },
+  "MCA_MCS227_2025_JUN_SET1_Q4B": {
+    "question": "What is an Actuator ? Explain any four types of Actuators."
+  },
+  "MCA_MCS227_2025_JUN_SET1_Q5A": {
+    "question": "What is a Cloud Computing Service Delivery Model ? Explain any four cloud computing service delivery models."
+  },
+  "MCA_MCS227_2025_JUN_SET1_Q5B": {
+    "question": "What is meant by ‘Load Balancing’ ?\n\nExplain Weighted Round Robin algorithm with reference to load balancing."
+  },
+  "MCA_MCS227_2026_JUN_SET1_Q1A": {
+    "question": "Describe the fundamental differences between traditional computing and cloud computing."
+  },
+  "MCA_MCS227_2026_JUN_SET1_Q1B": {
+    "question": "Explain the layers and anatomy of the cloud."
+  },
+  "MCA_MCS227_2026_JUN_SET1_Q1C": {
+    "question": "List cloud deployment models and discuss any two of them."
+  },
+  "MCA_MCS227_2026_JUN_SET1_Q1D": {
+    "question": "Compare Single Tenancy with Multi-Tenancy. Describe the various ways through which Multi-Tenancy can be implemented."
+  },
+  "MCA_MCS227_2026_JUN_SET1_Q1E": {
+    "question": "What is Identity and Access Management (IAM) in cloud computing. Write benefits and challenges of IAM."
+  },
+  "MCA_MCS227_2026_JUN_SET1_Q2A": {
+    "question": "Explain the concept of load balancing in cloud and discuss any two load balancing strategies."
+  },
+  "MCA_MCS227_2026_JUN_SET1_Q2B": {
+    "question": "What is virtualization ? Explain network and storage virtualization techniques."
+  },
+  "MCA_MCS227_2026_JUN_SET1_Q3A": {
+    "question": "What is industrial IoT ? How is it related to industry 4.0 ? Discuss IIoT architecture with the help of a block diagram."
+  },
+  "MCA_MCS227_2026_JUN_SET1_Q3B": {
+    "question": "What is M2M and how is it different from IoT ? List the applications, benefits and challenges of M2M."
+  },
+  "MCA_MCS227_2026_JUN_SET1_Q4A": {
+    "question": "What is cloud elasticity ? How does it work ? List its advantages and also discuss any two use cases briefly."
+  },
+  "MCA_MCS227_2026_JUN_SET1_Q4B": {
+    "question": "What is Resource Pooling ? With respect to resource pooling architecture, explain the following :\n(i) Server pool\n(ii) Storage pool\n(iii) Network pool"
+  },
+  "MCA_MCS227_2026_JUN_SET1_Q5": {
+    "question": "Write short notes on any four of the following :"
+  },
+  "MCA_MCS227_2026_JUN_SET1_Q5A": {
+    "question": "VM sizing"
+  },
+  "MCA_MCS227_2026_JUN_SET1_Q5B": {
+    "question": "Multi-cloud computing"
+  },
+  "MCA_MCS227_2026_JUN_SET1_Q5C": {
+    "question": "Smart Grids"
+  },
+  "MCA_MCS227_2026_JUN_SET1_Q5D": {
+    "question": "Fog-computing"
+  },
+  "MCA_MCS227_2026_JUN_SET1_Q5E": {
+    "question": "Edge computing"
+  }
+}

@@ -1,0 +1,602 @@
+{
+  "MCA_MCS224_2022_DEC_SET1_Q1A": {
+    "question": "Compare Artificial Intelligence (AI), Machine Learning and Deep Learning."
+  },
+  "MCA_MCS224_2022_DEC_SET1_Q1B": {
+    "question": "Briefly discuss the Adversarial search. Name the techniques used for adversarial search."
+  },
+  "MCA_MCS224_2022_DEC_SET1_Q1C": {
+    "question": "Write algorithm for BFS (Breadth-First Search). Write the time complexity and space complexity of BFS."
+  },
+  "MCA_MCS224_2022_DEC_SET1_Q1D": {
+    "question": "Obtain Conjunctive Normal Form (CNF) for the formula :\nD → (A → (B ∧ C))"
+  },
+  "MCA_MCS224_2022_DEC_SET1_Q1E": {
+    "question": "What is Skolomization ? Skolomize the expression :\n(∃X₁)(∃X₂)(∀Y₁)(∀Y₂)(∃X₃)(∀Y₃) P(X₁, X₂, X₃, Y₁, Y₂, Y₃)"
+  },
+  "MCA_MCS224_2022_DEC_SET1_Q1F": {
+    "question": "What is Reinforcement Learning ? Classify the various reinforcement learning algorithms."
+  },
+  "MCA_MCS224_2022_DEC_SET1_Q1G": {
+    "question": "What is Logistic Regression ? Briefly discuss the various types of logistic regressions."
+  },
+  "MCA_MCS224_2022_DEC_SET1_Q1H": {
+    "question": "Differentiate between linear regression and polynomial regression techniques."
+  },
+  "MCA_MCS224_2022_DEC_SET1_Q2A": {
+    "question": "In context of Intelligent Agents, what are task environments ? Explain the standard set of measures for specifying a task environment under the heading PEAS."
+  },
+  "MCA_MCS224_2022_DEC_SET1_Q2B": {
+    "question": "Briefly discuss the following (give suitable example for each) : \n(i) Rote learning \n(ii) Supervised learning \n(iii) Unsupervised learning \n(iv) Delayed-Reinforcement learning"
+  },
+  "MCA_MCS224_2022_DEC_SET1_Q3A": {
+    "question": "Briefly discuss the Min-Max Search Strategy. What are the properties of Minimax Algorithm ? Also give advantages and disadvantages of Minimax search."
+  },
+  "MCA_MCS224_2022_DEC_SET1_Q3B": {
+    "question": "Differentiate between the following, with an example for each :\n(i) Classification techniques and Regression techniques\n(ii) Lazy learner algorithms and Eager learner algorithms"
+  },
+  "MCA_MCS224_2022_DEC_SET1_Q4A": {
+    "question": "What is Iterative Deepening Depth First Search (IDDFS) ? How is it different from Depth First Search ? Give time and space complexities of IDDFS. Also give advantages and disadvantages of IDDFS."
+  },
+  "MCA_MCS224_2022_DEC_SET1_Q4B": {
+    "question": "Discuss support vector regression. Draw suitable diagram in support of your discussion. Also give two applications of support vector regression."
+  },
+  "MCA_MCS224_2022_DEC_SET1_Q5": {
+    "question": "Write short notes on any five of the following :"
+  },
+  "MCA_MCS224_2022_DEC_SET1_Q5A": {
+    "question": "Forward Chaining"
+  },
+  "MCA_MCS224_2022_DEC_SET1_Q5B": {
+    "question": "Semantic Nets"
+  },
+  "MCA_MCS224_2022_DEC_SET1_Q5C": {
+    "question": "Bayes’ Networks"
+  },
+  "MCA_MCS224_2022_DEC_SET1_Q5D": {
+    "question": "Rough Set Theory"
+  },
+  "MCA_MCS224_2022_DEC_SET1_Q5E": {
+    "question": "Recurrent Neural Networks"
+  },
+  "MCA_MCS224_2022_DEC_SET1_Q5F": {
+    "question": "Restricted Boltzmann Machines"
+  },
+  "MCA_MCS224_2022_DEC_SET1_Q5G": {
+    "question": "Ensemble Methods"
+  },
+  "MCA_MCS224_2022_DEC_SET1_Q5H": {
+    "question": "K-Nearest Neighbour"
+  },
+  "MCA_MCS224_2022_DEC_SET1_Q5I": {
+    "question": "Principal Component Analysis"
+  },
+  "MCA_MCS224_2022_DEC_SET1_Q5J": {
+    "question": "Association Rules"
+  },
+  "MCA_MCS224_2022_JUN_SET1_Q1A": {
+    "question": "Compare Narrow AI, General AI and Super AI. Give suitable example for each."
+  },
+  "MCA_MCS224_2022_JUN_SET1_Q1B": {
+    "question": "Briefly discuss the formulation of state space search, with a suitable example."
+  },
+  "MCA_MCS224_2022_JUN_SET1_Q1C": {
+    "question": "Write DFS (Depth-First Search) algorithm. Give one advantage and one disadvantage of DFS."
+  },
+  "MCA_MCS224_2022_JUN_SET1_Q1D": {
+    "question": "Obtain Disjunctive Normal Form for the well form formula given below :\n\n~(A → (~B ∧ C))"
+  },
+  "MCA_MCS224_2022_JUN_SET1_Q1E": {
+    "question": "Briefly discuss the relevance of resolution and unification mechanism in artificial intelligence."
+  },
+  "MCA_MCS224_2022_JUN_SET1_Q1F": {
+    "question": "Compare supervised learning and unsupervised learning. List the algorithms for each type of learning."
+  },
+  "MCA_MCS224_2022_JUN_SET1_Q1G": {
+    "question": "Write Bayes’ theorem and elaborate the meaning of each component in it."
+  },
+  "MCA_MCS224_2022_JUN_SET1_Q1H": {
+    "question": "What is Dimensionality Reduction ? Briefly discuss the ways to achieve it."
+  },
+  "MCA_MCS224_2022_JUN_SET1_Q2A": {
+    "question": "What do you understand by the term \"Agents\" in Artificial Intelligence ? List the properties, supposed to be possessed by agents. Also, compare the SR (simple reflex) agents with model based reflex agents."
+  },
+  "MCA_MCS224_2022_JUN_SET1_Q2B": {
+    "question": "Draw the block diagram of machine learning cycle and briefly discuss the role of each of its components."
+  },
+  "MCA_MCS224_2022_JUN_SET1_Q3A": {
+    "question": "What is Adversarial Search ? How it is different from the normal search ? Briefly discuss the types of adversarial search."
+  },
+  "MCA_MCS224_2022_JUN_SET1_Q3B": {
+    "question": "Differentiate between the following, with an example for each : \n(i) Machine learning and Data mining\n(ii) Multi-class classification and Multi-label classification"
+  },
+  "MCA_MCS224_2022_JUN_SET1_Q4A": {
+    "question": "What is Best First Search ? How is it different from greedy best first search ? Give time complexity and space complexity of best first search. Also, give advantage and disadvantage of best first search."
+  },
+  "MCA_MCS224_2022_JUN_SET1_Q4B": {
+    "question": "How regression differs from classification ? What is the similarity between the two ? Briefly discuss the following type of regression :\n(i) Linear regression (ii) Multiple linear regression\n(iii) Logistic regression\n(iv) Polynomial regression"
+  },
+  "MCA_MCS224_2022_JUN_SET1_Q5": {
+    "question": "Write short notes on any five of the following :"
+  },
+  "MCA_MCS224_2022_JUN_SET1_Q5A": {
+    "question": "Rule based systems and its types"
+  },
+  "MCA_MCS224_2022_JUN_SET1_Q5B": {
+    "question": "Frames"
+  },
+  "MCA_MCS224_2022_JUN_SET1_Q5C": {
+    "question": "Dempster Scheffer theory"
+  },
+  "MCA_MCS224_2022_JUN_SET1_Q5D": {
+    "question": "Closed world assumption"
+  },
+  "MCA_MCS224_2022_JUN_SET1_Q5E": {
+    "question": "Recursive neural networks"
+  },
+  "MCA_MCS224_2022_JUN_SET1_Q5F": {
+    "question": "Generative adversarial networks"
+  },
+  "MCA_MCS224_2022_JUN_SET1_Q5G": {
+    "question": "Support vector machines"
+  },
+  "MCA_MCS224_2022_JUN_SET1_Q5H": {
+    "question": "Confusion matrix"
+  },
+  "MCA_MCS224_2022_JUN_SET1_Q5I": {
+    "question": "Linear discriminant analysis"
+  },
+  "MCA_MCS224_2022_JUN_SET1_Q5J": {
+    "question": "Pincer search"
+  },
+  "MCA_MCS224_2023_DEC_SET1_Q1A": {
+    "question": "Differentiate between clustering and classification technique. List any two algorithms for each."
+  },
+  "MCA_MCS224_2023_DEC_SET1_Q1B": {
+    "question": "Explain Turing test with suitable example."
+  },
+  "MCA_MCS224_2023_DEC_SET1_Q1C": {
+    "question": "What is skolomization ? What is the utility of skolomization ? Skolomize the following expression : \n\n$∃_{x_1} ∃_{x_2} ∀_{y_1} ∀_{y_2} ∃_{x_3} ∀_{y_3} \\text{P}(x_1, x_2, x_3, y_1, y_2, y_3)$"
+  },
+  "MCA_MCS224_2023_DEC_SET1_Q1D": {
+    "question": "Explain backward chaining system with a suitable example."
+  },
+  "MCA_MCS224_2023_DEC_SET1_Q1E": {
+    "question": "Differentiate between Lazy learners and Eager learners in classification problem. Also, list the algorithms used for each type of learners, respectively."
+  },
+  "MCA_MCS224_2023_DEC_SET1_Q1F": {
+    "question": "Explain the term 'Dimensionality Reduction'. Name the general techniques used to perform it. Also give merits and limitation of dimensionality reduction."
+  },
+  "MCA_MCS224_2023_DEC_SET1_Q1G": {
+    "question": "Explain the working of partition based clustering. Mention any two methods used for partition based clustering."
+  },
+  "MCA_MCS224_2023_DEC_SET1_Q2A": {
+    "question": "Compare artificial intelligence, machine learning and deep learning."
+  },
+  "MCA_MCS224_2023_DEC_SET1_Q2B": {
+    "question": "What do you understand by state space in AI ? What is its utility ? Write production rules for state space representation of water jug problem."
+  },
+  "MCA_MCS224_2023_DEC_SET1_Q2C": {
+    "question": "Write and explain Breadth First Search (BFS) algorithm. Discuss its space and time complexity. Also, give advantage and disadvantage of BFS algorithm."
+  },
+  "MCA_MCS224_2023_DEC_SET1_Q3A": {
+    "question": "Differentiate between predicate and propositional logic. If P(x) → \"x is a rational number\" and Q(x) → \"x is a real number\" then symbolize the following sentences :\n\n(i) Every rational number is a real number\n(ii) Some real numbers are rational\n(iii) Not every real number is a rational number"
+  },
+  "MCA_MCS224_2023_DEC_SET1_Q3B": {
+    "question": "Explain the concept of resolution and unification in AI, with suitable example for each."
+  },
+  "MCA_MCS224_2023_DEC_SET1_Q3C": {
+    "question": "Explain rule based systems in AI. Give advantages and disadvantages of rule based systems. Also, give the two important sources of uncertainty in rule based systems."
+  },
+  "MCA_MCS224_2023_DEC_SET1_Q4A": {
+    "question": "Explain reinforcement learning with the help of a block diagram. Explain the role of each component of block diagram."
+  },
+  "MCA_MCS224_2023_DEC_SET1_Q4B": {
+    "question": "Compare classification and regression techniques of supervised learning. Explain the various metrics used for evaluating the classification model."
+  },
+  "MCA_MCS224_2023_DEC_SET1_Q4C": {
+    "question": "Differentiate between the following (give example for each) :\n(i) Logistic regression and Linear regression\n(ii) K-NN algorithm and K-means algorithm"
+  },
+  "MCA_MCS224_2023_DEC_SET1_Q5": {
+    "question": "Explain any four of the following with suitable example for each :"
+  },
+  "MCA_MCS224_2023_DEC_SET1_Q5A": {
+    "question": "Linear Discriminant Analysis"
+  },
+  "MCA_MCS224_2023_DEC_SET1_Q5B": {
+    "question": "FP tree growth"
+  },
+  "MCA_MCS224_2023_DEC_SET1_Q5C": {
+    "question": "Density based clustering"
+  },
+  "MCA_MCS224_2023_DEC_SET1_Q5D": {
+    "question": "Restricted Boltzmann Machines"
+  },
+  "MCA_MCS224_2023_DEC_SET1_Q5E": {
+    "question": "Convolutional Neural Networks"
+  },
+  "MCA_MCS224_2023_JUN_SET1_Q1A": {
+    "question": "Compare descriptive, predictive and prescriptive analytics in machine learning."
+  },
+  "MCA_MCS224_2023_JUN_SET1_Q1B": {
+    "question": "What is Min-Max Search Strategy ? Write MINIMAX algorithm."
+  },
+  "MCA_MCS224_2023_JUN_SET1_Q1C": {
+    "question": "Differentiate between informed search and uninformed search. Name one algorithm for each."
+  },
+  "MCA_MCS224_2023_JUN_SET1_Q1D": {
+    "question": "Describe the Modus Ponens and Modus Tollens as propositional rule of inference."
+  },
+  "MCA_MCS224_2023_JUN_SET1_Q1E": {
+    "question": "What is Prenex Normal Form (PNF) ? Transform the following formula into PNF :\n\n($∀_x$)(Q(x) → ($∃_x$)R(x, y))"
+  },
+  "MCA_MCS224_2023_JUN_SET1_Q1F": {
+    "question": "What is Ensemble Learning ? Briefly discuss any one of the ensemble learning method."
+  },
+  "MCA_MCS224_2023_JUN_SET1_Q1G": {
+    "question": "Draw confusion matrix and write formula for accuracy, precision, sensitivity and specificity."
+  },
+  "MCA_MCS224_2023_JUN_SET1_Q1H": {
+    "question": "What is a Neural Network ? How biological neuron relates to Artificial Neuron ? Illustrate with suitable diagram and a table to map the components of Biological Neuron with Artificial Neuron."
+  },
+  "MCA_MCS224_2023_JUN_SET1_Q2A": {
+    "question": "Explain Turing test, with the help of a block diagram. Also, discuss Chinese room test as criticism to Turing test."
+  },
+  "MCA_MCS224_2023_JUN_SET1_Q2B": {
+    "question": "Briefly discuss the following, with suitable example for each :\n(i) Rule-based machine learning\n(ii) Bayesian Algorithms\n(iii) Decision trees\n(iv) Dimensionality reduction"
+  },
+  "MCA_MCS224_2023_JUN_SET1_Q3A": {
+    "question": "What do you understand by State Space Search ? Explain the state space representation of Water-Jug Problem (WJP), given below :\n“Given two jugs of 5-gallon and 3-gallon, both of which do not have measuring indicators on them. The jugs can be filled with water with the help of any pump, any number of times.”\nThe question is “how can you get 4 gallons of water in a 5-gallon jug ?”"
+  },
+  "MCA_MCS224_2023_JUN_SET1_Q3B": {
+    "question": "What is Binary Classification ? Can binary classification algorithms be altered to work for problems with more than two classes ? Justify. Also, discuss one-versus the rest and one-versus-one approach."
+  },
+  "MCA_MCS224_2023_JUN_SET1_Q4A": {
+    "question": "Differentiate between the following : \n(i) A* and AO* algorithm\n(ii) Depth first search and Breadth first search"
+  },
+  "MCA_MCS224_2023_JUN_SET1_Q4B": {
+    "question": "What is linear regression ? How linear regression is performed using least square method ? Find the regression line for the data points (x, y) tabulated below : \n\n{{MEDIA:m1}}\n\nAlso, discuss the terms 'mean squared error' and 'mean absolute errors'."
+  },
+  "MCA_MCS224_2023_JUN_SET1_Q5": {
+    "question": "Write short notes on any five of the following :"
+  },
+  "MCA_MCS224_2023_JUN_SET1_Q5A": {
+    "question": "Backward Chaining"
+  },
+  "MCA_MCS224_2023_JUN_SET1_Q5B": {
+    "question": "Scripts"
+  },
+  "MCA_MCS224_2023_JUN_SET1_Q5C": {
+    "question": "Non-Monotonic Reasoning Systems"
+  },
+  "MCA_MCS224_2023_JUN_SET1_Q5D": {
+    "question": "Convolutional Neural Networks"
+  },
+  "MCA_MCS224_2023_JUN_SET1_Q5E": {
+    "question": "Auto Encoders"
+  },
+  "MCA_MCS224_2023_JUN_SET1_Q5F": {
+    "question": "Transformers"
+  },
+  "MCA_MCS224_2023_JUN_SET1_Q5G": {
+    "question": "Logistic Regression"
+  },
+  "MCA_MCS224_2023_JUN_SET1_Q5H": {
+    "question": "Naive Bayes Algorithm"
+  },
+  "MCA_MCS224_2023_JUN_SET1_Q5I": {
+    "question": "Feature Selection"
+  },
+  "MCA_MCS224_2023_JUN_SET1_Q5J": {
+    "question": "K-Means Algorithm"
+  },
+  "MCA_MCS224_2024_DEC_SET1_Q1A": {
+    "question": "Discuss Supervised, Unsupervised and Reinforcement Learning."
+  },
+  "MCA_MCS224_2024_DEC_SET1_Q1B": {
+    "question": "Compare Artificial Intelligence, Machine Learning and Deep Learning."
+  },
+  "MCA_MCS224_2024_DEC_SET1_Q1C": {
+    "question": "What is logistic regression ? Briefly discuss the various types of logistic regressions."
+  },
+  "MCA_MCS224_2024_DEC_SET1_Q1D": {
+    "question": "Let P(x) and Q(x) represent 'x is a rational number' and 'x is a real number', respectively. Symbolize the following sentences :\n(i) Every rational number is a real number.\n(ii) Some real numbers are rational numbers.\n(iii) Not every real number is a rational number."
+  },
+  "MCA_MCS224_2024_DEC_SET1_Q1E": {
+    "question": "For the following fuzzy set :\n\n$A = \\left\\{\\frac{a}{.5}, \\frac{b}{.6}, \\frac{c}{.3}, \\frac{d}{0}, \\frac{e}{.9}\\right\\}$\n\nand $B = \\left\\{\\frac{a}{.4}, \\frac{b}{.5}, \\frac{c}{.8}, \\frac{d}{.2}, \\frac{e}{.9}\\right\\}$\n\nfind fuzzy sets :\n(i) A ∪ B\n(ii) A ∩ B\n(iii) (A ∩ B)'"
+  },
+  "MCA_MCS224_2024_DEC_SET1_Q1F": {
+    "question": "State the basic steps of machine learning cycle and briefly discuss them."
+  },
+  "MCA_MCS224_2024_DEC_SET1_Q1G": {
+    "question": "Discuss ensemble-learning."
+  },
+  "MCA_MCS224_2024_DEC_SET1_Q1H": {
+    "question": "Discuss the advantages and disadvantages of dimensionality reduction."
+  },
+  "MCA_MCS224_2024_DEC_SET1_Q2A": {
+    "question": "Explain K-means clustering algorithm with the help of a suitable example."
+  },
+  "MCA_MCS224_2024_DEC_SET1_Q2B": {
+    "question": "Explain Single linkage, Complete linkage and Average linkage with a suitable example."
+  },
+  "MCA_MCS224_2024_DEC_SET1_Q3A": {
+    "question": "For the following given transaction data-set, generate association rules using Apriori algorithm. Assume Support = 20%, Confidence = 40% :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS224_2024_DEC_SET1_Q3B": {
+    "question": "Consider the two-dimensional patterns (2, 1), (3, 5), (4, 3), (5, 6), (6, 7), (8, 8), (9, 10) and (7, 8). Using PCA algorithm, calculate the principal component."
+  },
+  "MCA_MCS224_2024_DEC_SET1_Q4A": {
+    "question": "Apply KNN classification algorithm to the following training data to classify class of X = (10, 7). (Assume K = 3 and use Euclidean distance measure) : {{MEDIA:m1}}"
+  },
+  "MCA_MCS224_2024_DEC_SET1_Q4B": {
+    "question": "With the help of suitable example, prove the following properties of fuzzy sets :\n(i) Commutative\n(ii) Associative\n(iii) Distributive\n(iv) De-Morgan’s laws"
+  },
+  "MCA_MCS224_2024_DEC_SET1_Q5A": {
+    "question": "Draw a semantic network for the following English statement :\n“Mohan greets Nita and Nita’s mother greets Mohan.”"
+  },
+  "MCA_MCS224_2024_DEC_SET1_Q5B": {
+    "question": "What are the various factors used to be taken into consideration while developing a state space representation ?"
+  },
+  "MCA_MCS224_2024_JUN_SET1_Q1A": {
+    "question": "Compare Artificial Narrow Intelligence (ANI), Artificial General Intelligence (AGI) and Artificial Super Intelligence (ASI)."
+  },
+  "MCA_MCS224_2024_JUN_SET1_Q1B": {
+    "question": "Explain Chinese room test as Criticism to Turing test, with suitable example."
+  },
+  "MCA_MCS224_2024_JUN_SET1_Q1C": {
+    "question": "Write steps to transform FOPL (First Order Predicate Logic) to PNF (Prenex Normal Form). Apply the steps to transform ∀_x(Q(x) → ∃_xR(x, y)) to PNF."
+  },
+  "MCA_MCS224_2024_JUN_SET1_Q1D": {
+    "question": "Explain forward chaining systems with suitable example."
+  },
+  "MCA_MCS224_2024_JUN_SET1_Q1E": {
+    "question": "Draw block diagram for the machine learning cycle. Also list the steps involved in machine learning cycle."
+  },
+  "MCA_MCS224_2024_JUN_SET1_Q1F": {
+    "question": "Explain the working of FP growth algorithm. Give advantages of FP growth over Apriori Algorithm."
+  },
+  "MCA_MCS224_2024_JUN_SET1_Q1G": {
+    "question": "Compare clustering and classification. Give suitable example for each. Also, list the algorithms for each."
+  },
+  "MCA_MCS224_2024_JUN_SET1_Q2A": {
+    "question": "Compare descriptive, predictive and prescriptive analytics, performed under machine learning."
+  },
+  "MCA_MCS224_2024_JUN_SET1_Q2B": {
+    "question": "Explain Min-Max search algorithm with suitable example. Give properties of Min-Max search algorithm. Also, write its advantages and disadvantages."
+  },
+  "MCA_MCS224_2024_JUN_SET1_Q2C": {
+    "question": "Write and explain Depth First Search (DFS) algorithm. Give time and space complexity of DFS algorithm. Also give its advantage and disadvantage."
+  },
+  "MCA_MCS224_2024_JUN_SET1_Q3A": {
+    "question": "Given C(x) = \"X is a used car dealer\", and H(x) = \"X is honest\" then translate the following into English sentences :\n(i) ∃_x C(x)\n(ii) ∃_x H(x)\n(iii) ∀_x C(x) → ~ H(x)\n(iv) ∃_x (C(x) ∧ H(x))\n(v) ∃_x (H(x) → C(x))"
+  },
+  "MCA_MCS224_2024_JUN_SET1_Q3B": {
+    "question": "What do you understand by the term ‘Resolution’ in AI ? Discuss the utility of Resolution mechanism in AI. Apply it to conclude ‘Raman is mortal’ from the knowledge given below :\n(i) Every man is mortal\n(ii) Raman is a man"
+  },
+  "MCA_MCS224_2024_JUN_SET1_Q3C": {
+    "question": "Write short notes on any two of the following, with suitable example for each :\n(i) Frames\n(ii) Scripts\n(iii) Semantic nets"
+  },
+  "MCA_MCS224_2024_JUN_SET1_Q4A": {
+    "question": "Compare model-free reinforcement learning with mode-based reinforcement learning. Also, discuss the sub-classes of model-free reinforcement learning."
+  },
+  "MCA_MCS224_2024_JUN_SET1_Q4B": {
+    "question": "Write and explain Bayes' theorem. Also, write and explain Naive Bayes' algorithm with suitable example."
+  },
+  "MCA_MCS224_2024_JUN_SET1_Q4C": {
+    "question": "Write short notes on any two of the following (give example for each) :\n(i) Support Vector Machines\n(ii) Support Vector Regression\n(iii) Polynomial Regression"
+  },
+  "MCA_MCS224_2024_JUN_SET1_Q5": {
+    "question": "Explain any four the following with suitable example for each :"
+  },
+  "MCA_MCS224_2024_JUN_SET1_Q5A": {
+    "question": "Principal Component Analysis"
+  },
+  "MCA_MCS224_2024_JUN_SET1_Q5B": {
+    "question": "Apriori Algorithm"
+  },
+  "MCA_MCS224_2024_JUN_SET1_Q5C": {
+    "question": "Hierarchical Clustering"
+  },
+  "MCA_MCS224_2024_JUN_SET1_Q5D": {
+    "question": "Generative Adversarial Networks"
+  },
+  "MCA_MCS224_2024_JUN_SET1_Q5E": {
+    "question": "Auto Encoders"
+  },
+  "MCA_MCS224_2025_DEC_SET1_Q1A": {
+    "question": "Compare narrow AI, general AI and super AI. Give suitable example for each."
+  },
+  "MCA_MCS224_2025_DEC_SET1_Q1B": {
+    "question": "What is regression ? Define linear regression."
+  },
+  "MCA_MCS224_2025_DEC_SET1_Q1C": {
+    "question": "Explain Dempster Shafer theory with a suitable example."
+  },
+  "MCA_MCS224_2025_DEC_SET1_Q1D": {
+    "question": "For the following fuzzy sets :\nA = {a/0.5, b/.6, c/.3, d/0, e/.9}\nB = {a/0.3, b/.7, c/.6, d/.3, e/.6}\nfind the fuzzy sets A ∩ B, A ∪ B and (A ∩ B)."
+  },
+  "MCA_MCS224_2025_DEC_SET1_Q1E": {
+    "question": "What is ensemble learning ? Briefly discuss any one of the ensemble learning algorithm."
+  },
+  "MCA_MCS224_2025_DEC_SET1_Q1F": {
+    "question": "Draw confusion matrix and write formula for accuracy, precision, sensitivity and specificity."
+  },
+  "MCA_MCS224_2025_DEC_SET1_Q1G": {
+    "question": "What is DBSCAN ?"
+  },
+  "MCA_MCS224_2025_DEC_SET1_Q1H": {
+    "question": "Define Linear Discriminant Analysis and write its two limitations."
+  },
+  "MCA_MCS224_2025_DEC_SET1_Q2A": {
+    "question": "Apply KNN-Classification algorithm to the following data and predict value for (10, 7) for K = 3 :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS224_2025_DEC_SET1_Q2B": {
+    "question": "What is neural network ? How is biological neuron related to artificial neuron ? Illustrate with suitable diagram and draw a table to map the components of Biological Neuron with Artificial Neuron ?"
+  },
+  "MCA_MCS224_2025_DEC_SET1_Q3A": {
+    "question": "Describe dimensionality reduction. Also, write the advantages and disadvantages of dimensionality reduction."
+  },
+  "MCA_MCS224_2025_DEC_SET1_Q3B": {
+    "question": "Below is diagram of single artificial neuron (unit) :\n{{MEDIA:m1}}\n\nThe node has 2 inputs X = (X1, X2) that receives only binary signals (0, 1). How many different input patterns can this node receive ?"
+  },
+  "MCA_MCS224_2025_DEC_SET1_Q3C": {
+    "question": "Write and apply BFS and DFS algorithms on the given graph : {{MEDIA:m1}}"
+  },
+  "MCA_MCS224_2025_DEC_SET1_Q4A": {
+    "question": "What are Association rules ? Discuss their importance in machine learning."
+  },
+  "MCA_MCS224_2025_DEC_SET1_Q4B": {
+    "question": "Describe the terms overfitting and underfitting."
+  },
+  "MCA_MCS224_2025_DEC_SET1_Q4C": {
+    "question": "Let C(x) mean 'x is used-car dealer', and H(x) mean 'x is honest'. Translate each of the following into English :\n\n(i) (∃x) C(x)\n(ii) (∃x) H(x)\n(iii) (∀x)(C(x) → ~ H(x))\n(iv) (∃x)(C(x) ∧ H(x))\n(v) (∃x)(H(x) → C(x))"
+  },
+  "MCA_MCS224_2025_DEC_SET1_Q5": {
+    "question": "Differentiate any five of the following :"
+  },
+  "MCA_MCS224_2025_DEC_SET1_Q5A": {
+    "question": "Machine learning and Deep learning"
+  },
+  "MCA_MCS224_2025_DEC_SET1_Q5B": {
+    "question": "Classification and Regression technique"
+  },
+  "MCA_MCS224_2025_DEC_SET1_Q5C": {
+    "question": "A* and AO* algorithm"
+  },
+  "MCA_MCS224_2025_DEC_SET1_Q5D": {
+    "question": "Minimax and Alpha-Beta pruning search algorithms"
+  },
+  "MCA_MCS224_2025_DEC_SET1_Q5E": {
+    "question": "Uninformed and Informed search"
+  },
+  "MCA_MCS224_2025_DEC_SET1_Q5F": {
+    "question": "Forward chaining and Backward chaining"
+  },
+  "MCA_MCS224_2025_DEC_SET1_Q5G": {
+    "question": "Hierarchical and Partition clustering"
+  },
+  "MCA_MCS224_2025_DEC_SET1_Q5H": {
+    "question": "Predicate logic and Propositional logic"
+  },
+  "MCA_MCS224_2025_JUN_SET1_Q1A": {
+    "question": "Compare Artificial Narrow Intelligence, Artificial General Intelligence and Artificial Super Intelligence."
+  },
+  "MCA_MCS224_2025_JUN_SET1_Q1B": {
+    "question": "Discuss descriptive, predictive and prescriptive analytics in machine learning."
+  },
+  "MCA_MCS224_2025_JUN_SET1_Q1C": {
+    "question": "Differentiate between linear regression and polynomial regression techniques."
+  },
+  "MCA_MCS224_2025_JUN_SET1_Q1D": {
+    "question": "Let C(x) mean \"x is a used car dealer\", and H(x) mean \"x is honest\". Translate each of the following into English sentences :\n(i) (∀x)C(x) → ~H(x)\n(ii) (∃x)(C(x) ∧ H(x))\n(iii) (∃x)(H(x) → C(x))"
+  },
+  "MCA_MCS224_2025_JUN_SET1_Q1E": {
+    "question": "With reference to D-S (Dempster Shafer) theory, what are the different types of evidences ? Explain them briefly."
+  },
+  "MCA_MCS224_2025_JUN_SET1_Q1F": {
+    "question": "Briefly discuss the concept of classification, regression and clustering. Also give the list of algorithms for each concept."
+  },
+  "MCA_MCS224_2025_JUN_SET1_Q1G": {
+    "question": "What is the purpose of feature extraction in machine learning ? Explain in brief."
+  },
+  "MCA_MCS224_2025_JUN_SET1_Q1H": {
+    "question": "What is the advantage of using Princer algorithm over Apriori algorithm ? Explain in brief."
+  },
+  "MCA_MCS224_2025_JUN_SET1_Q2A": {
+    "question": "Differentiate between Hierarchical clustering and Partition-based clustering with a suitable example of each concept."
+  },
+  "MCA_MCS224_2025_JUN_SET1_Q2B": {
+    "question": "Let the following points are to be clustered into 3 groups : $A_1(2, 11)$, $A_2(2, 15)$, $A_3(8, 5)$, $A_4(6, 8)$, $A_5(7, 9)$, $A_6(6, 3)$, $A_7(1, 4)$, $A_8(4, 8)$ Assume that the initial cluster centers are $A_1(2, 11)$, $A_3(8, 5)$ and $A_8(4, 8)$. Using the Manhattan distance measure and K-mean clustering algorithm, calculate the cluster heads after third iteration."
+  },
+  "MCA_MCS224_2025_JUN_SET1_Q3A": {
+    "question": "For the following given transactions Data_set, generate association rules using Apriori algorithm. Assume support = 50% and confidence = 75% :\n{{MEDIA:m1}}"
+  },
+  "MCA_MCS224_2025_JUN_SET1_Q3B": {
+    "question": "Let the training dataset for tissue paper whether it is 'Poor' or 'Fine' based on two properties (acid durability and strength) are as follows :\n{{MEDIA:m2}}\nSuppose there is an unknown sample X = (3, 7), where 3 is acid durability and 7 is strength, find its class using KNN algorithm. (Assume K = 3 and use Euclidean distance)."
+  },
+  "MCA_MCS224_2025_JUN_SET1_Q4A": {
+    "question": "Write ID3-algorithm for creating decision tree for any training dataset."
+  },
+  "MCA_MCS224_2025_JUN_SET1_Q4B": {
+    "question": "Explain Dempster Shafer theory with a suitable example."
+  },
+  "MCA_MCS224_2025_JUN_SET1_Q5A": {
+    "question": "Suppose a six-faced die is thrown twice. Describe each of the following events : \n(i) The maximum score is 6.\n(ii) The total score is 9.\n(iii) Each throw results in an even score larger than 2."
+  },
+  "MCA_MCS224_2025_JUN_SET1_Q5B": {
+    "question": "Consider the following missionaries and cannibal problem : \nThree missionaries and three cannibals are side of a river, along with a boat that can hold one or two people. Find a way to get everyone to the other side, without ever leaving a group of missionaries out-numbered by cannibals.\n(i) Formulate and solve the above problem.\n(ii) Draw the state-space search graph for solving this problem."
+  },
+  "MCA_MCS224_2026_JUN_SET1_Q1A": {
+    "question": "Compare supervised learning and unsupervised learning. List the algorithms for each type of learning."
+  },
+  "MCA_MCS224_2026_JUN_SET1_Q1B": {
+    "question": "What is dimensionality reduction ? Briefly discuss the ways to achieve it."
+  },
+  "MCA_MCS224_2026_JUN_SET1_Q1C": {
+    "question": "Briefly discuss the formulation of state space search, with a suitable example."
+  },
+  "MCA_MCS224_2026_JUN_SET1_Q1D": {
+    "question": "Obtain disjunctive Normal form for the well form formula given below :\n\n~(A → (~B ∧ C))"
+  },
+  "MCA_MCS224_2026_JUN_SET1_Q1E": {
+    "question": "Write Bayes’ theorem and elaborate the meaning of each component in it."
+  },
+  "MCA_MCS224_2026_JUN_SET1_Q1F": {
+    "question": "What is Turing Test ? What is criticism to the Turing Test ?"
+  },
+  "MCA_MCS224_2026_JUN_SET1_Q1G": {
+    "question": "What is Adversarial search ? Discuss the issues with Adversarial search."
+  },
+  "MCA_MCS224_2026_JUN_SET1_Q1H": {
+    "question": "What is reinforcement-learning ? List the components involved in it."
+  },
+  "MCA_MCS224_2026_JUN_SET1_Q2A": {
+    "question": "Differentiate between CNF and DNF. Give suitable example for each. Also obtain a Prenex normal form for the formula :\n\n($∀ x$) ($∀ y$) (($∃ z$)(P($x$, $y$) ∧ P ($y$, $z$)) → ($∃ u$) Q ($x$, $y$, $u$))"
+  },
+  "MCA_MCS224_2026_JUN_SET1_Q2B": {
+    "question": "Draw the block diagram of machine learning cycle and briefly discuss the role of each of its components."
+  },
+  "MCA_MCS224_2026_JUN_SET1_Q3A": {
+    "question": "Differentiate among join, marginal and conditional probability with an example of each."
+  },
+  "MCA_MCS224_2026_JUN_SET1_Q3B": {
+    "question": "What do you understand by the term “Density based clustering” ?"
+  },
+  "MCA_MCS224_2026_JUN_SET1_Q3C": {
+    "question": "List the classification algorithms under the categories of linear and non-liner models. Also discuss the various methods used for evaluating a classification model."
+  },
+  "MCA_MCS224_2026_JUN_SET1_Q4A": {
+    "question": "How does regression differ from classification ? What is the similarity between the two ? Briefly discuss the following types of regression :\n(I) Linear regression (II) Multiple linear regression\n\n(III) Polynomial regression\n\n(IV) Logistic regression"
+  },
+  "MCA_MCS224_2026_JUN_SET1_Q4B": {
+    "question": "Discuss the utility of sigmoid function in neural network. Compare sigmoid function with the binary step function."
+  },
+  "MCA_MCS224_2026_JUN_SET1_Q4C": {
+    "question": "Differentiate between lazy Learner Algorithm and Eager learner algorithms."
+  },
+  "MCA_MCS224_2026_JUN_SET1_Q5": {
+    "question": "Write short notes on any five of the following :"
+  },
+  "MCA_MCS224_2026_JUN_SET1_Q5A": {
+    "question": "K-nearest neighbor"
+  },
+  "MCA_MCS224_2026_JUN_SET1_Q5B": {
+    "question": "Principal component analysis"
+  },
+  "MCA_MCS224_2026_JUN_SET1_Q5C": {
+    "question": "Alpha-beta pruning algorithm"
+  },
+  "MCA_MCS224_2026_JUN_SET1_Q5D": {
+    "question": "Semantic Network"
+  },
+  "MCA_MCS224_2026_JUN_SET1_Q5E": {
+    "question": "Support Vector machine"
+  },
+  "MCA_MCS224_2026_JUN_SET1_Q5F": {
+    "question": "Partition Based clustering"
+  },
+  "MCA_MCS224_2026_JUN_SET1_Q5G": {
+    "question": "Backpropagation Algorithm"
+  }
+}

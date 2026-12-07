@@ -4,7 +4,8 @@
 		display: flex;
 		flex-direction: column;
 		gap: var(--gp-gap-sm);
-		padding-block: var(--gp-pad-sm);
+		padding-top: calc(var(--gp-pad-sm) + env(safe-area-inset-top));
+		padding-bottom: var(--gp-pad-sm);
 	}
 
 	.gp-top-card,
@@ -1142,8 +1143,23 @@
 		position: relative;
 	}
 
-	.gp-html-viewer-bar {
+	.gp-pdf-fullscreen .gp-pdf-topbar.gp-html-viewer-bar {
+		display: flex;
 		flex-wrap: wrap;
+		align-items: center;
+		justify-content: space-between;
+		gap: var(--gp-gap-xs);
+
+		& .gp-seg-group {
+			max-width: 100%;
+			flex-wrap: nowrap;
+			overflow-x: auto;
+			scrollbar-width: none;
+
+			&::-webkit-scrollbar {
+				display: none;
+			}
+		}
 	}
 
 	.gp-html-frame-full {
@@ -1154,9 +1170,31 @@
 		padding-top: var(--gp-pad-sm);
 	}
 
+	.gp-subject-sticky-bar {
+		position: sticky;
+		top: calc(var(--gp-pad-sm) + env(safe-area-inset-top) + 7.2rem);
+		z-index: 25;
+		display: flex;
+		flex-direction: column;
+		gap: var(--gp-gap-xs);
+		padding: var(--gp-pad-xs);
+		border: var(--gp-border);
+		border-radius: var(--gp-radius);
+		background: var(--gp-surface-elevated);
+		backdrop-filter: var(--gp-blur);
+		box-shadow: var(--gp-shadow);
+		transition: transform 0.24s ease, opacity 0.2s ease, top 0.24s ease;
+	}
+
+	.gp-shell:has(.gp-top-card.is-hidden) .gp-subject-sticky-bar {
+		transform: translateY(calc(-100% - 8rem));
+		opacity: 0;
+		pointer-events: none;
+	}
+
 	.gp-html-floating-nav {
 		position: sticky;
-		top: 0.65rem;
+		top: calc(0.65rem + env(safe-area-inset-top));
 		z-index: 20;
 		align-self: center;
 		max-width: 100%;
@@ -1165,6 +1203,22 @@
 		align-items: center;
 		justify-content: center;
 		gap: var(--gp-gap-xs);
+		transition: top 0.24s ease;
+
+		& .gp-seg-group {
+			max-width: 100%;
+			flex-wrap: nowrap;
+			overflow-x: auto;
+			scrollbar-width: none;
+
+			&::-webkit-scrollbar {
+				display: none;
+			}
+		}
+	}
+
+	.gp-shell:has(.gp-top-card:not(.is-hidden)) .gp-html-floating-nav {
+		top: calc(var(--gp-pad-sm) + env(safe-area-inset-top) + 14.1rem);
 	}
 
 	.gp-html-fs-btn {
@@ -1230,18 +1284,17 @@
 	}
 
 	.gp-pdf-fullscreen {
-		height: calc(100dvh - 120px);
-		min-height: 540px;
+		height: 100dvh;
+		min-height: 100dvh;
 		width: 100%;
 		display: flex;
 		flex-direction: column;
 		background: var(--gp-bg);
-		border: var(--gp-border);
-		border-radius: var(--gp-radius);
+		padding-bottom: env(safe-area-inset-bottom);
 		overflow: hidden;
 
 		& .gp-pdf-topbar {
-			padding: var(--gp-pad-xs) var(--gp-pad-md);
+			padding: calc(var(--gp-pad-xs) + env(safe-area-inset-top)) var(--gp-pad-md) var(--gp-pad-xs);
 			background: var(--gp-surface-elevated);
 			backdrop-filter: var(--gp-blur);
 			border-bottom: var(--gp-border);
