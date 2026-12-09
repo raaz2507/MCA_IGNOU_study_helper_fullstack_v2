@@ -1,5 +1,6 @@
 import { Suspense, lazy } from "react";
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
+import { Toaster } from "sonner";
 import { AuthProvider } from "./core/auth-context.js";
 import { ProgramProvider } from "./core/program-context.js";
 import { RouteVisitTracker } from "./core/RouteVisitTracker.js";
@@ -24,6 +25,7 @@ export function App() {
 		<AuthProvider>
 			<ProgramProvider>
 				<BrowserRouter>
+					<Toaster position="bottom-right" richColors closeButton />
 					<RouteVisitTracker />
 					<Suspense fallback={<div className="gp-main">Loading...</div>}>
 						<Routes>

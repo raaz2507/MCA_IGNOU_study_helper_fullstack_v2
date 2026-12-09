@@ -173,10 +173,10 @@ export function QuestionBankPage() {
 	}, [activeDualConcept, dualView]);
 
 	if (loadError) {
-		return <div className="gp-qb-shell"><p style={{ color: "#b91c1c", padding: "24px" }}>{loadError}</p></div>;
+		return <div className="gp-qb-shell"><p className="gp-qb-error-msg">{loadError}</p></div>;
 	}
 	if (!dataset) {
-		return <div className="gp-qb-shell"><p style={{ color: "#64748b", padding: "24px" }}>Loading Question Bank...</p></div>;
+		return <div className="gp-qb-shell"><p className="gp-qb-loading-msg">Loading Question Bank...</p></div>;
 	}
 
 	const activeAnswerIdx = answerTarget
@@ -277,6 +277,7 @@ export function QuestionBankPage() {
 					subjectCode={dataset.subjectCode}
 					conceptId={answerTarget.conceptId}
 					conceptTitle={answerTarget.conceptTitle}
+					concept={dataset.concepts.find((c) => c.id === answerTarget.conceptId)}
 					variant={answerTarget.variant}
 					qNumLabel={answerTarget.qNumLabel}
 					onClose={() => setAnswerTarget(null)}

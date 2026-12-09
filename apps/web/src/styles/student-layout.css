@@ -2466,3 +2466,100 @@
 		transform: scale(0.95);
 	}
 }
+
+/* Student DRY Utilities (Zero Inline Styles) */
+.gp-about-prose {
+	display: grid;
+	gap: var(--gp-gap-sm);
+	font-size: 0.875rem;
+	line-height: 1.65;
+}
+
+.gp-about-list {
+	margin: 0;
+	padding-left: 1.2rem;
+	display: grid;
+	gap: var(--gp-gap-xs);
+}
+
+.gp-about-rating-label {
+	font-size: 0.78rem;
+	font-weight: 700;
+	color: var(--gp-text-muted);
+	margin-bottom: 6px;
+}
+
+.gp-justify-start {
+	justify-self: start;
+}
+
+.gp-stat-value--compact {
+	font-size: 1.125rem;
+	padding-top: 6px;
+}
+
+.gp-prose-muted {
+	margin: 0;
+	font-size: 0.84rem;
+	color: var(--gp-text-muted);
+	line-height: 1.6;
+}
+
+.gp-prose-ok {
+	margin: 0;
+	font-size: 0.84rem;
+	color: var(--gp-ink-green);
+	font-weight: 600;
+}
+
+.gp-hidden-input {
+	display: none;
+}
+
+.gp-row-default {
+	cursor: default;
+}
+
+.gp-clickable {
+	cursor: pointer;
+}
+
+.gp-pad-lg-box {
+	padding: var(--gp-pad-lg);
+}
+
+.gp-chart-box--compact {
+	height: 230px;
+}
+
+.gp-inline-gap-xs {
+	display: inline-flex;
+	gap: 6px;
+}
+
+.gp-btn--disabled {
+	opacity: 0.45;
+	cursor: not-allowed;
+	filter: grayscale(0.6);
+}
+
+.gp-video-rating-title {
+	font-size: 0.9rem;
+}
+
+.gp-video-rating-count {
+	font-size: 0.78rem;
+	font-weight: 700;
+}
+
+.gp-video-link-sm {
+	font-size: 0.82rem;
+}
+
+.gp-video-teacher-sm {
+	font-size: 0.85rem;
+}
+
+.gp-flex-grow-240 {
+	flex: 1 1 240px;
+}

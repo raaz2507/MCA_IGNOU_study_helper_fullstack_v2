@@ -342,7 +342,7 @@ export function StudentProgressPage() {
 			<section className="gp-chart-card">
 				<div className="gp-chart-head">
 					<h3>Overall {selectedProgram?.code ?? "Program"} Progress</h3>
-					<div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", alignItems: "center" }}>
+					<div className="gp-row-wrap">
 						<span>
 							{programOverview.activeSubjects} / {programOverview.totalSubjects} subjects started · {programOverview.totalRevised} Revised ·{" "}
 							{programOverview.totalSaved} Saved
@@ -353,7 +353,7 @@ export function StudentProgressPage() {
 					</div>
 				</div>
 				{programOverview.semesters.length > 0 && (
-					<div className="gp-chart-box" style={{ height: "230px" }}>
+					<div className="gp-chart-box gp-chart-box--compact">
 						<ChartCanvas config={semesterChartConfig} />
 					</div>
 				)}
@@ -363,7 +363,7 @@ export function StudentProgressPage() {
 			<div className="gp-prep-card">
 				<div className="gp-prep-info">
 					<strong>Subject Breakdown</strong>
-					<span style={{ fontSize: "12.5px", color: "var(--gp-muted)" }}>
+					<span className="gp-muted gp-text-sm">
 						Select a subject to inspect Block/Unit progress, High-Yield coverage, and saved topics
 					</span>
 				</div>
@@ -385,10 +385,10 @@ export function StudentProgressPage() {
 				</select>
 			</div>
 
-			{subjectLoading && <p style={{ color: "var(--gp-muted)" }}>Loading {subjectCode} progress...</p>}
+			{subjectLoading && <p className="gp-muted">Loading {subjectCode} progress...</p>}
 			{subjectError && !subjectLoading && (
 				<section className="gp-chart-card">
-					<p style={{ margin: 0, color: "var(--gp-muted)" }}>{subjectError}</p>
+					<p className="gp-muted gp-m-0">{subjectError}</p>
 				</section>
 			)}
 
@@ -495,7 +495,7 @@ export function StudentProgressPage() {
 								<span>{summary.pendingHighYield.length} left</span>
 							</div>
 							{summary.pendingHighYield.length === 0 ? (
-								<p style={{ margin: 0, fontSize: "13.5px", color: "#15803d", fontWeight: 600 }}>
+								<p className="gp-prose-ok">
 									All 3x+ High-Yield topics are revised!
 								</p>
 							) : (
@@ -531,7 +531,7 @@ export function StudentProgressPage() {
 								<span>{summary.savedConcepts.length} saved</span>
 							</div>
 							{summary.savedConcepts.length === 0 ? (
-								<p style={{ margin: 0, fontSize: "13.5px", color: "var(--gp-muted)" }}>
+								<p className="gp-prose-muted">
 									No topics bookmarked yet. Click &ldquo;☆ Save&rdquo; on any question in Question Bank.
 								</p>
 							) : (
@@ -554,7 +554,7 @@ export function StudentProgressPage() {
 														{c.repeatCount}x · {c.blockId} · {c.unitName.replace(/^Unit-\d+:\s*/, "")}
 													</span>
 												</button>
-												<div style={{ display: "inline-flex", gap: "6px" }}>
+												<div className="gp-inline-gap-xs">
 													<button
 														type="button"
 														className={`gp-prog-btn ${isRev ? "revised" : ""}`}

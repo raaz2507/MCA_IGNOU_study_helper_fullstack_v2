@@ -645,6 +645,18 @@
     "question": "Prepare the state transition table and deduce the regular expression for the language accepted by the finite automata given below :\n{{MEDIA:m1}}\nWill this automata accept the input string \"0001001\", check."
   },
   "MCA_MCS212_2026_JUN_SET1_Q5BI": {
-    "question": "Write short notes on following : 5×3=15\n(i) Edge colouring\n(ii) Halting Problem\n\n(iii) Non-Deterministic Turing machine\n\n(iv) Moore Machines\n\n(v) Equivalence relations"
+    "question": "Write short notes on: Edge colouring"
+  },
+  "MCA_MCS212_2026_JUN_SET1_Q5BII": {
+    "question": "Write short notes on: Halting Problem"
+  },
+  "MCA_MCS212_2026_JUN_SET1_Q5BIII": {
+    "question": "Write short notes on: Non-Deterministic Turing machine"
+  },
+  "MCA_MCS212_2026_JUN_SET1_Q5BIV": {
+    "question": "Write short notes on: Moore Machines"
+  },
+  "MCA_MCS212_2026_JUN_SET1_Q5BV": {
+    "question": "Write short notes on: Equivalence relations"
   }
 }

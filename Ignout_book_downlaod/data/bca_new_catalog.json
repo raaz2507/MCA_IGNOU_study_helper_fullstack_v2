@@ -1,0 +1,2004 @@
+{
+  "program": "BCA_new",
+  "display_name": "Bachelor of Computer Applications (BCA_New)",
+  "root_handle": "123456789/106391",
+  "generated_at": "2026-11-27T20:25:20.896636+00:00",
+  "total_pdfs": 332,
+  "program_guide": [
+    {
+      "title": "Programme Guide",
+      "filename": "Programme_Guide_(1).pdf",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/124490/1/Programme%20Guide%20%281%29.pdf"
+    }
+  ],
+  "semesters": {
+    "Sem_1": {
+      "BCSL_013": {
+        "title": "BCSL-013_Computer_Basics_and_PC_Software_Lab",
+        "study_material": {
+          "Block-1_Lab_Course": [
+            {
+              "title": "Unit-6 Browsing and Discussion Forum",
+              "filename": "Unit-6_Browsing_and_Discussion_Forum.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/11022/1/Unit-6.pdf"
+            },
+            {
+              "title": "Unit-5 E-mail",
+              "filename": "Unit-5_E-mail.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/11021/1/Unit-5.pdf"
+            },
+            {
+              "title": "Unit-4 PowerPoint",
+              "filename": "Unit-4_PowerPoint.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/11019/1/Unit-4.pdf"
+            },
+            {
+              "title": "Unit-3 Spread Sheet",
+              "filename": "Unit-3_Spread_Sheet.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/11017/1/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Word Processor",
+              "filename": "Unit-2_Word_Processor.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/11015/1/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Operating System",
+              "filename": "Unit-1_Operating_System.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/11013/1/Unit-1.pdf"
+            }
+          ]
+        }
+      },
+      "BCS_012": {
+        "title": "BCS-012_Mathematics",
+        "study_material": {
+          "Block-1_Algebra-I": [
+            {
+              "title": "Unit-4 Mathematical Induction",
+              "filename": "Unit-4_Mathematical_Induction.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10976/1/Unit-4.pdf"
+            },
+            {
+              "title": "Unit-3 Matrices-II",
+              "filename": "Unit-3_Matrices-II.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10975/1/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Matrices-I",
+              "filename": "Unit-2_Matrices-I.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10974/1/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Determinants",
+              "filename": "Unit-1_Determinants.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10973/1/Unit-1.pdf"
+            }
+          ],
+          "Block-2_Algebra-II": [
+            {
+              "title": "Unit-4 Inequalities",
+              "filename": "Unit-4_Inequalities.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10983/1/Unit-4.pdf"
+            },
+            {
+              "title": "Unit-3 Equations",
+              "filename": "Unit-3_Equations.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10981/1/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Complex Number",
+              "filename": "Unit-2_Complex_Number.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10980/1/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Sequence and Series",
+              "filename": "Unit-1_Sequence_and_Series.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10979/1/Unit-1.pdf"
+            }
+          ],
+          "Block-3_Calculus": [
+            {
+              "title": "Unit-4 Application of Integral Calculus",
+              "filename": "Unit-4_Application_of_Integral_Calculus.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10994/1/Unit-4.pdf"
+            },
+            {
+              "title": "Unit-3 Integration",
+              "filename": "Unit-3_Integration.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10992/1/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Simple Application of Differential Calculus",
+              "filename": "Unit-2_Simple_Application_of_Differential_Calculus.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10991/1/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Differential Calculus",
+              "filename": "Unit-1_Differential_Calculus.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10989/1/Unit-1.pdf"
+            }
+          ],
+          "Block-4_Vectors_and_Three-Dimensional_Geometry": [
+            {
+              "title": "Unit-4 Linear Programming",
+              "filename": "Unit-4_Linear_Programming.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/11006/1/Unit-4.pdf"
+            },
+            {
+              "title": "Unit-3 Three- Dimensional Geometry-I",
+              "filename": "Unit-3_Three-_Dimensional_Geometry-I.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/11004/1/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Vectors-II",
+              "filename": "Unit-2_Vectors-II.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/11001/1/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Vectors-I",
+              "filename": "Unit-1_Vectors-I.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10996/1/Unit-1.pdf"
+            }
+          ]
+        }
+      },
+      "BCS_111": {
+        "title": "BCS-111_Computer_Basics_and_PC_Software",
+        "study_material": {
+          "Block_1_Basics_of_Computer_Hardware": [
+            {
+              "title": "Unit-5 My Personal Computer",
+              "filename": "Unit-5_My_Personal_Computer.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10959/1/Unit-5.pdf"
+            },
+            {
+              "title": "Unit-4 Input Output Devices",
+              "filename": "Unit-4_Input_Output_Devices.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10957/1/Unit-4.pdf"
+            },
+            {
+              "title": "Unit-3 Memory System",
+              "filename": "Unit-3_Memory_System.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10955/1/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Functioning of a Computer",
+              "filename": "Unit-2_Functioning_of_a_Computer.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10954/1/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Computer their Origin and Applications",
+              "filename": "Unit-1_Computer_their_Origin_and_Applications.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10950/1/Unit-1.pdf"
+            }
+          ],
+          "Block_2_Basics_of_Computer_Software": [
+            {
+              "title": "Unit-4 Computer Applications",
+              "filename": "Unit-4_Computer_Applications.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10967/1/Unit-4.pdf"
+            },
+            {
+              "title": "Unit-3 Concept in Programming Language",
+              "filename": "Unit-3_Concept_in_Programming_Language.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10966/1/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Operating System",
+              "filename": "Unit-2_Operating_System.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10964/1/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Software Evolution",
+              "filename": "Unit-1_Software_Evolution.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10962/1/Unit-1.pdf"
+            }
+          ],
+          "Block_3_Internet_Technologies": [
+            {
+              "title": "UNit-3 Web Applications-II",
+              "filename": "UNit-3_Web_Applications-II.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10972/1/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Web Applications-I",
+              "filename": "Unit-2_Web_Applications-I.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10970/1/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Networking and Internet",
+              "filename": "Unit-1_Networking_and_Internet.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10968/1/Unit-1.pdf"
+            }
+          ]
+        }
+      },
+      "BEGLA_136": {
+        "title": "BEGLA-136_English_at_the_Workplace",
+        "study_material": {
+          "Block-1_Exploring_the_Job_Market": [
+            {
+              "title": "Unit-4 Preparing for the Job",
+              "filename": "Unit-4_Preparing_for_the_Job.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/56590/2/B-1U-4.pdf"
+            },
+            {
+              "title": "Unit-3 Responding to Job Advertisements",
+              "filename": "Unit-3_Responding_to_Job_Advertisements.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/56589/1/B-1U-3.pdf"
+            },
+            {
+              "title": "Unit-2 Searching for a Job",
+              "filename": "Unit-2_Searching_for_a_Job.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/56587/1/B-1U-2.pdf"
+            },
+            {
+              "title": "Unit-1 Profiling Oneself for the Job",
+              "filename": "Unit-1_Profiling_Oneself_for_the_Job.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/56585/1/B-1U-1.pdf"
+            },
+            {
+              "title": "Block-1 Exploring the Job Market",
+              "filename": "Block-1_Exploring_the_Job_Market.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/56583/3/Block-1.pdf"
+            }
+          ],
+          "Block-2_Preparing_for_Job_Interviews": [
+            {
+              "title": "Unit-8 Preparing to Face an Interview",
+              "filename": "Unit-8_Preparing_to_Face_an_Interview.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/56598/1/B-2U-8.pdf"
+            },
+            {
+              "title": "Unit-7 Writing Your Curriculum Vitae (CV)",
+              "filename": "Unit-7_Writing_Your_Curriculum_Vitae_(CV).pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/56597/1/B-2U-7.pdf"
+            },
+            {
+              "title": "Unit-6 Portfolio Making",
+              "filename": "Unit-6_Portfolio_Making.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/56596/1/B-2U-6.pdf"
+            },
+            {
+              "title": "Unit-5 Using Body Language Effectively",
+              "filename": "Unit-5_Using_Body_Language_Effectively.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/56595/1/B-2U-5.pdf"
+            },
+            {
+              "title": "Block-2 Preparing for Job Interviews",
+              "filename": "Block-2_Preparing_for_Job_Interviews.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/56593/3/Block-2.pdf"
+            }
+          ],
+          "Block-3_Skills_for_the_Workplace-I": [
+            {
+              "title": "Unit-12 Work Ethics",
+              "filename": "Unit-12_Work_Ethics.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/56606/1/B-3U-12.pdf"
+            },
+            {
+              "title": "Unit-11 Essentials of Customer Service",
+              "filename": "Unit-11_Essentials_of_Customer_Service.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/56605/1/B-3U-11.pdf"
+            },
+            {
+              "title": "Unit-10 Understanding Customers",
+              "filename": "Unit-10_Understanding_Customers.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/56603/1/B-3U-10.pdf"
+            },
+            {
+              "title": "Unit-9 Etiquette, Cultural Awareness and Gender Perceptions",
+              "filename": "Unit-9_Etiquette,_Cultural_Awareness_and_Gender_Perceptions.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/56601/1/B-3U-9.pdf"
+            },
+            {
+              "title": "Block-3 Skills for the Workplace-I",
+              "filename": "Block-3_Skills_for_the_Workplace-I.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/56600/3/Block-3.pdf"
+            }
+          ],
+          "Block-4_Skills_for_the_Workplace-II": [
+            {
+              "title": "Unit-16 Writing Business Emails",
+              "filename": "Unit-16_Writing_Business_Emails.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/56612/1/B-4U-16.pdf"
+            },
+            {
+              "title": "Unit-15 Writing Business Letters",
+              "filename": "Unit-15_Writing_Business_Letters.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/56611/1/B-4U-15.pdf"
+            },
+            {
+              "title": "Unit-14 Marking Presentations",
+              "filename": "Unit-14_Marking_Presentations.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/56610/1/B-4U-14.pdf"
+            },
+            {
+              "title": "Unit-13 Participating in Discussions",
+              "filename": "Unit-13_Participating_in_Discussions.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/56609/1/B-4U-13.pdf"
+            },
+            {
+              "title": "Block-4 Skills for the Workplace-II",
+              "filename": "Block-4_Skills_for_the_Workplace-II.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/56608/3/Block-4.pdf"
+            }
+          ]
+        }
+      },
+      "BEVAE_181": {
+        "title": "BEVAE-181_Environmental_Studies",
+        "study_material": {
+          "Block-1_An_Introduction_to_Environment_and_Environmental_Studies": [
+            {
+              "title": "Unit-1 Our environment",
+              "filename": "Unit-1_Our_environment.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/66158/1/Unit1.pdf"
+            },
+            {
+              "title": "Unit-3 Major ecosystem",
+              "filename": "Unit-3_Major_ecosystem.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/62416/1/Unit3.pdf"
+            },
+            {
+              "title": "Block-1 An introduction to environment and environmental studies",
+              "filename": "Block-1_An_introduction_to_environment_and_environmental_studies.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/62413/2/Block1.pdf"
+            },
+            {
+              "title": "Unit-1 Our environment",
+              "filename": "Unit-1_Our_environment.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/62414/1/Unit1.pdf"
+            }
+          ],
+          "Block-2_Natural_Resources": [
+            {
+              "title": "Unit-7 Energy resources",
+              "filename": "Unit-7_Energy_resources.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/66170/1/Unit7.pdf"
+            },
+            {
+              "title": "Block-2 Natural resources",
+              "filename": "Block-2_Natural_resources.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/66167/1/Block2.pdf"
+            },
+            {
+              "title": "Unit-4 Land and water resources",
+              "filename": "Unit-4_Land_and_water_resources.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/66166/2/Unit4.pdf"
+            },
+            {
+              "title": "Unit-6 Biodiversity: value and services",
+              "filename": "Unit-6_Biodiversity_value_and_services.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/62426/1/Unit6.pdf"
+            },
+            {
+              "title": "Unit-5 Forest resources",
+              "filename": "Unit-5_Forest_resources.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/62425/1/Unit5.pdf"
+            }
+          ],
+          "Block-3_Environmental_Issues_and_Concerns": [
+            {
+              "title": "Unit-11 Global environmental issues",
+              "filename": "Unit-11_Global_environmental_issues.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/66175/1/Unit11.pdf"
+            },
+            {
+              "title": "Unit-10 Waste management",
+              "filename": "Unit-10_Waste_management.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/66174/1/Unit10.pdf"
+            },
+            {
+              "title": "Block-3 Environmental issues and concerns",
+              "filename": "Block-3_Environmental_issues_and_concerns.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/66171/1/Block3.pdf"
+            },
+            {
+              "title": "Unit-9 Environmental pollution and hazards",
+              "filename": "Unit-9_Environmental_pollution_and_hazards.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/62442/1/Unit9.pdf"
+            },
+            {
+              "title": "Unit-8 Biodiversity: threats and conservation",
+              "filename": "Unit-8_Biodiversity_threats_and_conservation.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/62441/1/Unit8.pdf"
+            }
+          ],
+          "Block-4_Protecting_Our_Environment_Policies_and_Practices": [
+            {
+              "title": "Block-4 Protecting our environment: policies and practices",
+              "filename": "Block-4_Protecting_our_environment_policies_and_practices.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/66176/1/Block4.pdf"
+            },
+            {
+              "title": "Unit-14 Environmental ethics",
+              "filename": "Unit-14_Environmental_ethics.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/62448/1/Unit14.pdf"
+            },
+            {
+              "title": "Unit-13 Human communities and environment",
+              "filename": "Unit-13_Human_communities_and_environment.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/62449/1/Unit13.pdf"
+            },
+            {
+              "title": "Unit-12 Environmental legislation",
+              "filename": "Unit-12_Environmental_legislation.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/62447/1/Unit12.pdf"
+            }
+          ]
+        }
+      }
+    },
+    "Sem_2": {
+      "FEG_02": {
+        "title": "FEG-02_Foundation_course_in_English-2",
+        "study_material": {
+          "Block-1_English-II_Part-1": [
+            {
+              "title": "Unit-6 Writing Reports-1 Reporting Events",
+              "filename": "Unit-6_Writing_Reports-1_Reporting_Events.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10780/1/Unit-6.pdf"
+            },
+            {
+              "title": "Unit-5 Note-Taking-l",
+              "filename": "Unit-5_Note-Taking-l.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10779/1/Unit-5.pdf"
+            },
+            {
+              "title": "Unit-4 Expository Composition",
+              "filename": "Unit-4_Expository_Composition.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10778/1/Unit-4.pdf"
+            },
+            {
+              "title": "Unit-3 Writing a Composition",
+              "filename": "Unit-3_Writing_a_Composition.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10777/1/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Writing Paragraphs-2 The Development of a Paragraph",
+              "filename": "Unit-2_Writing_Paragraphs-2_The_Development_of_a_Paragraph.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10776/1/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Writing Paragraphs-1",
+              "filename": "Unit-1_Writing_Paragraphs-1.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10775/1/Unit-1.pdf"
+            }
+          ],
+          "Block-2_English-II_Part-2": [
+            {
+              "title": "Unit-12 Writing Summaries-II",
+              "filename": "Unit-12_Writing_Summaries-II.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10792/1/Unit-12.pdf"
+            },
+            {
+              "title": "Unit-11 Writing Summaries-I",
+              "filename": "Unit-11_Writing_Summaries-I.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10790/1/Unit-11.pdf"
+            },
+            {
+              "title": "Unit-10 Writing Reports-2 Reporting Meetings and Speeches",
+              "filename": "Unit-10_Writing_Reports-2_Reporting_Meetings_and_Speeches.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10788/1/Unit-10.pdf"
+            },
+            {
+              "title": "Unit-9 Note-taking-2 Use of Tables and Diagrams",
+              "filename": "Unit-9_Note-taking-2_Use_of_Tables_and_Diagrams.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10787/1/Unit-9.pdf"
+            },
+            {
+              "title": "Unit-8 Argumentative Composition-II",
+              "filename": "Unit-8_Argumentative_Composition-II.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10785/1/Unit-8.pdf"
+            },
+            {
+              "title": "Unit-7 Argumentative Composition-I",
+              "filename": "Unit-7_Argumentative_Composition-I.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10783/1/Unit-7.pdf"
+            }
+          ],
+          "Block-3_English-II_Part-3": [
+            {
+              "title": "Unit-18 Writing Summaries-III",
+              "filename": "Unit-18_Writing_Summaries-III.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10806/1/Unit-18.pdf"
+            },
+            {
+              "title": "Unit-17 Writing Repprts-4 Reporting Surveys",
+              "filename": "Unit-17_Writing_Repprts-4_Reporting_Surveys.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10805/1/Unit-17.pdf"
+            },
+            {
+              "title": "Unit-16 Writing Reports-3 Reporting Interviews",
+              "filename": "Unit-16_Writing_Reports-3_Reporting_Interviews.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10804/1/Unit-16.pdf"
+            },
+            {
+              "title": "Unit-15 Narrative Composition-II",
+              "filename": "Unit-15_Narrative_Composition-II.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10802/1/Unit-15.pdf"
+            },
+            {
+              "title": "Unit-14 Narrative Composition-I",
+              "filename": "Unit-14_Narrative_Composition-I.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10800/1/Unit-14.pdf"
+            },
+            {
+              "title": "Unit-13 Writing Paragraphs-III",
+              "filename": "Unit-13_Writing_Paragraphs-III.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10797/1/Unit-13.pdf"
+            }
+          ],
+          "Block-4_English-II_Part-4": [
+            {
+              "title": "Unit-24 Summing Up",
+              "filename": "Unit-24_Summing_Up.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10824/1/Unit-24.pdf"
+            },
+            {
+              "title": "Unit-23 Writing Reports–5 Reporting Experiments",
+              "filename": "Unit-23_Writing_Reports–5_Reporting_Experiments.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10821/1/Unit-23.pdf"
+            },
+            {
+              "title": "Unit-22 Note-taking-III",
+              "filename": "Unit-22_Note-taking-III.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10818/1/Unit-22.pdf"
+            },
+            {
+              "title": "Unit-21 Descriptive Composition–3 Describing Conditions and Processes",
+              "filename": "Unit-21_Descriptive_Composition–3_Describing_Conditions_and_Processes.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10812/1/Unit-21.pdf"
+            },
+            {
+              "title": "Unit-20 Descriptive Composition–2 Describing Places and Objects",
+              "filename": "Unit-20_Descriptive_Composition–2_Describing_Places_and_Objects.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10810/1/Unit-20.pdf"
+            },
+            {
+              "title": "Unit-19 Descriptive Composition-1 Describing Persons",
+              "filename": "Unit-19_Descriptive_Composition-1_Describing_Persons.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/10808/1/Unit-19.pdf"
+            }
+          ]
+        }
+      },
+      "MCSL_204": {
+        "title": "MCSL-204_Windows_and_Linux_Lab",
+        "study_material": [
+          {
+            "title": "MCSL-204 Windows and Linux Lab",
+            "filename": "MCSL-204_Windows_and_Linux_Lab.pdf",
+            "url": "https://egyankosh.ac.in/bitstream/123456789/72667/3/MCSL-204%28English%29.pdf"
+          }
+        ]
+      },
+      "MCSL_205": {
+        "title": "MCSL-205_C_and_Python_Lab",
+        "study_material": [
+          {
+            "title": "MCSL-205 C and Python Lab",
+            "filename": "MCSL-205_C_and_Python_Lab.pdf",
+            "url": "https://egyankosh.ac.in/bitstream/123456789/72733/3/MCSL-205%28English%29.pdf"
+          }
+        ]
+      },
+      "MCS_201": {
+        "title": "MCS-201_Programming_in_C_and_Python",
+        "study_material": {
+          "Block-1_An_Introduction_to_C": [
+            {
+              "title": "Unit-4 Arrays and Strings",
+              "filename": "Unit-4_Arrays_and_Strings.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72709/1/Unit-4.pdf"
+            },
+            {
+              "title": "Unit-3 Decision and Loop Control Statements",
+              "filename": "Unit-3_Decision_and_Loop_Control_Statements.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72708/1/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Data Types, Operators and Expressions",
+              "filename": "Unit-2_Data_Types,_Operators_and_Expressions.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72707/1/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Programming Fundamentals",
+              "filename": "Unit-1_Programming_Fundamentals.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72705/1/Unit-1.pdf"
+            },
+            {
+              "title": "Block-1 An Introduction to C",
+              "filename": "Block-1_An_Introduction_to_C.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72704/1/Block-1.pdf"
+            }
+          ],
+          "Block-2_Functions,_Structures,_Pointers_and_File_Handling_In_C": [
+            {
+              "title": "Unit-8 File Handling",
+              "filename": "Unit-8_File_Handling.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72718/1/Unit-8.pdf"
+            },
+            {
+              "title": "Unit-7 Pointers",
+              "filename": "Unit-7_Pointers.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72716/1/Unit-7.pdf"
+            },
+            {
+              "title": "Unit-6 Structures and Unions",
+              "filename": "Unit-6_Structures_and_Unions.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72715/1/Unit-6.pdf"
+            },
+            {
+              "title": "Unit-5 Functions",
+              "filename": "Unit-5_Functions.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72714/1/Unit-5.pdf"
+            },
+            {
+              "title": "Block-2 Functions, Structures, Pointers and File Handling In C",
+              "filename": "Block-2_Functions,_Structures,_Pointers_and_File_Handling_In_C.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72712/1/Block-2.pdf"
+            }
+          ],
+          "Block-3_Introduction_to_Python_Programming": [
+            {
+              "title": "Unit-12 Modules and Packages",
+              "filename": "Unit-12_Modules_and_Packages.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72725/1/Unit-12.pdf"
+            },
+            {
+              "title": "Unit-11 Functions and Files Handling In Python",
+              "filename": "Unit-11_Functions_and_Files_Handling_In_Python.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72724/1/Unit-11.pdf"
+            },
+            {
+              "title": "Unit-10 Data Structures and Control Statements in Python",
+              "filename": "Unit-10_Data_Structures_and_Control_Statements_in_Python.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72723/1/Unit-10.pdf"
+            },
+            {
+              "title": "Unit-9 Introduction to Python",
+              "filename": "Unit-9_Introduction_to_Python.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72722/1/Unit-9.pdf"
+            },
+            {
+              "title": "Block-3 Introduction to Python Programming",
+              "filename": "Block-3_Introduction_to_Python_Programming.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72721/1/Block-3.pdf"
+            }
+          ],
+          "Block-4_Advance_Features_in_Python": [
+            {
+              "title": "Unit-16 Data Access Using Python",
+              "filename": "Unit-16_Data_Access_Using_Python.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72731/1/Unit-16.pdf"
+            },
+            {
+              "title": "Unit-15 Python-Advance Concepts",
+              "filename": "Unit-15_Python-Advance_Concepts.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72730/1/Unit-15.pdf"
+            },
+            {
+              "title": "Unit-14 Exception Handling in Python Programming",
+              "filename": "Unit-14_Exception_Handling_in_Python_Programming.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72729/1/Unit-14.pdf"
+            },
+            {
+              "title": "Unit-13 Classes in Python",
+              "filename": "Unit-13_Classes_in_Python.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72728/1/Unit-13.pdf"
+            },
+            {
+              "title": "Block-4 Advance Features in Python",
+              "filename": "Block-4_Advance_Features_in_Python.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72727/1/Block-4.pdf"
+            }
+          ]
+        }
+      },
+      "MCS_202": {
+        "title": "MCS-202_Computer_Organisation",
+        "study_material": {
+          "Block-1_Data_Representation_and_Logic_Circuit": [
+            {
+              "title": "Block-1 Data Representation and Logic Circuits",
+              "filename": "Block-1_Data_Representation_and_Logic_Circuits.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/76298/1/Block-1.pdf"
+            },
+            {
+              "title": "Unit-1 A Computer System",
+              "filename": "Unit-1_A_Computer_System.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/76297/1/Unit1.pdf"
+            },
+            {
+              "title": "Unit-4 Logic circuits: sequential circuits",
+              "filename": "Unit-4_Logic_circuits_sequential_circuits.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/73846/1/Unit-4.pdf"
+            },
+            {
+              "title": "Unit-3 Logic circuits: an introduction",
+              "filename": "Unit-3_Logic_circuits_an_introduction.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/73844/1/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Data Representation",
+              "filename": "Unit-2_Data_Representation.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/73841/1/Unit-2.pdf"
+            }
+          ],
+          "Block-2_Memory_and_Input_Output_Organisation": [
+            {
+              "title": "Unit-8 Device Technology",
+              "filename": "Unit-8_Device_Technology.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/76301/1/Unit8.pdf"
+            },
+            {
+              "title": "Unit-7 Input/output Organisation",
+              "filename": "Unit-7_Input_output_Organisation.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/76300/1/Unit7.pdf"
+            },
+            {
+              "title": "Block-2 Memory and Input/output Organisation",
+              "filename": "Block-2_Memory_and_Input_output_Organisation.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/76299/1/Block-2.pdf"
+            },
+            {
+              "title": "Unit-6 Advance memory organisation",
+              "filename": "Unit-6_Advance_memory_organisation.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/73848/1/Unit-6.pdf"
+            },
+            {
+              "title": "Unit-5 The Memory system",
+              "filename": "Unit-5_The_Memory_system.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/73847/1/Unit-5.pdf"
+            }
+          ],
+          "Block-3_The_Processing_Unit": [
+            {
+              "title": "Unit-12 Reduced Instruction Set Computer Architecture",
+              "filename": "Unit-12_Reduced_Instruction_Set_Computer_Architecture.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79671/1/Unit-12.pdf"
+            },
+            {
+              "title": "Unit-11 The Control Unit",
+              "filename": "Unit-11_The_Control_Unit.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79669/1/Unit-11.pdf"
+            },
+            {
+              "title": "Unit-10 Registers, Micro-operations and Instruction Execution",
+              "filename": "Unit-10_Registers,_Micro-operations_and_Instruction_Execution.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79068/1/Unit-10.pdf"
+            },
+            {
+              "title": "Unit-9 Instruction Set Architecture",
+              "filename": "Unit-9_Instruction_Set_Architecture.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79067/1/Unit-9.pdf"
+            },
+            {
+              "title": "Block-3 The Processing Unit",
+              "filename": "Block-3_The_Processing_Unit.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79066/3/Block-3.pdf"
+            }
+          ],
+          "Block-4_Microprocessor_and_Advanced_Architectures": [
+            {
+              "title": "Unit-16 Advanced Architectures",
+              "filename": "Unit-16_Advanced_Architectures.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/77510/3/Unit16.pdf"
+            },
+            {
+              "title": "Unit-15 Assembly Language Programming",
+              "filename": "Unit-15_Assembly_Language_Programming.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/77509/3/Unit15.pdf"
+            },
+            {
+              "title": "Unit-14 Introduction to Assembly Language Programming",
+              "filename": "Unit-14_Introduction_to_Assembly_Language_Programming.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/77508/3/Unit14.pdf"
+            },
+            {
+              "title": "Unit-13 Microprocessor Architecture",
+              "filename": "Unit-13_Microprocessor_Architecture.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/77507/3/Unit13.pdf"
+            },
+            {
+              "title": "Block-4 Microprocessor and Advanced Architectures",
+              "filename": "Block-4_Microprocessor_and_Advanced_Architectures.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/77506/3/Block-4.pdf"
+            }
+          ]
+        }
+      },
+      "MCS_203": {
+        "title": "MCS-203_Operating_Systems",
+        "study_material": {
+          "Block-1_Introduction_to_Operating_Systems_and_Process_Management": [
+            {
+              "title": "Unit-4 Deadlocks",
+              "filename": "Unit-4_Deadlocks.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72506/3/Unit-4.pdf"
+            },
+            {
+              "title": "Unit-3 Interprocess Communication and Synchronization",
+              "filename": "Unit-3_Interprocess_Communication_and_Synchronization.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72505/3/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Processes",
+              "filename": "Unit-2_Processes.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72504/3/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Operating System: An Overview",
+              "filename": "Unit-1_Operating_System_An_Overview.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72502/3/Unit-1.pdf"
+            },
+            {
+              "title": "Block-1 Introduction to Operating Systems and Process Management",
+              "filename": "Block-1_Introduction_to_Operating_Systems_and_Process_Management.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72501/3/BLOCK-1.pdf"
+            }
+          ],
+          "Block-2_Memory_Management,_File_Management_and_Security": [
+            {
+              "title": "Unit-4 Security and Protection",
+              "filename": "Unit-4_Security_and_Protection.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72515/3/Unit-4.pdf"
+            },
+            {
+              "title": "Unit-3 I/O and File Management",
+              "filename": "Unit-3_I_O_and_File_Management.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72514/3/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Virtual Memory",
+              "filename": "Unit-2_Virtual_Memory.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72513/3/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Memory Management",
+              "filename": "Unit-1_Memory_Management.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72512/3/Unit-1.pdf"
+            },
+            {
+              "title": "Block-2 Memory Management, File Management and Security",
+              "filename": "Block-2_Memory_Management,_File_Management_and_Security.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72510/3/Block-2.pdf"
+            }
+          ],
+          "Block-3_Advanced_Topics_in_Operating_Systems": [
+            {
+              "title": "Unit-3 Mobile Operating Systems",
+              "filename": "Unit-3_Mobile_Operating_Systems.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72524/3/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Distributed Operating Systems",
+              "filename": "Unit-2_Distributed_Operating_Systems.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72523/3/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Multiprocessor Systems",
+              "filename": "Unit-1_Multiprocessor_Systems.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72522/3/Unit-1.pdf"
+            },
+            {
+              "title": "Block-3 Advanced Topics in Operating Systems",
+              "filename": "Block-3_Advanced_Topics_in_Operating_Systems.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72521/3/Block-3.pdf"
+            }
+          ],
+          "Block-4_Case_Studies": [
+            {
+              "title": "Unit-4 Case Study-iOS",
+              "filename": "Unit-4_Case_Study-iOS.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72533/3/Unit-4.pdf"
+            },
+            {
+              "title": "Unit-3 Case Study- Android",
+              "filename": "Unit-3_Case_Study-_Android.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72531/3/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Case Study-Linux",
+              "filename": "Unit-2_Case_Study-Linux.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72530/3/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Case Study 1- Windows 10",
+              "filename": "Unit-1_Case_Study_1-_Windows_10.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72528/3/Unit-1.pdf"
+            },
+            {
+              "title": "Block-4 Case Studies",
+              "filename": "Block-4_Case_Studies.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72526/3/Block-4.pdf"
+            }
+          ]
+        }
+      }
+    },
+    "Sem_3": {
+      "BCSL_135": {
+        "title": "BCSL-135_DBMS_and_C++_Lab",
+        "study_material": [
+          {
+            "title": "BCSL-135 DBMS and C++ Lab",
+            "filename": "BCSL-135_DBMS_and_C++_Lab.pdf",
+            "url": "https://egyankosh.ac.in/bitstream/123456789/116577/1/BCSL-135.pdf"
+          }
+        ]
+      },
+      "BCS_040": {
+        "title": "BCS-040_Statistical_Techniques",
+        "study_material": {
+          "Block-1_Statistics_and_Probability": [
+            {
+              "title": "Unit-3 Probability Distributions",
+              "filename": "Unit-3_Probability_Distributions.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116636/1/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Probability Concepts",
+              "filename": "Unit-2_Probability_Concepts.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116635/1/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Descriptive Statistics",
+              "filename": "Unit-1_Descriptive_Statistics.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116634/1/Unit-1.pdf"
+            }
+          ],
+          "Block-2_Statistical_Inferences": [
+            {
+              "title": "Unit-7 Applications of Chi-Square In Problems With Categorical Data",
+              "filename": "Unit-7_Applications_of_Chi-Square_In_Problems_With_Categorical_Data.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116641/1/Unit-7.pdf"
+            },
+            {
+              "title": "Unit-6 Tests of Significance",
+              "filename": "Unit-6_Tests_of_Significance.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116640/1/Unit-7.pdf"
+            },
+            {
+              "title": "Unit-5 Estimation",
+              "filename": "Unit-5_Estimation.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116639/1/Unit-5.pdf"
+            },
+            {
+              "title": "Unit-4 Sampling Distributions",
+              "filename": "Unit-4_Sampling_Distributions.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116638/1/Unit-4.pdf"
+            }
+          ],
+          "Block-3_Applied_Statistical_Methods": [
+            {
+              "title": "Unit-11 Statistical Quality Control",
+              "filename": "Unit-11_Statistical_Quality_Control.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116646/1/Unit-11.pdf"
+            },
+            {
+              "title": "Unit-10 Forecasting and Time Series-Analysis",
+              "filename": "Unit-10_Forecasting_and_Time_Series-Analysis.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116645/1/Unit-10.pdf"
+            },
+            {
+              "title": "Unit-9 Regression Analysis",
+              "filename": "Unit-9_Regression_Analysis.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116644/1/Unit-9.pdf"
+            },
+            {
+              "title": "Unit-8 Analysis of Variance: One-Way Classification",
+              "filename": "Unit-8_Analysis_of_Variance_One-Way_Classification.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116643/1/Unit-8.pdf"
+            }
+          ],
+          "Block-4_Sampling": [
+            {
+              "title": "Unit-14 Cluster Sampling and Multistage Sampling",
+              "filename": "Unit-14_Cluster_Sampling_and_Multistage_Sampling.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116650/1/Unit-14.pdf"
+            },
+            {
+              "title": "Unit-13 Stratified Sampling",
+              "filename": "Unit-13_Stratified_Sampling.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116649/1/Unit-13.pdf"
+            },
+            {
+              "title": "Unit-12 Simple Random Sampling and Systematic Sampling",
+              "filename": "Unit-12_Simple_Random_Sampling_and_Systematic_Sampling.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116648/1/Unit-12.pdf"
+            }
+          ]
+        }
+      },
+      "BCS_131": {
+        "title": "BCS-131_Programming_in_C++",
+        "study_material": {
+          "Block-1_Basics_of_Object_Oriented_Programming_&_C++": [
+            {
+              "title": "Unit-4 Constructors and Destructors",
+              "filename": "Unit-4_Constructors_and_Destructors.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116610/1/Unit-4.pdf"
+            },
+            {
+              "title": "Unit-3 Objects and Classes",
+              "filename": "Unit-3_Objects_and_Classes.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116609/1/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Introduction to C++",
+              "filename": "Unit-2_Introduction_to_C++.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116608/1/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Object Oriented Programming",
+              "filename": "Unit-1_Object_Oriented_Programming.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116607/1/Unit-1.pdf"
+            }
+          ],
+          "Block-2_Inheritance_and_Polymorphism_in_C++": [
+            {
+              "title": "Unit-3 Polymorphism and Virtual Function",
+              "filename": "Unit-3_Polymorphism_and_Virtual_Function.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116614/1/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Operator Overloading",
+              "filename": "Unit-2_Operator_Overloading.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116613/1/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Inheritance",
+              "filename": "Unit-1_Inheritance.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116612/1/Unit-1.pdf"
+            }
+          ],
+          "Block-3_Advanced_Features_of_C++": [
+            {
+              "title": "Unit-4 A Case Study",
+              "filename": "Unit-4_A_Case_Study.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116622/1/Unit-4.pdf"
+            },
+            {
+              "title": "Unit-3 Exception Handling",
+              "filename": "Unit-3_Exception_Handling.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116620/1/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Templates and Standard Template Library",
+              "filename": "Unit-2_Templates_and_Standard_Template_Library.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116618/1/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Streams and Files",
+              "filename": "Unit-1_Streams_and_Files.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116616/1/Unit-1.pdf"
+            }
+          ]
+        }
+      },
+      "MCSL_209": {
+        "title": "MCSL-209_Data_Structures_and_Algorithms_Lab",
+        "study_material": [
+          {
+            "title": "Section-1 Data Structures and Algorithms Lab",
+            "filename": "Section-1_Data_Structures_and_Algorithms_Lab.pdf",
+            "url": "https://egyankosh.ac.in/bitstream/123456789/86222/1/Section-1%20%281%29.pdf"
+          }
+        ]
+      },
+      "MCS_207": {
+        "title": "MCS-207_Database_Management_Systems",
+        "study_material": {
+          "Block-1_Introduction_to_Database_Management_System": [
+            {
+              "title": "Unit-3 Entity Relationship Model",
+              "filename": "Unit-3_Entity_Relationship_Model.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/121553/2/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-4 File Organisation in DBMS",
+              "filename": "Unit-4_File_Organisation_in_DBMS.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/121554/2/Unit-4.pdf"
+            },
+            {
+              "title": "Unit-2 Relational Database",
+              "filename": "Unit-2_Relational_Database.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/121552/2/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Database Management System–An Introduction",
+              "filename": "Unit-1_Database_Management_System–An_Introduction.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/121551/2/Unit-1.pdf"
+            },
+            {
+              "title": "Block-1 Introduction to Database Management\r\nSystem",
+              "filename": "Block-1_Introduction_to_Database_Management_System.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/121550/2/Block-1.pdf"
+            }
+          ],
+          "Block-2_Database_Normalisation_and_Database_Query": [
+            {
+              "title": "Unit-9 Advanced SQL",
+              "filename": "Unit-9_Advanced_SQL.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/121540/3/Unit-9.pdf"
+            },
+            {
+              "title": "Unit-8 Structured Query Language (Part-II)",
+              "filename": "Unit-8_Structured_Query_Language_(Part-II).pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/121539/3/Unit-8.pdf"
+            },
+            {
+              "title": "Unit-5 Database Integrity, Functional Dependency and Normalisation",
+              "filename": "Unit-5_Database_Integrity,_Functional_Dependency_and_Normalisation.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/121536/3/Unit-5.pdf"
+            },
+            {
+              "title": "Unit-6 Higher Normal Forms",
+              "filename": "Unit-6_Higher_Normal_Forms.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/121537/3/Unit-6.pdf"
+            },
+            {
+              "title": "Unit-7 Structured Query Language",
+              "filename": "Unit-7_Structured_Query_Language.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/121538/3/Unit-7.pdf"
+            },
+            {
+              "title": "Block-2 Normalisation and Database Queries",
+              "filename": "Block-2_Normalisation_and_Database_Queries.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/121535/2/Block-2.pdf"
+            }
+          ],
+          "Block-3_Database_Transactions_and_Query_Processing": [
+            {
+              "title": "Unit-12 Query Processing and Evaluation",
+              "filename": "Unit-12_Query_Processing_and_Evaluation.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/121544/2/Unit-12.pdf"
+            },
+            {
+              "title": "Unit-10 Transactions and Concurrency Management",
+              "filename": "Unit-10_Transactions_and_Concurrency_Management.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/121543/2/Unit-10.pdf"
+            },
+            {
+              "title": "Block-3 Database Transactions, Recovery and Security",
+              "filename": "Block-3_Database_Transactions,_Recovery_and_Security.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/121541/2/Block-3.pdf"
+            },
+            {
+              "title": "Unit-11 Database Recovery and Security",
+              "filename": "Unit-11_Database_Recovery_and_Security.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/121542/2/Unit-11.pdf"
+            }
+          ],
+          "Block-4_Introduction_to_Advanced_Database_Models": [
+            {
+              "title": "Unit-15 NoSQL Database",
+              "filename": "Unit-15_NoSQL_Database.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/121549/3/Unit-15.pdf"
+            },
+            {
+              "title": "Unit-16 Emerging Database Models",
+              "filename": "Unit-16_Emerging_Database_Models.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/121548/3/Unit-16.pdf"
+            },
+            {
+              "title": "Block-4 Introduction to Advanced Database Models",
+              "filename": "Block-4_Introduction_to_Advanced_Database_Models.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/121545/2/Block-4.pdf"
+            },
+            {
+              "title": "Unit-14 Data Warehousing and Data Mining",
+              "filename": "Unit-14_Data_Warehousing_and_Data_Mining.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/121547/3/Unit-14.pdf"
+            },
+            {
+              "title": "Unit-13 Object-Oriented Database",
+              "filename": "Unit-13_Object-Oriented_Database.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/121546/3/Unit-13.pdf"
+            }
+          ]
+        }
+      },
+      "MCS_208": {
+        "title": "MCS-208_Data_Structures_and_Algorithms",
+        "study_material": {
+          "Block-1_Introduction_to_Algorithms_and_Data_Structures": [
+            {
+              "title": "Unit-3 Lists",
+              "filename": "Unit-3_Lists.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/83090/1/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Arrays",
+              "filename": "Unit-2_Arrays.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/83089/1/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Analysis of Algorithms",
+              "filename": "Unit-1_Analysis_of_Algorithms.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/83087/1/Unit-1.pdf"
+            },
+            {
+              "title": "Block-1 Introduction to Algorithms and Data Structures",
+              "filename": "Block-1_Introduction_to_Algorithms_and_Data_Structures.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/83086/1/Block-1.pdf"
+            }
+          ],
+          "Block-2_Stacks,_Queues_and_Trees": [
+            {
+              "title": "Unit-6 Trees",
+              "filename": "Unit-6_Trees.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/83096/1/Unit-6.pdf"
+            },
+            {
+              "title": "Unit-5 Queues",
+              "filename": "Unit-5_Queues.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/83095/1/Unit-5.pdf"
+            },
+            {
+              "title": "Unit-4 Stacks",
+              "filename": "Unit-4_Stacks.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/83094/1/Unit-4.pdf"
+            },
+            {
+              "title": "Block-2 Stacks, Queues and Trees",
+              "filename": "Block-2_Stacks,_Queues_and_Trees.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/83093/1/Block-2.pdf"
+            }
+          ],
+          "Block-3_Graph_Algorithms_and_Searching_Techniques": [
+            {
+              "title": "Unit-9 Searching and Sorting Techniques",
+              "filename": "Unit-9_Searching_and_Sorting_Techniques.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/83396/1/Unit-9.pdf"
+            },
+            {
+              "title": "Unit-8 Graphs",
+              "filename": "Unit-8_Graphs.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/83395/1/Unit-8.pdf"
+            },
+            {
+              "title": "Unit-7 Advanced Trees",
+              "filename": "Unit-7_Advanced_Trees.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/83393/1/Unit-7.pdf"
+            },
+            {
+              "title": "Block-3 Graph Algorithms and Searching Techniques",
+              "filename": "Block-3_Graph_Algorithms_and_Searching_Techniques.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/83392/1/Block-3.pdf"
+            }
+          ],
+          "Block-4_File_Structures_and_Advanced_Data_Structures": [
+            {
+              "title": "Unit-12 File Structures",
+              "filename": "Unit-12_File_Structures.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/87549/1/Unit-12.pdf"
+            },
+            {
+              "title": "Unit-11 Advanced Data Structures",
+              "filename": "Unit-11_Advanced_Data_Structures.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/87548/1/Unit-11.pdf"
+            },
+            {
+              "title": "Unit-10 Hashing",
+              "filename": "Unit-10_Hashing.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/87547/1/Unit-10.pdf"
+            },
+            {
+              "title": "Block-4 File Structures and Advanced Data Structures",
+              "filename": "Block-4_File_Structures_and_Advanced_Data_Structures.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/87546/1/Block-4.pdf"
+            }
+          ]
+        }
+      }
+    },
+    "Sem_4": {
+      "BCSL_146": {
+        "title": "BCSL-146_Object_Oriented_Programming_using_Java_Lab",
+        "study_material": [
+          {
+            "title": "BCSL-146 Object Oriented Programming using Java Lab",
+            "filename": "BCSL-146_Object_Oriented_Programming_using_Java_Lab.pdf",
+            "url": "https://egyankosh.ac.in/bitstream/123456789/120449/1/BCSL-146.pdf"
+          }
+        ]
+      },
+      "BCSL_147": {
+        "title": "BCSL-147_Web_Programming_Lab",
+        "study_material": [
+          {
+            "title": "BCSL-147 Web Programming Lab",
+            "filename": "BCSL-147_Web_Programming_Lab.pdf",
+            "url": "https://egyankosh.ac.in/bitstream/123456789/120532/1/BCSL-147.pdf"
+          }
+        ]
+      },
+      "BCS_041": {
+        "title": "BCS-041_Fundamentals_of_Computer_Networks",
+        "study_material": {
+          "Block-1_Concepts_of_Communication_and_Networking": [
+            {
+              "title": "Unit-4 Communication Mediums",
+              "filename": "Unit-4_Communication_Mediums.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116663/1/Unit-4.pdf"
+            },
+            {
+              "title": "Unit-3 Multiplexing and Switching",
+              "filename": "Unit-3_Multiplexing_and_Switching.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116662/1/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Modulation and Encoding",
+              "filename": "Unit-2_Modulation_and_Encoding.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116661/1/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Basics of Data Communication",
+              "filename": "Unit-1_Basics_of_Data_Communication.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116660/1/Unit-1%20%281%29.pdf"
+            }
+          ],
+          "Block-2_Networks_and_Devices": [
+            {
+              "title": "Unit-4 Internet Working Devices",
+              "filename": "Unit-4_Internet_Working_Devices.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116670/1/Unit-4.pdf"
+            },
+            {
+              "title": "Unit-3 Physical and Data Link Layer",
+              "filename": "Unit-3_Physical_and_Data_Link_Layer.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116669/1/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 OSI and TCP/IP Models",
+              "filename": "Unit-2_OSI_and_TCP_IP_Models.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116668/1/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Network Classifications and Topologies",
+              "filename": "Unit-1_Network_Classifications_and_Topologies.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116667/1/Unit-1.pdf"
+            }
+          ],
+          "Block-3_Network_Transport_and_Application_Layer": [
+            {
+              "title": "Unit-4 Network Applications",
+              "filename": "Unit-4_Network_Applications.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116684/1/Unit-4.pdf"
+            },
+            {
+              "title": "Unit-3 Application Layer",
+              "filename": "Unit-3_Application_Layer.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116683/1/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Transport Layer",
+              "filename": "Unit-2_Transport_Layer.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116682/1/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Network Layer",
+              "filename": "Unit-1_Network_Layer.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116672/1/Unit-1.pdf"
+            }
+          ],
+          "Block-4_Network_Design_&_Security": [
+            {
+              "title": "Unit-4 Network Security",
+              "filename": "Unit-4_Network_Security.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116691/1/Unit-4.pdf"
+            },
+            {
+              "title": "Unit-3 Introduction to Wireless and Mobile Networks",
+              "filename": "Unit-3_Introduction_to_Wireless_and_Mobile_Networks.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116690/1/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Introduction to Network Architectures",
+              "filename": "Unit-2_Introduction_to_Network_Architectures.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116689/1/Unit-2%20%281%29.pdf"
+            },
+            {
+              "title": "Unit-1 Building A Simple Network",
+              "filename": "Unit-1_Building_A_Simple_Network.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116688/1/Unit-1.pdf"
+            }
+          ]
+        }
+      },
+      "BCS_053": {
+        "title": "BCS-053_Web_Programming",
+        "study_material": {
+          "Block-1_Client_side": [
+            {
+              "title": "Block-1 Client side",
+              "filename": "Block-1_Client_side.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116733/1/Block-1.pdf"
+            }
+          ],
+          "Block-2_Server_side": [
+            {
+              "title": "Block-2 Server side",
+              "filename": "Block-2_Server_side.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116735/1/Block-2.pdf"
+            }
+          ]
+        }
+      },
+      "MCS_206": {
+        "title": "MCS-206_Object_Oriented_Programming_Using_Java",
+        "study_material": {
+          "Block-1_Java_Fundamentals": [
+            {
+              "title": "Block-1 Java Fundamentals",
+              "filename": "Block-1_Java_Fundamentals.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/120523/1/Block-1.pdf"
+            },
+            {
+              "title": "Unit-2 Basics of Java",
+              "filename": "Unit-2_Basics_of_Java.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/91195/3/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-4 Class and Objects",
+              "filename": "Unit-4_Class_and_Objects.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/87454/3/Unit-4.pdf"
+            },
+            {
+              "title": "Unit-3 Decisions and Loops Constructs",
+              "filename": "Unit-3_Decisions_and_Loops_Constructs.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/87453/3/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-1 Introduction to Java",
+              "filename": "Unit-1_Introduction_to_Java.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/87450/3/Unit-1.pdf"
+            }
+          ],
+          "Block-2_Inheritance,_Polymorphism_and_Packages": [
+            {
+              "title": "Block-2 Inheritance, Polymorphism and Packages",
+              "filename": "Block-2_Inheritance,_Polymorphism_and_Packages.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/120526/1/Block-2.pdf"
+            },
+            {
+              "title": "Unit-7 Assertions, Annotations and Exceptions Handling",
+              "filename": "Unit-7_Assertions,_Annotations_and_Exceptions_Handling.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/83635/3/Unit-7.pdf"
+            },
+            {
+              "title": "Unit-8 Packages and Interfaces",
+              "filename": "Unit-8_Packages_and_Interfaces.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79815/2/Unit-8.pdf"
+            },
+            {
+              "title": "Unit-6 Polymorphism",
+              "filename": "Unit-6_Polymorphism.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79814/2/Unit-6.pdf"
+            },
+            {
+              "title": "Unit-5 Inheritance",
+              "filename": "Unit-5_Inheritance.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79813/2/Unit-5.pdf"
+            }
+          ],
+          "Block-3_Multithreading_and_I_O": [
+            {
+              "title": "Unit-10 Number, Character and Strings",
+              "filename": "Unit-10_Number,_Character_and_Strings.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/92150/3/Unit-10.pdf"
+            },
+            {
+              "title": "Unit-11 I/O Streams",
+              "filename": "Unit-11_I_O_Streams.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79821/3/Unit-11.pdf"
+            },
+            {
+              "title": "Unit-12 Java API",
+              "filename": "Unit-12_Java_API.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79822/2/Unit-12.pdf"
+            },
+            {
+              "title": "Unit-9 Multithreading",
+              "filename": "Unit-9_Multithreading.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79820/3/Unit-9.pdf"
+            }
+          ],
+          "Block-4_Graphical_User_Interface_and_Java_Database_Connectivity": [
+            {
+              "title": "Unit-13 Introduction to GUI in Java",
+              "filename": "Unit-13_Introduction_to_GUI_in_Java.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/83638/3/Unit-13.pdf"
+            },
+            {
+              "title": "Unit-14 Working with UI Controls",
+              "filename": "Unit-14_Working_with_UI_Controls.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79825/3/Unit-14.pdf"
+            },
+            {
+              "title": "Unit-16 JDBC Part-2",
+              "filename": "Unit-16_JDBC_Part-2.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79824/3/Unit-16.pdf"
+            },
+            {
+              "title": "Unit-15 JDBC Part 1",
+              "filename": "Unit-15_JDBC_Part_1.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79823/3/Unit-15.pdf"
+            }
+          ]
+        }
+      }
+    },
+    "Sem_5": {
+      "BCOS_184": {
+        "title": "BCOS-184_E-Commerce",
+        "study_material": {
+          "Block-1_Basics_of_E-commerce": [
+            {
+              "title": "Unit-4 Electronic Governance",
+              "filename": "Unit-4_Electronic_Governance.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72086/1/Unit-4.pdf"
+            },
+            {
+              "title": "Unit-3 Technology used in E-Commerce",
+              "filename": "Unit-3_Technology_used_in_E-Commerce.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72085/1/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 E-Commerce Business Models",
+              "filename": "Unit-2_E-Commerce_Business_Models.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72083/1/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Introduction to E-commerce",
+              "filename": "Unit-1_Introduction_to_E-commerce.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72082/1/Unit-1.pdf"
+            },
+            {
+              "title": "Block-1 Basics of E-commerce",
+              "filename": "Block-1_Basics_of_E-commerce.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72081/1/Block-1.pdf"
+            }
+          ],
+          "Block-2_E-Payment_Systems": [
+            {
+              "title": "Unit-6 E-Banking",
+              "filename": "Unit-6_E-Banking.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72089/1/Unit-6.pdf"
+            },
+            {
+              "title": "Unit-5 E-Payment",
+              "filename": "Unit-5_E-Payment.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72088/1/Unit-5.pdf"
+            },
+            {
+              "title": "Block-2 E-Payment Systems",
+              "filename": "Block-2_E-Payment_Systems.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72087/1/Block-2.pdf"
+            }
+          ],
+          "Block-3_Website_Development_and_Hosting": [
+            {
+              "title": "Unit-9 Web Server Hardware and Software",
+              "filename": "Unit-9_Web_Server_Hardware_and_Software.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72095/1/Unit-9.pdf"
+            },
+            {
+              "title": "Unit-8 Electronic Commerce Software",
+              "filename": "Unit-8_Electronic_Commerce_Software.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72092/1/Unit-8.pdf"
+            },
+            {
+              "title": "Unit-7 Website Development",
+              "filename": "Unit-7_Website_Development.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72091/1/Unit-7.pdf"
+            },
+            {
+              "title": "Block-3 Website Development and Hosting",
+              "filename": "Block-3_Website_Development_and_Hosting.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72090/1/Block-3.pdf"
+            }
+          ],
+          "Block-4_Cyber_Security_and_IT_Act": [
+            {
+              "title": "Unit-12 IT Act 2000",
+              "filename": "Unit-12_IT_Act_2000.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72099/1/Unit-12.pdf"
+            },
+            {
+              "title": "Unit-11 Cyber Security Measures",
+              "filename": "Unit-11_Cyber_Security_Measures.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72098/1/Unit-11.pdf"
+            },
+            {
+              "title": "Unit-10 Cyber Security",
+              "filename": "Unit-10_Cyber_Security.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72097/1/Unit-10.pdf"
+            },
+            {
+              "title": "Block-4 Cyber Security and IT Act",
+              "filename": "Block-4_Cyber_Security_and_IT_Act.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72096/1/Block-4.pdf"
+            }
+          ],
+          "Block-5_Online_Portal_and_Application": [
+            {
+              "title": "Unit-15 App Based Commerce",
+              "filename": "Unit-15_App_Based_Commerce.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72108/1/Unit-15.pdf"
+            },
+            {
+              "title": "Unit-14 E-Services",
+              "filename": "Unit-14_E-Services.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72105/1/Unit-14.pdf"
+            },
+            {
+              "title": "Unit-13 E-Tailing",
+              "filename": "Unit-13_E-Tailing.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72104/1/Unit-13.pdf"
+            },
+            {
+              "title": "Block-5 Online Portal and Application",
+              "filename": "Block-5_Online_Portal_and_Application.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/72102/1/Block-5.pdf"
+            }
+          ]
+        }
+      },
+      "BCSL_159": {
+        "title": "BCSL-159_Introduction_to_Algorithm_Design_Lab",
+        "study_material": [
+          {
+            "title": "BCSL-159 Introduction to Algorithm Design Lab",
+            "filename": "BCSL-159_Introduction_to_Algorithm_Design_Lab.pdf",
+            "url": "https://egyankosh.ac.in/bitstream/123456789/124074/1/BCSL-159.pdf"
+          }
+        ]
+      },
+      "BCSP_165": {
+        "title": "BCSP-165_Project_Guidelines",
+        "study_material": [
+          {
+            "title": "BCSP-165 Project Guidelines",
+            "filename": "BCSP-165_Project_Guidelines.pdf",
+            "url": "https://egyankosh.ac.in/bitstream/123456789/123879/1/BCSP-165.pdf"
+          }
+        ]
+      },
+      "BCS_042": {
+        "title": "BCS-042_Introduction_to_Algorithm_Design",
+        "study_material": {
+          "Block-1_Introduction_to_Algorithm": [
+            {
+              "title": "Unit-3 Analysis of Simple Algorithms",
+              "filename": "Unit-3_Analysis_of_Simple_Algorithms.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116699/1/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Asymptotic Bounds",
+              "filename": "Unit-2_Asymptotic_Bounds.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116698/1/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Basics of an Algorithm",
+              "filename": "Unit-1_Basics_of_an_Algorithm.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116697/1/Unit-1.pdf"
+            }
+          ],
+          "Block-2_Design_Techniques": [
+            {
+              "title": "Unit-3 Graph Algorithms",
+              "filename": "Unit-3_Graph_Algorithms.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116703/1/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Divide and Conquer Approach",
+              "filename": "Unit-2_Divide_and_Conquer_Approach.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116702/1/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Greedy Techniques",
+              "filename": "Unit-1_Greedy_Techniques.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116701/1/Unit-1.pdf"
+            }
+          ]
+        }
+      },
+      "BCS_051": {
+        "title": "BCS-051_Introduction_to_Software_Engineering",
+        "study_material": {
+          "Block-1_Development_of_SRS": [
+            {
+              "title": "Block-1 Development of SRS",
+              "filename": "Block-1_Development_of_SRS.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116765/1/Block-1.pdf"
+            }
+          ],
+          "Block-2_Design_and_testing": [
+            {
+              "title": "Block-2 Design and testing",
+              "filename": "Block-2_Design_and_testing.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116767/1/Block-2.pdf"
+            }
+          ],
+          "Block-3_Software_engineering_concepts": [
+            {
+              "title": "Block-3 Software engineering concepts",
+              "filename": "Block-3_Software_engineering_concepts.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/116770/1/Block-3.pdf"
+            }
+          ]
+        }
+      },
+      "BECS_184": {
+        "title": "BECS-184_Data_Analysis",
+        "study_material": {
+          "Block-1_Review_of_Mathematical_and_Statistical_Concepts": [
+            {
+              "title": "Unit-3 Introduction to Statistical Software",
+              "filename": "Unit-3_Introduction_to_Statistical_Software.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/77338/1/Unit-3.pdf"
+            },
+            {
+              "title": "Block-1 Review of Mathematical and Statistical Concepts",
+              "filename": "Block-1_Review_of_Mathematical_and_Statistical_Concepts.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/77335/1/Block-1.pdf"
+            },
+            {
+              "title": "Unit-2 Statistical Concepts",
+              "filename": "Unit-2_Statistical_Concepts.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/77337/1/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 Mathematical Concepts",
+              "filename": "Unit-1_Mathematical_Concepts.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/77336/1/Unit-1.pdf"
+            }
+          ],
+          "Block-2_Data_Collection_and_Presentation_of_Data": [
+            {
+              "title": "Unit-6 Data Presentation",
+              "filename": "Unit-6_Data_Presentation.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/77329/1/Unit-6.pdf"
+            },
+            {
+              "title": "Block-2 Data Collection and Presentation of Data",
+              "filename": "Block-2_Data_Collection_and_Presentation_of_Data.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/77326/1/Block-2.pdf"
+            },
+            {
+              "title": "Unit-4 Data Collection: Methods and Sources",
+              "filename": "Unit-4_Data_Collection_Methods_and_Sources.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/77327/1/Unit-4.pdf"
+            },
+            {
+              "title": "Unit-5 Tools of Data Collection",
+              "filename": "Unit-5_Tools_of_Data_Collection.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/77328/1/Unit-5.pdf"
+            }
+          ],
+          "Block-3_Analysis_of_Quantitative_Data": [
+            {
+              "title": "Unit-9 Multivariate Data Analysis",
+              "filename": "Unit-9_Multivariate_Data_Analysis.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/77325/1/Unit-9.pdf"
+            },
+            {
+              "title": "Block-3 Analysis of Quantitative Data",
+              "filename": "Block-3_Analysis_of_Quantitative_Data.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/77322/1/Block-3.pdf"
+            },
+            {
+              "title": "Unit-7 Univariate Data Analysis",
+              "filename": "Unit-7_Univariate_Data_Analysis.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/77323/1/Unit-7.pdf"
+            },
+            {
+              "title": "Unit-8 Bivariate Data Analysis",
+              "filename": "Unit-8_Bivariate_Data_Analysis.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/77324/1/Unit-8.pdf"
+            }
+          ],
+          "Block-4_Composite_Index_Numbers_and_Qualitative_Data": [
+            {
+              "title": "Block-4 Composite Index Numbers and Qualitative Data",
+              "filename": "Block-4_Composite_Index_Numbers_and_Qualitative_Data.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/77319/1/Block-4.pdf"
+            },
+            {
+              "title": "Unit-10 Construction of Composite Index in Social Sciences",
+              "filename": "Unit-10_Construction_of_Composite_Index_in_Social_Sciences.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/77320/1/Unit-10.pdf"
+            },
+            {
+              "title": "Unit-11 Analysis of Qualitative Data",
+              "filename": "Unit-11_Analysis_of_Qualitative_Data.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/77321/1/Unit-11.pdf"
+            }
+          ]
+        }
+      },
+      "MSEI_023": {
+        "title": "MSEI-023_Cyber_Security",
+        "study_material": {
+          "Block-1_Information_Gathering": [
+            {
+              "title": "Block-1 Information Gathering",
+              "filename": "Block-1_Information_Gathering.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/48368/1/Block-1.pdf"
+            }
+          ],
+          "Block-2_Database_Security": [
+            {
+              "title": "Block-2 Database Security",
+              "filename": "Block-2_Database_Security.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/48370/1/Block-2.pdf"
+            }
+          ],
+          "Block-3_Web_Technology": [
+            {
+              "title": "Block-3 Web Technology",
+              "filename": "Block-3_Web_Technology.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/48374/1/Block-3.pdf"
+            }
+          ],
+          "Block-4_Internet_Technology": [
+            {
+              "title": "Block-4 Internet Technology",
+              "filename": "Block-4_Internet_Technology.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/48377/1/Block-4.pdf"
+            }
+          ]
+        }
+      }
+    },
+    "Sem_6": {
+      "BCOS_185": {
+        "title": "BCOS-185_Entrepreneurship",
+        "study_material": {
+          "Block-1_Entrepreneurship_A_Perspective": [
+            {
+              "title": "Unit-4 Entrepreneurs Competencies",
+              "filename": "Unit-4_Entrepreneurs_Competencies.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79266/3/Unit-4.pdf"
+            },
+            {
+              "title": "Unit-3 Dimensions of Entrepreneurship",
+              "filename": "Unit-3_Dimensions_of_Entrepreneurship.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79265/3/Unit-3.pdf"
+            },
+            {
+              "title": "Unit-2 Entrepreneurial Eco-system",
+              "filename": "Unit-2_Entrepreneurial_Eco-system.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79264/3/Unit-2.pdf"
+            },
+            {
+              "title": "Unit-1 An Introduction to Entrepreneurship",
+              "filename": "Unit-1_An_Introduction_to_Entrepreneurship.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79263/3/Unit-1.pdf"
+            },
+            {
+              "title": "Block-1  Entrepreneurship : A Perspective",
+              "filename": "Block-1_Entrepreneurship_A_Perspective.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79262/3/Block-1.pdf"
+            }
+          ],
+          "Block-2_Business_Idea_Selection_and_Feasibility": [
+            {
+              "title": "Unit-9 Business Plan Implementation",
+              "filename": "Unit-9_Business_Plan_Implementation.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79273/3/Unit-9.pdf"
+            },
+            {
+              "title": "Unit-8 Business Plan Feasibility",
+              "filename": "Unit-8_Business_Plan_Feasibility.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79272/3/Unit-8.pdf"
+            },
+            {
+              "title": "Unit-7 Business Plan Preparation",
+              "filename": "Unit-7_Business_Plan_Preparation.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79271/3/Unit-7.pdf"
+            },
+            {
+              "title": "Unit-6 Market Research",
+              "filename": "Unit-6_Market_Research.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79270/3/Unit-6.pdf"
+            },
+            {
+              "title": "Unit-5 Business Opportunity: Identification and Selection",
+              "filename": "Unit-5_Business_Opportunity_Identification_and_Selection.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79269/3/Unit-5.pdf"
+            },
+            {
+              "title": "Block-2 Business Idea Selection and Feasibility",
+              "filename": "Block-2_Business_Idea_Selection_and_Feasibility.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79268/3/Block-2.pdf"
+            }
+          ],
+          "Block-3_Mobilising_Resources_and_Start-UP": [
+            {
+              "title": "Unit-12 Mobilising Non-Financial Resources",
+              "filename": "Unit-12_Mobilising_Non-Financial_Resources.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79278/3/Unit-12.pdf"
+            },
+            {
+              "title": "Unit-11 Mobilizing Financial Resources",
+              "filename": "Unit-11_Mobilizing_Financial_Resources.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79277/3/Unit-11.pdf"
+            },
+            {
+              "title": "Unit-10 Start-up Initiatives",
+              "filename": "Unit-10_Start-up_Initiatives.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79276/3/Unit-10.pdf"
+            },
+            {
+              "title": "Block-3 Mobilising Resources and Start-UP",
+              "filename": "Block-3_Mobilising_Resources_and_Start-UP.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79275/3/Block-3.pdf"
+            }
+          ],
+          "Block-4_Entrepreneurship_and_Micro,_Small_and_Medium_Enterprises_(MSMES)": [
+            {
+              "title": "Unit-15 Success Stories",
+              "filename": "Unit-15_Success_Stories.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79283/3/Unit-15.pdf"
+            },
+            {
+              "title": "Unit-14 Family Businesses in India",
+              "filename": "Unit-14_Family_Businesses_in_India.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79282/3/Unit-14.pdf"
+            },
+            {
+              "title": "Unit-13 Entrepreneurship Development and MSMEs",
+              "filename": "Unit-13_Entrepreneurship_Development_and_MSMEs.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79281/3/Unit-13.pdf"
+            },
+            {
+              "title": "Block-4 Entrepreneurship and Micro, Small and Medium Enterprises (MSMES)",
+              "filename": "Block-4_Entrepreneurship_and_Micro,_Small_and_Medium_Enterprises_(MSMES).pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/79280/3/Block-4.pdf"
+            }
+          ]
+        }
+      },
+      "MSEI_027": {
+        "title": "MSEI-027_Digital_Forensics",
+        "study_material": {
+          "Block-1_Cyber_Crime_and_Cyber_Forensics": [
+            {
+              "title": "Block-1 Cyber Crime and Cyber Forensics",
+              "filename": "Block-1_Cyber_Crime_and_Cyber_Forensics.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/50890/1/Block-1.pdf"
+            }
+          ],
+          "Block-2_Digital_Forensics_Tools_and_Techniques": [
+            {
+              "title": "Block-2 Digital Forensics : Tools and Techniques",
+              "filename": "Block-2_Digital_Forensics_Tools_and_Techniques.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/50893/1/Block-2.pdf"
+            }
+          ],
+          "Block-3_Mobile_Forensics": [
+            {
+              "title": "Block-3 Mobile Forensics",
+              "filename": "Block-3_Mobile_Forensics.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/50894/1/Block-3.pdf"
+            }
+          ],
+          "Block-4_Security_Issues_in_Wireless_Technologies": [
+            {
+              "title": "Block-4 Security Issues in Wireless Technologies",
+              "filename": "Block-4_Security_Issues_in_Wireless_Technologies.pdf",
+              "url": "https://egyankosh.ac.in/bitstream/123456789/50896/1/Block-4.pdf"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

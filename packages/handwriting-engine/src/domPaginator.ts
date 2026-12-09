@@ -2,11 +2,11 @@ import katex from "katex";
 import type { SheetAnswerSection, SheetDiagramSpec } from "./HandwrittenSheet";
 
 export type FlatAnswerBlock =
-	| { kind: "heading"; text: string }
-	| { kind: "paragraph"; text: string }
-	| { kind: "code"; text: string }
-	| { kind: "diagram"; spec: SheetDiagramSpec }
-	| { kind: "highlight"; text: string };
+	| { kind: "heading"; text: string; blockId?: string }
+	| { kind: "paragraph"; text: string; blockId?: string }
+	| { kind: "code"; text: string; blockId?: string }
+	| { kind: "diagram"; spec: SheetDiagramSpec; blockId?: string }
+	| { kind: "highlight"; text: string; blockId?: string };
 
 export interface PaginatedSheetPage {
 	showQuestion: boolean;
@@ -77,13 +77,13 @@ function splitPreservingMath(text: string): string[] {
 function flattenSections(sections: SheetAnswerSection[]): FlatAnswerBlock[] {
 	const flat: FlatAnswerBlock[] = [];
 	for (const sec of sections) {
-		if (sec.heading) flat.push({ kind: "heading", text: sec.heading });
-		for (const p of sec.paragraphs ?? []) {
-			if (p.trim()) flat.push({ kind: "paragraph", text: p });
-		}
-		if (sec.code?.trim()) flat.push({ kind: "code", text: sec.code });
-		if (sec.diagram) flat.push({ kind: "diagram", spec: sec.diagram });
-		if (sec.highlight?.trim()) flat.push({ kind: "highlight", text: sec.highlight });
+		if (sec.heading) flat.push({ kind: "heading", text: sec.heading, blockId: sec.blockIds?.heading });
+		(sec.paragraphs ?? []).forEach((p, idx) => {
+			if (p.trim()) flat.push({ kind: "paragraph", text: p, blockId: sec.blockIds?.paragraphs?.[idx] });
+		});
+		if (sec.code?.trim()) flat.push({ kind: "code", text: sec.code, blockId: sec.blockIds?.code });
+		if (sec.diagram) flat.push({ kind: "diagram", spec: sec.diagram, blockId: sec.blockIds?.diagram });
+		if (sec.highlight?.trim()) flat.push({ kind: "highlight", text: sec.highlight, blockId: sec.blockIds?.highlight });
 	}
 	return flat;
 }
@@ -169,9 +169,11 @@ export function paginateWithDomMeasurement(params: {
 	mediaSpecs: Array<{ key: string; spec: SheetDiagramSpec }>;
 	answerSections?: SheetAnswerSection[] | null;
 	styleMode: "handwritten" | "clean";
+	paperStyle?: "ruled" | "cream" | "grid" | "plain";
+	fontFamily?: string;
 	sheetWidthPx: number;
 }): PaginatedSheetPage[] {
-	const { textLines, mediaSpecs, answerSections, styleMode, sheetWidthPx } = params;
+	const { textLines, mediaSpecs, answerSections, styleMode, paperStyle = "ruled", fontFamily, sheetWidthPx } = params;
 	const flat = flattenSections(answerSections ?? []);
 	if (!flat.length || typeof document === "undefined") {
 		return [{ showQuestion: true, blocks: flat }];
@@ -179,8 +181,11 @@ export function paginateWithDomMeasurement(params: {
 
 	// Build hidden A4 probe matching exact CSS geometry & typography
 	const probeSheet = document.createElement("div");
-	probeSheet.className = `hw-sheet ${styleMode}`;
+	probeSheet.className = `hw-sheet ${styleMode} paper-${paperStyle}${fontFamily ? " has-font-override" : ""}`;
 	probeSheet.style.cssText = `position:fixed;top:-99999px;left:-99999px;width:${Math.max(320, Math.min(760, sheetWidthPx))}px;height:auto;visibility:hidden;pointer-events:none;overflow:visible;`;
+	if (fontFamily) {
+		probeSheet.style.setProperty("--hw-font-override", fontFamily);
+	}
 
 	const probeZone = document.createElement("div");
 	probeZone.className = "hw-writing-zone";
@@ -189,7 +194,7 @@ export function paginateWithDomMeasurement(params: {
 	probeSheet.appendChild(probeZone);
 	document.body.appendChild(probeSheet);
 
-	const SAFE_USABLE_HEIGHT = 900; // 960px writing zone minus 60px (2 lines) bottom safety buffer
+	const SAFE_USABLE_HEIGHT = 936; // 960px writing zone minus 24px (<1 line) bottom safety buffer
 
 	const resetProbe = (includeQuestion: boolean): HTMLElement => {
 		probeZone.innerHTML = "";
@@ -278,10 +283,10 @@ export function paginateWithDomMeasurement(params: {
 					if (bestFit > 0 && bestFit < tokens.length) {
 						const fitText = tokens.slice(0, bestFit).join(" ");
 						const restText = tokens.slice(bestFit).join(" ");
-						curAnsEl.appendChild(createBlockProbeEl({ kind: "paragraph", text: fitText }));
-						curBlocks.push({ kind: "paragraph", text: fitText });
+						curAnsEl.appendChild(createBlockProbeEl({ kind: "paragraph", text: fitText, blockId: block.blockId }));
+						curBlocks.push({ kind: "paragraph", text: fitText, blockId: block.blockId });
 						pushPage();
-						queue.unshift({ kind: "paragraph", text: restText });
+						queue.unshift({ kind: "paragraph", text: restText, blockId: block.blockId });
 						continue;
 					}
 				}

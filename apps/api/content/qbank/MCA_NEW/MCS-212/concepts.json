@@ -1,0 +1,643 @@
+{
+  "subjectCode": "MCS-212",
+  "blocks": {
+    "B1": "Block-1",
+    "B2": "Block-2",
+    "B3": "Block-3",
+    "B4": "Block-4"
+  },
+  "units": {
+    "B1_U1": {
+      "block": "B1",
+      "name": "Unit-1"
+    },
+    "B2_U1": {
+      "block": "B2",
+      "name": "Unit-1"
+    },
+    "B3_U1": {
+      "block": "B3",
+      "name": "Unit-1"
+    },
+    "B4_U1": {
+      "block": "B4",
+      "name": "Unit-1"
+    },
+    "B2_U2": {
+      "block": "B2",
+      "name": "Unit-2 Automata and Languages"
+    },
+    "B2_U3": {
+      "block": "B2",
+      "name": "Unit-3 Computability and Complexity"
+    },
+    "B1_U2": {
+      "block": "B1",
+      "name": "Unit-2 Methods of Proof"
+    },
+    "B3_U3": {
+      "block": "B3",
+      "name": "Unit-3 Recurrences Relations"
+    },
+    "B1_U3": {
+      "block": "B1",
+      "name": "Unit-3 Boolean Algebra and Circuits"
+    },
+    "B4_U3": {
+      "block": "B4",
+      "name": "Unit-3 Eulerian and Hamiltonian Graphs"
+    },
+    "B3_U2": {
+      "block": "B3",
+      "name": "Unit-2 Advance Counting Principles"
+    },
+    "B4_U2": {
+      "block": "B4",
+      "name": "Unit-2 Connectedness"
+    },
+    "B4_U4": {
+      "block": "B4",
+      "name": "Unit-4 Graph Colourings"
+    },
+    "B3_U4": {
+      "block": "B3",
+      "name": "Unit-4 Partitions and Distributions"
+    }
+  },
+  "concepts": {
+    "REGULAR_EXPRESSIONS": {
+      "title": "Regular Expressions and Languages",
+      "unit": "B2_U2",
+      "tags": [
+        "automata",
+        "regular-expressions"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS212_2021_DEC_SET1_Q1D": "EXACT",
+        "MCA_MCS212_2022_DEC_SET1_Q1D": "EXACT",
+        "MCA_MCS212_2022_DEC_SET1_Q3C": "EXACT",
+        "MCA_MCS212_2022_JUN_SET1_Q1D": "EXACT",
+        "MCA_MCS212_2023_DEC_SET1_Q1F": "EXACT",
+        "MCA_MCS212_2023_JUN_SET1_Q1G": "EXACT",
+        "MCA_MCS212_2024_DEC_SET1_Q1D": "EXACT",
+        "MCA_MCS212_2024_DEC_SET1_Q2A": "EXACT",
+        "MCA_MCS212_2024_DEC_SET1_Q5A": "SIMILAR",
+        "MCA_MCS212_2024_JUN_SET1_Q1G": "EXACT",
+        "MCA_MCS212_2025_DEC_SET1_Q1E": "EXACT",
+        "MCA_MCS212_2025_JUN_SET1_Q2A": "EXACT",
+        "MCA_MCS212_2026_JUN_SET1_Q1E": "EXACT"
+      }
+    },
+    "TURING_MACHINES": {
+      "title": "Turing Machines and Computability",
+      "unit": "B2_U3",
+      "tags": [
+        "halting-problem",
+        "nondeterministic-turing-machine",
+        "short-notes"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS212_2022_DEC_SET1_Q1E": "EXACT",
+        "MCA_MCS212_2022_DEC_SET1_Q4B": "EXACT",
+        "MCA_MCS212_2023_DEC_SET1_Q1G": "EXACT",
+        "MCA_MCS212_2023_DEC_SET1_Q3C": "EXACT",
+        "MCA_MCS212_2023_JUN_SET1_Q1H": "EXACT",
+        "MCA_MCS212_2023_JUN_SET1_Q3C": "EXACT",
+        "MCA_MCS212_2024_DEC_SET1_Q2C": "EXACT",
+        "MCA_MCS212_2024_DEC_SET1_Q5C": "EXACT",
+        "MCA_MCS212_2024_JUN_SET1_Q1H": "EXACT",
+        "MCA_MCS212_2024_JUN_SET1_Q3C": "EXACT",
+        "MCA_MCS212_2025_DEC_SET1_Q4C": "EXACT",
+        "MCA_MCS212_2025_JUN_SET1_Q5B": "EXACT",
+        "MCA_MCS212_2026_JUN_SET1_Q4C": "EXACT",
+        "MCA_MCS212_2026_JUN_SET1_Q5BII": "EXACT",
+        "MCA_MCS212_2026_JUN_SET1_Q5BIII": "EXACT"
+      }
+    },
+    "METHODS_OF_PROOF": {
+      "title": "Methods of Proof (Contradiction & Induction)",
+      "unit": "B1_U2",
+      "tags": [
+        "proof-by-contradiction",
+        "mathematical-induction"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS212_2021_DEC_SET1_Q1B": "EXACT",
+        "MCA_MCS212_2021_DEC_SET1_Q2B": "EXACT",
+        "MCA_MCS212_2022_JUN_SET1_Q1C": "EXACT",
+        "MCA_MCS212_2022_JUN_SET1_Q3B": "EXACT",
+        "MCA_MCS212_2023_JUN_SET1_Q1J": "EXACT",
+        "MCA_MCS212_2024_DEC_SET1_Q1A": "EXACT",
+        "MCA_MCS212_2024_JUN_SET1_Q1J": "EXACT",
+        "MCA_MCS212_2025_DEC_SET1_Q1B": "EXACT",
+        "MCA_MCS212_2025_DEC_SET1_Q4A": "EXACT",
+        "MCA_MCS212_2025_JUN_SET1_Q1B": "EXACT",
+        "MCA_MCS212_2026_JUN_SET1_Q1B": "EXACT",
+        "MCA_MCS212_2026_JUN_SET1_Q4A": "EXACT"
+      }
+    },
+    "RECURRENCE_RELATIONS": {
+      "title": "Recurrence Relations",
+      "unit": "B3_U3",
+      "tags": [
+        "tournament",
+        "recurrence"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS212_2021_DEC_SET1_Q1F": "EXACT",
+        "MCA_MCS212_2021_DEC_SET1_Q4D": "EXACT",
+        "MCA_MCS212_2022_DEC_SET1_Q2A": "EXACT",
+        "MCA_MCS212_2022_JUN_SET1_Q1G": "EXACT",
+        "MCA_MCS212_2022_JUN_SET1_Q2A": "EXACT",
+        "MCA_MCS212_2023_DEC_SET1_Q4D": "EXACT",
+        "MCA_MCS212_2023_JUN_SET1_Q4D": "EXACT",
+        "MCA_MCS212_2024_DEC_SET1_Q1E": "EXACT",
+        "MCA_MCS212_2024_DEC_SET1_Q5B": "EXACT",
+        "MCA_MCS212_2024_JUN_SET1_Q4D": "EXACT",
+        "MCA_MCS212_2025_DEC_SET1_Q1H": "EXACT",
+        "MCA_MCS212_2025_JUN_SET1_Q1E": "EXACT",
+        "MCA_MCS212_2025_JUN_SET1_Q5C": "EXACT",
+        "MCA_MCS212_2026_JUN_SET1_Q1H": "EXACT",
+        "MCA_MCS212_2025_JUN_SET1_Q2C": "EXACT"
+      }
+    },
+    "COMBINATORICS_AND_COUNTING": {
+      "title": "Combinatorics and Counting Principles",
+      "unit": "B3_U1",
+      "tags": [
+        "combinatorics",
+        "integer-solutions",
+        "permutations"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS212_2021_DEC_SET1_Q1G": "EXACT",
+        "MCA_MCS212_2021_DEC_SET1_Q1H": "EXACT",
+        "MCA_MCS212_2021_DEC_SET1_Q4A": "EXACT",
+        "MCA_MCS212_2022_DEC_SET1_Q1F": "EXACT",
+        "MCA_MCS212_2022_DEC_SET1_Q3B": "EXACT",
+        "MCA_MCS212_2022_DEC_SET1_Q4C": "EXACT",
+        "MCA_MCS212_2022_JUN_SET1_Q1E": "EXACT",
+        "MCA_MCS212_2022_JUN_SET1_Q4C": "EXACT",
+        "MCA_MCS212_2022_JUN_SET1_Q4E": "EXACT",
+        "MCA_MCS212_2023_DEC_SET1_Q4A": "EXACT",
+        "MCA_MCS212_2023_JUN_SET1_Q1I": "EXACT",
+        "MCA_MCS212_2023_JUN_SET1_Q4A": "EXACT",
+        "MCA_MCS212_2024_DEC_SET1_Q1F": "EXACT",
+        "MCA_MCS212_2024_DEC_SET1_Q4A": "EXACT",
+        "MCA_MCS212_2024_JUN_SET1_Q1I": "EXACT",
+        "MCA_MCS212_2024_JUN_SET1_Q4A": "EXACT",
+        "MCA_MCS212_2025_DEC_SET1_Q1F": "EXACT",
+        "MCA_MCS212_2025_JUN_SET1_Q1F": "EXACT",
+        "MCA_MCS212_2025_JUN_SET1_Q4A": "EXACT",
+        "MCA_MCS212_2026_JUN_SET1_Q1F": "EXACT"
+      }
+    },
+    "TAUTOLOGY_AND_PROPOSITIONS": {
+      "title": "Tautologies and Propositional Logic",
+      "unit": "B1_U1",
+      "tags": [
+        "tautology",
+        "propositional-calculus"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS212_2021_DEC_SET1_Q2A": "EXACT",
+        "MCA_MCS212_2022_DEC_SET1_Q3A": "EXACT",
+        "MCA_MCS212_2022_JUN_SET1_Q1B": "EXACT",
+        "MCA_MCS212_2023_DEC_SET1_Q1B": "EXACT",
+        "MCA_MCS212_2023_DEC_SET1_Q2A": "EXACT",
+        "MCA_MCS212_2023_JUN_SET1_Q1C": "EXACT",
+        "MCA_MCS212_2024_DEC_SET1_Q3A": "EXACT",
+        "MCA_MCS212_2024_DEC_SET1_Q3B": "EXACT",
+        "MCA_MCS212_2024_JUN_SET1_Q1C": "EXACT",
+        "MCA_MCS212_2025_DEC_SET1_Q1A": "EXACT",
+        "MCA_MCS212_2025_JUN_SET1_Q3A": "EXACT",
+        "MCA_MCS212_2026_JUN_SET1_Q1A": "EXACT"
+      }
+    },
+    "BASIC_GRAPH_PROPERTIES": {
+      "title": "Basic Properties of Graphs and Subgraphs",
+      "unit": "B4_U1",
+      "tags": [
+        "graph-theory",
+        "subgraphs",
+        "bipartite-graphs"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS212_2021_DEC_SET1_Q1I": "EXACT",
+        "MCA_MCS212_2021_DEC_SET1_Q1J": "EXACT",
+        "MCA_MCS212_2021_DEC_SET1_Q5A": "EXACT",
+        "MCA_MCS212_2022_DEC_SET1_Q5B": "EXACT",
+        "MCA_MCS212_2022_JUN_SET1_Q1H": "EXACT",
+        "MCA_MCS212_2022_JUN_SET1_Q1I": "EXACT",
+        "MCA_MCS212_2022_JUN_SET1_Q5A": "EXACT",
+        "MCA_MCS212_2022_JUN_SET1_Q5B": "EXACT",
+        "MCA_MCS212_2022_JUN_SET1_Q5C": "EXACT",
+        "MCA_MCS212_2025_DEC_SET1_Q2B": "EXACT",
+        "MCA_MCS212_2025_JUN_SET1_Q4C": "EXACT"
+      }
+    },
+    "DFA_AND_NFA": {
+      "title": "Deterministic and Non-deterministic Finite Automata",
+      "unit": "B2_U2",
+      "tags": [
+        "dfa",
+        "nfa",
+        "finite-automata"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS212_2021_DEC_SET1_Q1E": "EXACT",
+        "MCA_MCS212_2021_DEC_SET1_Q3D": "EXACT",
+        "MCA_MCS212_2021_DEC_SET1_Q3E": "EXACT",
+        "MCA_MCS212_2022_DEC_SET1_Q4A": "EXACT",
+        "MCA_MCS212_2022_JUN_SET1_Q2B": "EXACT",
+        "MCA_MCS212_2023_JUN_SET1_Q3B": "EXACT",
+        "MCA_MCS212_2024_JUN_SET1_Q3B": "EXACT",
+        "MCA_MCS212_2025_DEC_SET1_Q5A": "EXACT",
+        "MCA_MCS212_2025_JUN_SET1_Q1D": "EXACT",
+        "MCA_MCS212_2026_JUN_SET1_Q5A": "EXACT"
+      }
+    },
+    "BOOLEAN_ALGEBRA_AND_CIRCUITS": {
+      "title": "Boolean Algebra and Logic Circuits",
+      "unit": "B1_U3",
+      "tags": [
+        "boolean-algebra",
+        "logic-circuits",
+        "de-morgans-laws"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS212_2021_DEC_SET1_Q2C": "EXACT",
+        "MCA_MCS212_2021_DEC_SET1_Q2D": "EXACT",
+        "MCA_MCS212_2022_DEC_SET1_Q1B": "EXACT",
+        "MCA_MCS212_2022_JUN_SET1_Q3C": "EXACT",
+        "MCA_MCS212_2023_DEC_SET1_Q2C": "EXACT",
+        "MCA_MCS212_2023_JUN_SET1_Q2C": "EXACT",
+        "MCA_MCS212_2024_DEC_SET1_Q4C": "EXACT",
+        "MCA_MCS212_2024_JUN_SET1_Q2C": "EXACT",
+        "MCA_MCS212_2025_DEC_SET1_Q1C": "EXACT",
+        "MCA_MCS212_2026_JUN_SET1_Q1C": "EXACT"
+      }
+    },
+    "TRUTH_TABLES": {
+      "title": "Truth Tables for Propositions",
+      "unit": "B1_U1",
+      "tags": [
+        "propositional-calculus",
+        "truth-table"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS212_2021_DEC_SET1_Q1A": "EXACT",
+        "MCA_MCS212_2022_JUN_SET1_Q3A": "EXACT",
+        "MCA_MCS212_2023_DEC_SET1_Q1A": "EXACT",
+        "MCA_MCS212_2023_JUN_SET1_Q1A": "EXACT",
+        "MCA_MCS212_2024_DEC_SET1_Q1B": "EXACT",
+        "MCA_MCS212_2024_JUN_SET1_Q1A": "EXACT",
+        "MCA_MCS212_2025_JUN_SET1_Q1A": "EXACT",
+        "MCA_MCS212_2025_JUN_SET1_Q4B": "EXACT"
+      }
+    },
+    "FUNCTIONS": {
+      "title": "Functions, Domain, Range, and Composition",
+      "unit": "B2_U1",
+      "tags": [
+        "functions",
+        "domain-and-range",
+        "function-composition"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS212_2021_DEC_SET1_Q3B": "EXACT",
+        "MCA_MCS212_2021_DEC_SET1_Q3C": "EXACT",
+        "MCA_MCS212_2022_JUN_SET1_Q4B": "EXACT",
+        "MCA_MCS212_2023_DEC_SET1_Q1E": "EXACT",
+        "MCA_MCS212_2023_JUN_SET1_Q1F": "EXACT",
+        "MCA_MCS212_2024_JUN_SET1_Q1F": "EXACT",
+        "MCA_MCS212_2025_DEC_SET1_Q4B": "EXACT",
+        "MCA_MCS212_2026_JUN_SET1_Q4B": "EXACT"
+      }
+    },
+    "HAMILTONIAN_GRAPHS": {
+      "title": "Hamiltonian Graphs and Travelling Salesperson Problem",
+      "unit": "B4_U3",
+      "tags": [
+        "hamiltonian-graphs",
+        "travelling-salesperson-problem"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS212_2021_DEC_SET1_Q5C": "EXACT",
+        "MCA_MCS212_2021_DEC_SET1_Q5D": "EXACT",
+        "MCA_MCS212_2024_DEC_SET1_Q1H": "EXACT",
+        "MCA_MCS212_2024_DEC_SET1_Q4D": "SIMILAR",
+        "MCA_MCS212_2025_DEC_SET1_Q3B": "EXACT",
+        "MCA_MCS212_2025_DEC_SET1_Q3C": "EXACT",
+        "MCA_MCS212_2026_JUN_SET1_Q3B": "EXACT",
+        "MCA_MCS212_2026_JUN_SET1_Q3C": "EXACT"
+      }
+    },
+    "PIGEONHOLE_PRINCIPLE": {
+      "title": "Pigeonhole Principle",
+      "unit": "B3_U1",
+      "tags": [
+        "pigeonhole-principle",
+        "combinatorics"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS212_2022_DEC_SET1_Q1H": "EXACT",
+        "MCA_MCS212_2022_JUN_SET1_Q4D": "EXACT",
+        "MCA_MCS212_2023_DEC_SET1_Q4B": "EXACT",
+        "MCA_MCS212_2023_JUN_SET1_Q4B": "EXACT",
+        "MCA_MCS212_2024_DEC_SET1_Q2B": "EXACT",
+        "MCA_MCS212_2024_JUN_SET1_Q4B": "EXACT",
+        "MCA_MCS212_2025_DEC_SET1_Q1G": "EXACT",
+        "MCA_MCS212_2026_JUN_SET1_Q1G": "EXACT"
+      }
+    },
+    "SETS_AND_CARTESIAN_PRODUCT": {
+      "title": "Sets and Cartesian Products",
+      "unit": "B2_U1",
+      "tags": [
+        "sets",
+        "cartesian-product"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS212_2021_DEC_SET1_Q1C": "EXACT",
+        "MCA_MCS212_2022_JUN_SET1_Q1A": "EXACT",
+        "MCA_MCS212_2022_JUN_SET1_Q4A": "EXACT",
+        "MCA_MCS212_2024_DEC_SET1_Q1C": "EXACT",
+        "MCA_MCS212_2025_DEC_SET1_Q1D": "EXACT",
+        "MCA_MCS212_2025_JUN_SET1_Q1C": "EXACT",
+        "MCA_MCS212_2026_JUN_SET1_Q1D": "EXACT"
+      }
+    },
+    "EULERIAN_GRAPHS": {
+      "title": "Eulerian Graphs and Circuits",
+      "unit": "B4_U3",
+      "tags": [
+        "eulerian-circuit",
+        "graph-theory"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS212_2021_DEC_SET1_Q1K": "EXACT",
+        "MCA_MCS212_2022_JUN_SET1_Q5D": "EXACT",
+        "MCA_MCS212_2024_JUN_SET1_Q5I": "SIMILAR",
+        "MCA_MCS212_2025_DEC_SET1_Q3A": "EXACT",
+        "MCA_MCS212_2025_JUN_SET1_Q1H": "EXACT",
+        "MCA_MCS212_2026_JUN_SET1_Q3A": "EXACT"
+      }
+    },
+    "INCLUSION_EXCLUSION_PRINCIPLE": {
+      "title": "Inclusion-Exclusion Principle",
+      "unit": "B3_U2",
+      "tags": [
+        "inclusion-exclusion",
+        "probability"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS212_2021_DEC_SET1_Q4B": "EXACT",
+        "MCA_MCS212_2023_DEC_SET1_Q1I": "EXACT",
+        "MCA_MCS212_2023_DEC_SET1_Q4C": "EXACT",
+        "MCA_MCS212_2023_JUN_SET1_Q4C": "EXACT",
+        "MCA_MCS212_2024_JUN_SET1_Q4C": "EXACT",
+        "MCA_MCS212_2025_DEC_SET1_Q5B": "EXACT"
+      }
+    },
+    "HANDSHAKING_THEOREM": {
+      "title": "Handshaking Theorem",
+      "unit": "B4_U1",
+      "tags": [
+        "handshaking-theorem",
+        "graph-theory"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS212_2022_DEC_SET1_Q2C": "EXACT",
+        "MCA_MCS212_2023_DEC_SET1_Q1J": "EXACT",
+        "MCA_MCS212_2024_DEC_SET1_Q1G": "EXACT",
+        "MCA_MCS212_2025_DEC_SET1_Q2A": "EXACT"
+      }
+    },
+    "ALGORITHM_PARADIGMS": {
+      "title": "Algorithm Paradigms (Divide and Conquer & Dynamic Programming)",
+      "unit": "",
+      "tags": [
+        "divide-and-conquer",
+        "dynamic-programming",
+        "binary-search"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS212_2022_JUN_SET1_Q2C": "EXACT",
+        "MCA_MCS212_2023_DEC_SET1_Q1C": "EXACT",
+        "MCA_MCS212_2023_JUN_SET1_Q1D": "EXACT",
+        "MCA_MCS212_2024_JUN_SET1_Q1D": "EXACT"
+      }
+    },
+    "GRAPH_THEORY_PROPERTIES": {
+      "title": "Advanced Graph Theory Properties and Problems",
+      "unit": "B4_U1",
+      "tags": [
+        "graph-theory",
+        "bipartite",
+        "hamiltonian",
+        "planar-graphs"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS212_2023_DEC_SET1_Q5": "EXACT",
+        "MCA_MCS212_2023_JUN_SET1_Q5I": "EXACT",
+        "MCA_MCS212_2024_DEC_SET1_Q3D": "EXACT",
+        "MCA_MCS212_2026_JUN_SET1_Q2A": "EXACT"
+      }
+    },
+    "BIPARTITE_GRAPHS": {
+      "title": "Bipartite Graphs",
+      "unit": "B4_U1",
+      "tags": [
+        "graph-theory",
+        "bipartite-graphs"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS212_2024_DEC_SET1_Q2D": "EXACT",
+        "MCA_MCS212_2025_DEC_SET1_Q2C": "EXACT",
+        "MCA_MCS212_2025_JUN_SET1_Q2D": "EXACT",
+        "MCA_MCS212_2026_JUN_SET1_Q2B": "EXACT"
+      }
+    },
+    "TREES_AND_FORESTS": {
+      "title": "Trees, Forests, and Spanning Trees",
+      "unit": "B4_U2",
+      "tags": [
+        "trees",
+        "forests",
+        "spanning-trees"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS212_2021_DEC_SET1_Q5B": "EXACT",
+        "MCA_MCS212_2022_DEC_SET1_Q2D": "EXACT",
+        "MCA_MCS212_2026_JUN_SET1_Q2C": "EXACT"
+      }
+    },
+    "RELATIONS_AND_EQUIVALENCE": {
+      "title": "Relations and Equivalence Relations",
+      "unit": "B2_U1",
+      "tags": [
+        "equivalence-relations",
+        "short-notes"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS212_2022_DEC_SET1_Q1C": "EXACT",
+        "MCA_MCS212_2023_JUN_SET1_Q3A": "EXACT",
+        "MCA_MCS212_2024_JUN_SET1_Q3A": "EXACT",
+        "MCA_MCS212_2026_JUN_SET1_Q5BV": "EXACT"
+      }
+    },
+    "LOGIC_NORMAL_FORMS": {
+      "title": "Conjunctive Normal Form (CNF) and Propositional Logic",
+      "unit": "B1_U1",
+      "tags": [
+        "cnf",
+        "propositional-logic"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS212_2023_DEC_SET1_Q1D": "EXACT",
+        "MCA_MCS212_2023_JUN_SET1_Q1E": "EXACT",
+        "MCA_MCS212_2024_JUN_SET1_Q1E": "EXACT"
+      }
+    },
+    "SHORTEST_PATH_FLOYD_WARSHALL": {
+      "title": "Floyd Warshall Algorithm for Shortest Path",
+      "unit": "",
+      "tags": [
+        "algorithms",
+        "shortest-path",
+        "floyd-warshall"
+      ],
+      "difficulty": "HARD",
+      "questions": {
+        "MCA_MCS212_2023_DEC_SET1_Q2B": "EXACT",
+        "MCA_MCS212_2023_JUN_SET1_Q2B": "EXACT",
+        "MCA_MCS212_2024_JUN_SET1_Q2B": "EXACT"
+      }
+    },
+    "GRAPH_COLOURINGS": {
+      "title": "Graph Colourings",
+      "unit": "B4_U4",
+      "tags": [
+        "edge-colouring",
+        "short-notes"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS212_2024_DEC_SET1_Q3C": "EXACT",
+        "MCA_MCS212_2025_JUN_SET1_Q1G": "EXACT",
+        "MCA_MCS212_2025_JUN_SET1_Q3B": "EXACT",
+        "MCA_MCS212_2026_JUN_SET1_Q5BI": "EXACT"
+      }
+    },
+    "PARTITIONS_AND_DISTRIBUTIONS": {
+      "title": "Partitions, Distributions, and Stirling Numbers",
+      "unit": "B3_U4",
+      "tags": [
+        "distributions",
+        "stirling-numbers"
+      ],
+      "difficulty": "HARD",
+      "questions": {
+        "MCA_MCS212_2021_DEC_SET1_Q4C": "EXACT",
+        "MCA_MCS212_2022_DEC_SET1_Q2B": "EXACT"
+      }
+    },
+    "PROBABILITY_AND_STATS": {
+      "title": "Probability and Events",
+      "unit": "",
+      "tags": [
+        "probability",
+        "dice",
+        "mutually-exclusive-events"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS212_2022_JUN_SET1_Q1F": "EXACT",
+        "MCA_MCS212_2023_DEC_SET1_Q1H": "EXACT"
+      }
+    },
+    "MOORE_AND_MEALY_MACHINES": {
+      "title": "Moore and Mealy Machines",
+      "unit": "B2_U2",
+      "tags": [
+        "moore-machines",
+        "short-notes"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS212_2023_DEC_SET1_Q3B": "EXACT",
+        "MCA_MCS212_2025_JUN_SET1_Q5A": "EXACT",
+        "MCA_MCS212_2026_JUN_SET1_Q5BIV": "EXACT"
+      }
+    },
+    "BOOLEAN_ALGEBRA_LAWS": {
+      "title": "Boolean Algebra Laws and Simplification",
+      "unit": "B1_U3",
+      "tags": [
+        "boolean-algebra",
+        "laws-of-boolean-algebra"
+      ],
+      "difficulty": "MEDIUM",
+      "questions": {
+        "MCA_MCS212_2025_JUN_SET1_Q2B": "EXACT"
+      }
+    },
+    "POWER_SET": {
+      "title": "Power Sets",
+      "unit": "B2_U1",
+      "tags": [
+        "sets",
+        "power-set"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS212_2021_DEC_SET1_Q3A": "EXACT",
+        "MCA_MCS212_2022_DEC_SET1_Q1G": "EXACT",
+        "MCA_MCS212_2022_DEC_SET1_Q5A": "EXACT",
+        "MCA_MCS212_2023_DEC_SET1_Q3A": "EXACT"
+      }
+    },
+    "PREDICATES_AND_PROPOSITIONS": {
+      "title": "Predicates, Propositions, and Quantifiers",
+      "unit": "B1_U1",
+      "tags": [
+        "predicates",
+        "propositions",
+        "de-morgans-laws"
+      ],
+      "difficulty": "EASY",
+      "questions": {
+        "MCA_MCS212_2022_DEC_SET1_Q1A": "EXACT",
+        "MCA_MCS212_2023_JUN_SET1_Q1B": "EXACT",
+        "MCA_MCS212_2023_JUN_SET1_Q2A": "EXACT",
+        "MCA_MCS212_2024_DEC_SET1_Q4B": "EXACT",
+        "MCA_MCS212_2024_JUN_SET1_Q1B": "EXACT",
+        "MCA_MCS212_2024_JUN_SET1_Q2A": "EXACT"
+      }
+    }
+  }
+}

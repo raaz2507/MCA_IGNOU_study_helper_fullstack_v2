@@ -1,5 +1,6 @@
 import { useEffect, useState, type FormEvent } from "react";
-import { Badge, Button, Card, Toast } from "@gyanpath/shared/ui";
+import { Badge, Button, Card } from "@gyanpath/shared/ui";
+import { toast } from "sonner";
 import { VideoPlayerModal } from "../../components/VideoLecturePlayer.js";
 import { api } from "../../core/api.js";
 import type { LectureItem } from "../../core/study-data.service.js";
@@ -65,7 +66,6 @@ export function EditorLecturesPage() {
 	const [fetchingMeta, setFetchingMeta] = useState(false);
 	const [previewLecture, setPreviewLecture] = useState<LectureItem | null>(null);
 	const [diffEntries, setDiffEntries] = useState<DiffEntry[] | null>(null);
-	const [toast, setToast] = useState<string | null>(null);
 
 	useEffect(() => {
 		void api.get<{ programs: AdminProgram[] }>("/api/admin/academic/programs").then((res) => {
@@ -119,7 +119,7 @@ export function EditorLecturesPage() {
 
 	async function handleFetchMeta() {
 		if (!form.url.trim()) {
-			setToast("Please paste a YouTube URL first");
+			toast.error("Please paste a YouTube URL first");
 			return;
 		}
 		setFetchingMeta(true);
@@ -153,12 +153,12 @@ export function EditorLecturesPage() {
 			if (conflicts.length > 0) {
 				setDiffEntries(conflicts);
 			} else if (Object.keys(directUpdates).length > 0) {
-				setToast("YouTube info loaded!");
+				toast.success("YouTube info loaded!");
 			} else {
-				setToast("Existing details already match YouTube.");
+				toast.info("Existing details already match YouTube.");
 			}
 		} catch (err) {
-			setToast(err instanceof Error ? err.message : "Failed to fetch YouTube info");
+			toast.error(err instanceof Error ? err.message : "Failed to fetch YouTube info");
 		} finally {
 			setFetchingMeta(false);
 		}
@@ -174,7 +174,7 @@ export function EditorLecturesPage() {
 		}
 		setForm((prev) => ({ ...prev, ...patch }));
 		setDiffEntries(null);
-		setToast("Selected YouTube fields updated.");
+		toast.success("Selected YouTube fields updated.");
 	}
 
 	async function handleSave(e: FormEvent) {
@@ -194,10 +194,10 @@ export function EditorLecturesPage() {
 				sortOrder: Number(form.sortOrder) || 0,
 				active: form.active
 			});
-			setToast(form.id ? "Video lecture updated!" : "Video lecture created!");
+			toast.success(form.id ? "Video lecture updated!" : "Video lecture created!");
 			await loadLectures(subjectId, saved.id);
 		} catch (err) {
-			setToast(err instanceof Error ? err.message : "Failed to save lecture");
+			toast.error(err instanceof Error ? err.message : "Failed to save lecture");
 		} finally {
 			setSaving(false);
 		}
@@ -206,7 +206,7 @@ export function EditorLecturesPage() {
 	async function handleDelete(id: string) {
 		if (!window.confirm("Delete this video lecture?")) return;
 		await api.delete(`/api/admin/academic/lectures/${encodeURIComponent(id)}`);
-		setToast("Video lecture deleted");
+		toast.success("Video lecture deleted");
 		await loadLectures(subjectId);
 	}
 
@@ -250,7 +250,7 @@ export function EditorLecturesPage() {
 			<div className="gp-console-split">
 				<Card title={`Video Lectures (${filtered.length})`}>
 					<div className="gp-stack">
-						<div className="gp-between" style={{ gap: "0.5rem" }}>
+						<div className="gp-between gp-row-gap-sm">
 							<input
 								className="gp-input"
 								placeholder="Search title, unit, or teacher..."
@@ -277,15 +277,15 @@ export function EditorLecturesPage() {
 										}
 									}}
 								>
-									<div style={{ minWidth: 0 }}>
-										<div className="gp-row" style={{ marginBottom: "0.25rem" }}>
+									<div className="gp-min-w-0">
+										<div className="gp-row gp-meta-row">
 											{lec.unit && <Badge tone="primary">{lec.unit}</Badge>}
 											<Badge tone={lec.active ? "success" : "neutral"}>{lec.active ? "Active" : "Paused"}</Badge>
 											<Badge tone="neutral">{lec.language.toUpperCase()}</Badge>
 											{form.id === lec.id && <Badge tone="warning">Editing</Badge>}
 										</div>
-										<strong style={{ display: "block" }}>{lec.title}</strong>
-										<span className="gp-muted" style={{ fontSize: "0.78rem" }}>
+										<strong className="gp-block-title">{lec.title}</strong>
+										<span className="gp-muted gp-text-xs">
 											{lec.teacher ? `${lec.teacher} • ` : ""}Order: {lec.sortOrder}
 										</span>
 									</div>
@@ -309,10 +309,9 @@ export function EditorLecturesPage() {
 							<span className="gp-form-section__title">Step 1 — YouTube Video Link</span>
 							<label className="gp-console-field">
 								<span>YouTube / Video URL</span>
-								<div className="gp-row" style={{ gap: "0.5rem" }}>
+								<div className="gp-row gp-row-gap-sm">
 									<input
-										className="gp-input"
-										style={{ flex: 1 }}
+										className="gp-input gp-flex-1"
 										type="url"
 										value={form.url}
 										onChange={(e) => setForm({ ...form, url: e.target.value })}
@@ -414,8 +413,8 @@ export function EditorLecturesPage() {
 								</label>
 							</div>
 
-							<div className="gp-row" style={{ gap: "1.25rem" }}>
-								<label className="gp-row" style={{ cursor: "pointer" }}>
+							<div className="gp-row gp-row-lg">
+								<label className="gp-row gp-check-label">
 									<input
 										type="radio"
 										name="lectureActive"
@@ -424,7 +423,7 @@ export function EditorLecturesPage() {
 									/>
 									<span>Active (Visible)</span>
 								</label>
-								<label className="gp-row" style={{ cursor: "pointer" }}>
+								<label className="gp-row gp-check-label">
 									<input
 										type="radio"
 										name="lectureActive"
@@ -435,7 +434,7 @@ export function EditorLecturesPage() {
 								</label>
 							</div>
 
-							<div className="gp-row" style={{ marginTop: "0.35rem" }}>
+							<div className="gp-row gp-form-actions">
 								<Button type="submit" variant="primary" disabled={saving || !subjectId}>
 									{saving ? "Saving..." : form.id ? "Update Lecture" : "Create Lecture"}
 								</Button>
@@ -470,7 +469,7 @@ export function EditorLecturesPage() {
 							<div key={entry.key} className="gp-diff-block">
 								<div className="gp-diff-block__head">
 									<span>{entry.label}</span>
-									<label className="gp-row" style={{ cursor: "pointer" }}>
+									<label className="gp-row gp-check-label">
 										<input
 											type="checkbox"
 											checked={entry.accepted}
@@ -498,7 +497,7 @@ export function EditorLecturesPage() {
 							</div>
 						))}
 
-						<div className="gp-between" style={{ flexWrap: "wrap", gap: "0.5rem" }}>
+						<div className="gp-between gp-row-wrap">
 							<Button type="button" onClick={() => setDiffEntries(null)}>
 								Keep Current
 							</Button>
@@ -511,7 +510,6 @@ export function EditorLecturesPage() {
 			)}
 
 			<VideoPlayerModal lecture={previewLecture} onClose={() => setPreviewLecture(null)} />
-			<Toast message={toast} onDismiss={() => setToast(null)} />
 		</div>
 	);
 }

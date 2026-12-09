@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { USER_ROLES, USER_STATUSES, formatDate, type UserRole, type UserStatus } from "@gyanpath/shared";
-import { Badge, Card, DataTable, Toast } from "@gyanpath/shared/ui";
+import { Badge, Card, DataTable } from "@gyanpath/shared/ui";
+import { toast } from "sonner";
 import { api } from "../../core/api.js";
 import { useAuth } from "../../core/auth-context.js";
 
@@ -19,7 +20,6 @@ export function AdminUsersPage() {
 	const [search, setSearch] = useState("");
 	const [roleFilter, setRoleFilter] = useState<"ALL" | UserRole>("ALL");
 	const [statusFilter, setStatusFilter] = useState<"ALL" | UserStatus>("ALL");
-	const [toast, setToast] = useState<string | null>(null);
 
 	function loadUsers(query = search) {
 		const qs = query ? `?search=${encodeURIComponent(query)}` : "";
@@ -42,23 +42,22 @@ export function AdminUsersPage() {
 
 	async function changeRole(id: string, role: UserRole) {
 		await api.patch(`/api/admin/users/${id}/role`, { role });
-		setToast("User role updated.");
+		toast.success("User role updated.");
 		loadUsers();
 	}
 
 	async function changeStatus(id: string, status: UserStatus) {
 		await api.patch(`/api/admin/users/${id}/status`, { status });
-		setToast("User status updated.");
+		toast.success("User status updated.");
 		loadUsers();
 	}
 
 	return (
 		<>
 			<Card title={`Users & Roles Management (${filteredUsers.length})`}>
-				<div style={{ display: "flex", gap: "0.65rem", marginBottom: "0.85rem", flexWrap: "wrap", alignItems: "center" }}>
+				<div className="gp-filter-bar">
 					<input
-						className="gp-input"
-						style={{ flex: "1 1 220px" }}
+						className="gp-input gp-flex-grow-sm"
 						placeholder="Search username or name..."
 						value={search}
 						onChange={(e) => {
@@ -105,7 +104,7 @@ export function AdminUsersPage() {
 								<span>
 									<strong>{u.username}</strong>
 									{currentUser?.id === u.id && (
-										<span style={{ marginLeft: "6px", fontSize: "11px", color: "var(--gp-primary)", fontWeight: 700 }}>
+										<span className="gp-self-tag">
 											(You)
 										</span>
 									)}
@@ -161,7 +160,6 @@ export function AdminUsersPage() {
 					]}
 				/>
 			</Card>
-			<Toast message={toast} onDismiss={() => setToast(null)} />
 		</>
 	);
 }

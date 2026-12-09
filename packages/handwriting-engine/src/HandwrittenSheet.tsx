@@ -23,6 +23,13 @@ export interface SheetAnswerSection {
 	code?: string;
 	diagram?: SheetDiagramSpec;
 	highlight?: string;
+	blockIds?: {
+		heading?: string;
+		paragraphs?: string[];
+		code?: string;
+		diagram?: string;
+		highlight?: string;
+	};
 }
 
 export interface HandwrittenSheetDoc {
@@ -35,9 +42,58 @@ export interface HandwrittenSheetDoc {
 	answerSections?: SheetAnswerSection[] | null;
 }
 
+export type SheetPaperStyle = "ruled" | "cream" | "grid" | "plain";
+
 interface HandwrittenSheetProps {
 	doc: HandwrittenSheetDoc;
 	styleMode: "handwritten" | "clean";
+	paperStyle?: SheetPaperStyle;
+	fontFamily?: string;
+	selectedBlockId?: string | null;
+	onSelectBlock?: (blockId: string) => void;
+}
+
+function RoughCodeBox({ text }: { text: string }) {
+	const wrapRef = useRef<HTMLDivElement | null>(null);
+	const svgRef = useRef<SVGSVGElement | null>(null);
+
+	useEffect(() => {
+		const el = wrapRef.current;
+		const svg = svgRef.current;
+		if (!el || !svg) return;
+
+		const draw = () => {
+			const w = Math.max(80, el.offsetWidth);
+			const h = Math.max(30, el.offsetHeight);
+			svg.setAttribute("viewBox", `0 0 ${w} ${h}`);
+			while (svg.firstChild) svg.removeChild(svg.firstChild);
+
+			const rc = rough.svg(svg);
+			const box = rc.rectangle(2, 2, w - 4, h - 4, {
+				stroke: "rgba(21, 128, 61, 0.65)",
+				strokeWidth: 1.25,
+				roughness: 1.2,
+				fill: "rgba(240, 253, 244, 0.35)",
+				fillStyle: "hachure",
+				fillWeight: 0.65,
+				hachureAngle: -42,
+				hachureGap: 7
+			});
+			svg.appendChild(box);
+		};
+
+		draw();
+		const ro = new ResizeObserver(draw);
+		ro.observe(el);
+		return () => ro.disconnect();
+	}, [text]);
+
+	return (
+		<div ref={wrapRef} className="hw-code-box-wrap">
+			<svg ref={svgRef} className="hw-rough-code-overlay" aria-hidden="true" />
+			<pre className="hw-code-block">{text}</pre>
+		</div>
+	);
 }
 
 function RoughSnappedTable({ headers, rows, handwritten }: { headers: string[]; rows: Array<Array<string | number>>; handwritten: boolean }) {
@@ -85,7 +141,7 @@ function RoughSnappedTable({ headers, rows, handwritten }: { headers: string[]; 
 	}, [headers, rows, handwritten]);
 
 	return (
-		<div style={{ textAlign: "center" }}>
+		<div className="hw-center">
 			<div className="hw-table-wrap">
 				<table ref={tableRef} className="hw-table">
 					<thead>
@@ -263,13 +319,21 @@ function SheetDiagram({ spec, handwritten }: { spec: SheetDiagramSpec; handwritt
 	}
 	if (spec.kind === "math") {
 		const html = renderDisplayMathHtml(spec);
-		return <div style={{ textAlign: "center", margin: "4px 0" }} dangerouslySetInnerHTML={{ __html: html }} />;
+		return <div className="hw-math-display" dangerouslySetInnerHTML={{ __html: html }} />;
 	}
 	return null;
 }
 
-export function HandwrittenSheet({ doc, styleMode }: HandwrittenSheetProps) {
+export function HandwrittenSheet({
+	doc,
+	styleMode,
+	paperStyle = "ruled",
+	fontFamily,
+	selectedBlockId,
+	onSelectBlock
+}: HandwrittenSheetProps) {
 	const handwritten = styleMode === "handwritten";
+	const fontStyle = fontFamily ? ({ "--hw-font-override": fontFamily } as React.CSSProperties) : undefined;
 	const stackRef = useRef<HTMLDivElement | null>(null);
 	const [sheetWidthPx, setSheetWidthPx] = useState(760);
 	const [fontReadyTick, setFontReadyTick] = useState(0);
@@ -322,15 +386,17 @@ export function HandwrittenSheet({ doc, styleMode }: HandwrittenSheetProps) {
 			mediaSpecs,
 			answerSections: doc.answerSections,
 			styleMode,
+			paperStyle,
+			fontFamily,
 			sheetWidthPx
 		});
 		setPages(nextPages);
-	}, [doc.answerSections, textLines, mediaSpecs, styleMode, sheetWidthPx, fontReadyTick]);
+	}, [doc.answerSections, textLines, mediaSpecs, styleMode, paperStyle, fontFamily, sheetWidthPx, fontReadyTick]);
 
 	return (
 		<div ref={stackRef} className="hw-pages-stack">
 			{pages.map((pg, pgIdx) => (
-				<div key={pgIdx} className={`hw-sheet ${styleMode}`}>
+				<div key={pgIdx} className={`hw-sheet ${styleMode} paper-${paperStyle}${fontFamily ? " has-font-override" : ""}`} style={fontStyle}>
 					<header className="hw-header-zone">
 						<span>
 							Session: <span className="hw-header-hand">{doc.session}</span>
@@ -347,7 +413,7 @@ export function HandwrittenSheet({ doc, styleMode }: HandwrittenSheetProps) {
 								<span className="hw-margin-label">Q.{doc.qNum}</span>
 								{doc.marks && <span className="hw-marks-circle">{doc.marks}</span>}
 								{textLines.map((line, i) => (
-									<p key={i} style={{ margin: 0 }} dangerouslySetInnerHTML={{ __html: renderInlineMath(line) }} />
+									<p key={i} className="hw-p" dangerouslySetInnerHTML={{ __html: renderInlineMath(line) }} />
 								))}
 								{mediaSpecs.map((d) => (
 									<SheetDiagram key={d.key} spec={d.spec} handwritten={handwritten} />
@@ -357,20 +423,58 @@ export function HandwrittenSheet({ doc, styleMode }: HandwrittenSheetProps) {
 
 						<div className="hw-ans-block">
 							{pg.showQuestion && (
-								<span className="hw-margin-label" style={{ color: "var(--hw-a-ink)" }}>
+								<span className="hw-margin-label hw-margin-label--ans">
 									Ans.
 								</span>
 							)}
 							{pg.blocks.length > 0 ? (
 								pg.blocks.map((blk, idx) => {
-									if (blk.kind === "heading") return <div key={idx} className="hw-ans-heading">{blk.text}</div>;
-									if (blk.kind === "paragraph") return <p key={idx} style={{ margin: 0 }} dangerouslySetInnerHTML={{ __html: renderInlineMath(blk.text) }} />;
-									if (blk.kind === "code") return <pre key={idx} className="hw-code-block">{blk.text}</pre>;
-									if (blk.kind === "diagram") return <SheetDiagram key={idx} spec={blk.spec} handwritten={handwritten} />;
-									return <div key={idx} className="hw-highlight">{blk.text}</div>;
+									const isInteractive = Boolean(onSelectBlock && blk.blockId);
+									const isSelected = Boolean(selectedBlockId && blk.blockId && selectedBlockId === blk.blockId);
+									const wrapClass = isInteractive
+										? `hw-editable-block ${isSelected ? "hw-editable-block--selected" : ""}`
+										: "";
+									const onClick = isInteractive ? () => onSelectBlock?.(blk.blockId!) : undefined;
+
+									if (blk.kind === "heading") {
+										return (
+											<div key={idx} className={`hw-ans-heading ${wrapClass}`} onClick={onClick}>
+												{blk.text}
+											</div>
+										);
+									}
+									if (blk.kind === "paragraph") {
+										return (
+											<p
+												key={idx}
+												className={`hw-p ${wrapClass}`}
+												onClick={onClick}
+												dangerouslySetInnerHTML={{ __html: renderInlineMath(blk.text) }}
+											/>
+										);
+									}
+									if (blk.kind === "code") {
+										return (
+											<div key={idx} className={wrapClass} onClick={onClick}>
+												<RoughCodeBox text={blk.text} />
+											</div>
+										);
+									}
+									if (blk.kind === "diagram") {
+										return (
+											<div key={idx} className={wrapClass} onClick={onClick}>
+												<SheetDiagram spec={blk.spec} handwritten={handwritten} />
+											</div>
+										);
+									}
+									return (
+										<div key={idx} className={`hw-highlight ${wrapClass}`} onClick={onClick}>
+											{blk.text}
+										</div>
+									);
 								})
 							) : (
-								<p style={{ margin: 0 }}>
+								<p className="hw-p">
 									Solution not added yet for this question. Open June, 2026 Q1(b) or Q1(h) to view complete exam-length handwritten answers.
 								</p>
 							)}

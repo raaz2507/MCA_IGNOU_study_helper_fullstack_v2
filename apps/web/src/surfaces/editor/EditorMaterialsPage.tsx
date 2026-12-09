@@ -1,5 +1,6 @@
 import { useEffect, useState, type FormEvent } from "react";
-import { Badge, Button, Card, Toast } from "@gyanpath/shared/ui";
+import { Badge, Button, Card } from "@gyanpath/shared/ui";
+import { toast } from "sonner";
 import { api } from "../../core/api.js";
 
 interface AdminProgram {
@@ -61,7 +62,6 @@ export function EditorMaterialsPage() {
 	const [search, setSearch] = useState("");
 	const [form, setForm] = useState(EMPTY_FORM);
 	const [saving, setSaving] = useState(false);
-	const [toast, setToast] = useState<string | null>(null);
 
 	useEffect(() => {
 		void api.get<{ programs: AdminProgram[] }>("/api/admin/academic/programs").then((res) => {
@@ -164,7 +164,7 @@ export function EditorMaterialsPage() {
 					status: form.status,
 					variants
 				});
-				setToast(form.id ? "Study material updated!" : "Study material created!");
+				toast.success(form.id ? "Study material updated!" : "Study material created!");
 				await loadSubjectItems(subjectId, "MATERIAL", saved.id);
 			} else {
 				const saved = await api.post<{ id: string }>("/api/admin/academic/papers", {
@@ -175,11 +175,11 @@ export function EditorMaterialsPage() {
 					status: form.status,
 					variants
 				});
-				setToast(form.id ? "Exam paper updated!" : "Exam paper created!");
+				toast.success(form.id ? "Exam paper updated!" : "Exam paper created!");
 				await loadSubjectItems(subjectId, "PAPER", saved.id);
 			}
 		} catch (err) {
-			setToast(err instanceof Error ? err.message : "Failed to save item");
+			toast.error(err instanceof Error ? err.message : "Failed to save item");
 		} finally {
 			setSaving(false);
 		}
@@ -230,7 +230,7 @@ export function EditorMaterialsPage() {
 
 					<div className="gp-console-field">
 						<span>Resource Type</span>
-						<div className="gp-seg-group" style={{ width: "fit-content" }} role="tablist" aria-label="Resource type">
+						<div className="gp-seg-group gp-w-fit" role="tablist" aria-label="Resource type">
 							<button
 								type="button"
 								className={`gp-seg-group__item${mode === "MATERIAL" ? " is-active" : ""}`}
@@ -253,7 +253,7 @@ export function EditorMaterialsPage() {
 			<div className="gp-console-split">
 				<Card title={`${mode === "MATERIAL" ? "Study Materials" : "Exam Papers"} (${activeCount})`}>
 					<div className="gp-stack">
-						<div className="gp-between" style={{ gap: "0.5rem" }}>
+						<div className="gp-between gp-row-gap-sm">
 							<input
 								className="gp-input"
 								placeholder={mode === "MATERIAL" ? "Search block or title..." : "Search session or title..."}
@@ -267,9 +267,9 @@ export function EditorMaterialsPage() {
 
 						<div className="gp-console-list">
 							{mode === "MATERIAL" &&
-								filteredMaterials.map((m) => (
+								filteredMaterials.map((m, idx) => (
 									<div
-										key={m.id}
+										key={`${m.id}-${idx}`}
 										className={`gp-console-list-item${form.id === m.id ? " is-active" : ""}`}
 										onClick={() => selectMaterial(m)}
 										role="button"
@@ -281,8 +281,8 @@ export function EditorMaterialsPage() {
 											}
 										}}
 									>
-										<div style={{ minWidth: 0 }}>
-											<div className="gp-row" style={{ marginBottom: "0.25rem" }}>
+										<div className="gp-min-w-0">
+											<div className="gp-row gp-meta-row">
 												<Badge tone="primary">{m.groupName}</Badge>
 												<Badge tone={m.status === "PUBLISHED" ? "success" : "neutral"}>{m.status}</Badge>
 												{m.variants.map((v) => (
@@ -290,7 +290,7 @@ export function EditorMaterialsPage() {
 												))}
 												{form.id === m.id && <Badge tone="warning">Editing</Badge>}
 											</div>
-											<strong style={{ display: "block" }}>{m.title}</strong>
+											<strong className="gp-block-title">{m.title}</strong>
 										</div>
 									</div>
 								))}
@@ -310,8 +310,8 @@ export function EditorMaterialsPage() {
 											}
 										}}
 									>
-										<div style={{ minWidth: 0 }}>
-											<div className="gp-row" style={{ marginBottom: "0.25rem" }}>
+										<div className="gp-min-w-0">
+											<div className="gp-row gp-meta-row">
 												<Badge tone="primary">{p.session}</Badge>
 												<Badge tone={p.status === "PUBLISHED" ? "success" : "neutral"}>{p.status}</Badge>
 												{p.variants.map((v) => (
@@ -319,7 +319,7 @@ export function EditorMaterialsPage() {
 												))}
 												{form.id === p.id && <Badge tone="warning">Editing</Badge>}
 											</div>
-											<strong style={{ display: "block" }}>{p.title}</strong>
+											<strong className="gp-block-title">{p.title}</strong>
 										</div>
 									</div>
 								))}
@@ -394,8 +394,8 @@ export function EditorMaterialsPage() {
 
 						<div className="gp-form-section gp-form-section--green">
 							<span className="gp-form-section__title">Visibility</span>
-							<div className="gp-row" style={{ gap: "1.25rem" }}>
-								<label className="gp-row" style={{ cursor: "pointer" }}>
+							<div className="gp-row gp-row-lg">
+								<label className="gp-row gp-check-label">
 									<input
 										type="radio"
 										name="resourceStatus"
@@ -404,7 +404,7 @@ export function EditorMaterialsPage() {
 									/>
 									<span>Published (Live)</span>
 								</label>
-								<label className="gp-row" style={{ cursor: "pointer" }}>
+								<label className="gp-row gp-check-label">
 									<input
 										type="radio"
 										name="resourceStatus"
@@ -415,7 +415,7 @@ export function EditorMaterialsPage() {
 								</label>
 							</div>
 
-							<div className="gp-row" style={{ marginTop: "0.35rem" }}>
+							<div className="gp-row gp-form-actions">
 								<Button type="submit" variant="primary" disabled={saving || !subjectId}>
 									{saving ? "Saving..." : form.id ? "Update" : "Create"}
 								</Button>
@@ -437,7 +437,6 @@ export function EditorMaterialsPage() {
 				</Card>
 			</div>
 
-			<Toast message={toast} onDismiss={() => setToast(null)} />
 		</div>
 	);
 }

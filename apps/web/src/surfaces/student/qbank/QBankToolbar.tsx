@@ -99,12 +99,12 @@ export function QBankToolbar({
 						</div>
 					</div>
 				) : (
-					<div style={{ fontWeight: 700, fontSize: "14px", color: "var(--gp-text)" }}>
+					<div className="gp-toolbar-title">
 						{subjectCode} · Exam Analytics &amp; Weightage (2021–2026)
 					</div>
 				)}
 
-				<div className="gp-seg-bar" style={{ marginLeft: "auto" }} role="group" aria-label="Switch View">
+				<div className="gp-seg-bar gp-seg-bar--right" role="group" aria-label="Switch View">
 					<span className="gp-seg-label">View</span>
 					<button
 						type="button"
@@ -127,8 +127,7 @@ export function QBankToolbar({
 				<div className="gp-qb-row">
 					<div className="gp-qb-search-wrap">
 						<input
-							className="gp-input"
-							style={{ width: "100%" }}
+							className="gp-input gp-w-full"
 							placeholder="Search topic or question..."
 							value={search}
 							onChange={(e) => onSearchChange(e.target.value)}

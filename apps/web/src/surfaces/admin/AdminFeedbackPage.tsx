@@ -39,10 +39,9 @@ export function AdminFeedbackPage() {
 
 	return (
 		<Card title={`Student Feedback & Ratings (${filtered.length}${loading ? " · Loading..." : ""})`}>
-			<div style={{ display: "flex", gap: "0.65rem", flexWrap: "wrap", alignItems: "center", marginBottom: "0.85rem" }}>
+			<div className="gp-filter-bar">
 				<input
-					className="gp-input"
-					style={{ flex: "1 1 240px" }}
+					className="gp-input gp-flex-grow-sm"
 					placeholder="Search feedback message or rating..."
 					value={search}
 					onChange={(e) => setSearch(e.target.value)}

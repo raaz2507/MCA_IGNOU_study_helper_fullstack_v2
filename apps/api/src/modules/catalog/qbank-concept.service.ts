@@ -1,6 +1,6 @@
 import { ErrorCode } from "@gyanpath/shared";
 import { AppError } from "../../shared/errors/app-error.js";
-import { findQBankSubjectDir, loadConceptAnswerFile, loadQBankCached, type QBankMediaItem, type QBankMediaRef } from "./qbank-content.repository.js";
+import { findQBankSubjectDir, loadQBankCached, resolveConceptAnswerSections, type QBankMediaItem, type QBankMediaRef } from "./qbank-content.repository.js";
 
 function resolveMedia(rawMedia: Array<QBankMediaItem | QBankMediaRef> | undefined, diagrams: Record<string, unknown>) {
 	return (rawMedia ?? []).reduce<Array<{ id: string; spec: unknown }>>((acc, ref) => {
@@ -146,11 +146,7 @@ export class QBankConceptService {
 		const found = findQBankSubjectDir(subjectCode);
 		if (!found) return null;
 		const safeLang = lang.replace(/[^a-z-]/gi, "").toLowerCase() || "en";
-		const doc = loadConceptAnswerFile(found.dir, conceptId, safeLang);
-		if (!doc) return null;
-		const variantAns = doc.variants?.[questionCode]?.[mode] ?? doc.variants?.[questionCode]?.exam;
-		if (variantAns?.length) return variantAns;
-		return doc.common?.[mode] ?? doc.common?.exam ?? null;
+		return resolveConceptAnswerSections(found.dir, conceptId, questionCode, safeLang, mode);
 	}
 }
 

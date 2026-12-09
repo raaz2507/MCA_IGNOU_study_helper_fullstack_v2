@@ -218,18 +218,9 @@ export function RoughDiagram({ spec, styleMode }: RoughDiagramProps) {
 	}
 
 	if (spec.kind === "math") {
-		const isClean = styleMode === "clean";
 		return (
 			<div
-				style={{
-					margin: "10px 0",
-					padding: isClean ? "4px 0" : "8px 12px",
-					borderRadius: isClean ? "0" : "10px 4px 8px 5px / 5px 8px 4px 10px",
-					border: isClean ? "none" : "1px dashed #cbd5e1",
-					background: isClean ? "transparent" : "rgba(248, 246, 238, 0.55)",
-					textAlign: "center",
-					fontSize: "15.5px"
-				}}
+				className={`gp-math-box ${styleMode === "clean" ? "gp-math-box--clean" : ""}`}
 				dangerouslySetInnerHTML={{ __html: mathHtml }}
 			/>
 		);

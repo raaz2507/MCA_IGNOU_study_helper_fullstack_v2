@@ -31,23 +31,21 @@ export function QBankComparisonPanel({
 					ariaLabel="Back to Question Paper"
 					title="Back to Question Paper"
 				/>
-				<div style={{ flex: "1 1 200px", fontFamily: '"Kalam", Georgia, serif' }}>
-					<div style={{ fontSize: "13px", fontWeight: 600, color: "#15803d", letterSpacing: "0.01em", marginBottom: "1px" }}>
+				<div className="gp-comp-head-text">
+					<div className="gp-comp-kicker">
 						{concept.repeatCount}x Repeated · {concept.dominantMatchType.toLowerCase()} · {concept.blockId}
 					</div>
-					<h3 style={{ margin: "0 0 2px 0", fontFamily: '"Kalam", Georgia, serif', fontSize: "19px", fontWeight: 700, lineHeight: 1.25, color: "#1d4ed8" }}>
-						{concept.title}
-					</h3>
-					<div style={{ fontSize: "13.5px", lineHeight: 1.3 }}>
+					<h3 className="gp-comp-title">{concept.title}</h3>
+					<div className="gp-comp-unit">
 						{(() => {
 							const match = concept.unitName.match(/^(Unit-\d+)(.*)$/i);
 							if (!match) {
-								return <span style={{ color: "#1e293b" }}>{concept.unitName}</span>;
+								return <span className="gp-ink-charcoal">{concept.unitName}</span>;
 							}
 							return (
 								<>
-									<span style={{ color: "#0284c7", fontWeight: 700 }}>{match[1]}</span>
-									<span style={{ color: "#1e293b" }}>{match[2]}</span>
+									<span className="gp-ink-sky-bold">{match[1]}</span>
+									<span className="gp-ink-charcoal">{match[2]}</span>
 								</>
 							);
 						})()}
@@ -55,7 +53,7 @@ export function QBankComparisonPanel({
 				</div>
 			</div>
 
-			<div style={{ fontFamily: '"Kalam", Georgia, serif', fontSize: "12.5px", color: "#64748b", marginBottom: "4px" }}>
+			<div className="gp-comp-sublabel">
 				Other Years ({variants.length}):
 			</div>
 
@@ -72,9 +70,7 @@ export function QBankComparisonPanel({
 							<span>
 								{ov.session} · {formatQNum(ov.qNum)}
 							</span>
-							<span style={{ fontStyle: "italic", fontWeight: 400, fontFamily: "Georgia, serif", color: "#0f172a" }}>
-								{marksDisplay}
-							</span>
+							<span className="gp-comp-marks">{marksDisplay}</span>
 						</div>
 						<div className="gp-paper-qtext">
 							{textLines.map((line, i) => (
@@ -85,7 +81,7 @@ export function QBankComparisonPanel({
 							<RoughDiagram key={ms.key} spec={ms.spec} styleMode="clean" />
 						))}
 						{showVariantAnswerBtn && (
-							<div style={{ marginTop: "8px" }}>
+							<div className="gp-mt-xs">
 								<RoughPencilPill
 									fill="rgba(147, 197, 253, 0.34)"
 									stroke="rgba(30, 58, 138, 0.72)"

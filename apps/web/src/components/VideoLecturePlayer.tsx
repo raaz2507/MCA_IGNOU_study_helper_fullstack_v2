@@ -73,13 +73,13 @@ export function VideoLectureCard({
 			</button>
 
 			<div className="gp-video-card__body">
-				<div className="gp-between" style={{ gap: "0.35rem", flexWrap: "wrap" }}>
+				<div className="gp-between gp-row-wrap">
 					<div className="gp-row">
 						{lecture.unit && <Badge>{lecture.unit}</Badge>}
 						<Badge tone="primary">{lecture.language.toUpperCase()}</Badge>
 					</div>
 					{lecture.averageRating !== null && lecture.averageRating !== undefined && (
-						<span className="gp-muted" style={{ fontSize: "0.78rem", fontWeight: 700 }}>
+						<span className="gp-muted gp-video-rating-count">
 							{getRatingEmoji(lecture.averageRating)} {lecture.averageRating}/10
 						</span>
 					)}
@@ -162,11 +162,11 @@ export function VideoPlayerModal({
 				</div>
 
 				<div className="gp-video-modal__meta">
-					<div className="gp-between" style={{ flexWrap: "wrap", gap: "0.5rem" }}>
+					<div className="gp-between gp-row-wrap">
 						<div className="gp-row">
 							{lecture.unit && <Badge>{lecture.unit}</Badge>}
 							<Badge tone="primary">{lecture.language.toUpperCase()}</Badge>
-							{lecture.teacher && <span className="gp-muted" style={{ fontSize: "0.85rem" }}>{lecture.teacher}</span>}
+							{lecture.teacher && <span className="gp-muted gp-video-teacher-sm">{lecture.teacher}</span>}
 						</div>
 						<a href={lecture.url} target="_blank" rel="noreferrer" className="gp-btn">
 							Open on YouTube ↗
@@ -177,8 +177,8 @@ export function VideoPlayerModal({
 
 					{onRate && (
 						<div className="gp-rating-box">
-							<div className="gp-between" style={{ flexWrap: "wrap", gap: "0.4rem" }}>
-								<strong style={{ fontSize: "0.9rem" }}>
+							<div className="gp-between gp-row-wrap">
+								<strong className="gp-video-rating-title">
 									{getRatingEmoji(lecture.averageRating)}{" "}
 									{lecture.averageRating !== null && lecture.averageRating !== undefined
 										? `${lecture.averageRating} / 10`
@@ -186,7 +186,7 @@ export function VideoPlayerModal({
 									{lecture.ratingCount ? ` (${lecture.ratingCount} ${lecture.ratingCount === 1 ? "vote" : "votes"})` : ""}
 								</strong>
 								{!user && (
-									<Link to="/login" className="gp-muted" style={{ fontSize: "0.82rem" }}>
+									<Link to="/login" className="gp-muted gp-video-link-sm">
 										Sign in to rate →
 									</Link>
 								)}
@@ -238,7 +238,7 @@ export function VideoLectureWorkspace({
 	if (lectures.length === 0) {
 		return (
 			<div className="gp-card">
-				<p className="gp-muted" style={{ margin: 0 }}>
+				<p className="gp-muted gp-m-0">
 					No video lectures added for this subject yet.
 				</p>
 			</div>
@@ -275,8 +275,7 @@ export function VideoLectureWorkspace({
 			{(lectures.length > 3 || units.length > 0) && (
 				<div className="gp-filter-bar">
 					<input
-						className="gp-input"
-						style={{ flex: "1 1 240px" }}
+						className="gp-input gp-flex-grow-240"
 						placeholder="Search video lectures..."
 						value={search}
 						onChange={(e) => setSearch(e.target.value)}
@@ -307,7 +306,7 @@ export function VideoLectureWorkspace({
 
 			{filtered.length === 0 && (
 				<div className="gp-card">
-					<p className="gp-muted" style={{ margin: 0 }}>
+					<p className="gp-muted gp-m-0">
 						No video lectures match this filter.
 					</p>
 				</div>

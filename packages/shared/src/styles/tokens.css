@@ -69,6 +69,22 @@
 		--gp-level-pill-border: rgba(124, 58, 237, 0.28);
 		--gp-footer-bar-bg: #1e293b;
 		--gp-footer-bar-fg: #f8fafc;
+		--gp-font-hand: "Kalam", Georgia, serif;
+		--gp-font-script: "Caveat", "Kalam", cursive;
+		--gp-font-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+		--gp-ink-blue: #1d4ed8;
+		--gp-ink-green: #15803d;
+		--gp-ink-sky: #0284c7;
+		--gp-ink-charcoal: #1e293b;
+		--gp-ink-slate: #475569;
+		--gp-ink-muted: #64748b;
+		--gp-ink-red: #dc2626;
+		--gp-paper-cream: #fffefb;
+		--gp-paper-torn: #fcf7e8;
+		--gp-paper-chit: #fef9e7;
+		--gp-radius-sm: 0.375rem;
+		--gp-radius-md: 0.5rem;
+		--gp-radius-lg: 0.75rem;
 	}
 
 	[data-theme="dark"] {

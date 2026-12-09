@@ -1,5 +1,6 @@
 import { useEffect, useState, type FormEvent } from "react";
-import { Badge, Button, Card, Toast } from "@gyanpath/shared/ui";
+import { Badge, Button, Card } from "@gyanpath/shared/ui";
+import { toast } from "sonner";
 import { api } from "../../core/api.js";
 
 type ProgramVisibility = "ACTIVE" | "COMING_SOON" | "HIDDEN";
@@ -70,7 +71,6 @@ export function EditorCatalogPage() {
 	const [programForm, setProgramForm] = useState(EMPTY_PROGRAM_FORM);
 	const [subjectForm, setSubjectForm] = useState(EMPTY_SUBJECT_FORM);
 	const [saving, setSaving] = useState(false);
-	const [toast, setToast] = useState<string | null>(null);
 
 	async function loadPrograms(preferredId?: string) {
 		const res = await api.get<{ programs: AdminProgram[] }>("/api/admin/academic/programs");
@@ -161,12 +161,12 @@ export function EditorCatalogPage() {
 				visibility: programForm.visibility,
 				active: programForm.visibility === "ACTIVE"
 			});
-			setToast(programForm.id ? "Program updated!" : "Program created!");
+			toast.success(programForm.id ? "Program updated!" : "Program created!");
 			const pid = await loadPrograms(res.id);
 			setProgramForm((prev) => ({ ...prev, id: res.id }));
 			await loadSubjects(pid);
 		} catch (err) {
-			setToast(err instanceof Error ? err.message : "Failed to save program");
+			toast.error(err instanceof Error ? err.message : "Failed to save program");
 		} finally {
 			setSaving(false);
 		}
@@ -188,10 +188,10 @@ export function EditorCatalogPage() {
 				questionBankEnabled: subjectForm.questionBankEnabled,
 				status: subjectForm.status
 			});
-			setToast(subjectForm.id ? "Subject updated!" : "Subject created!");
+			toast.success(subjectForm.id ? "Subject updated!" : "Subject created!");
 			await loadSubjects(pid, res.id);
 		} catch (err) {
-			setToast(err instanceof Error ? err.message : "Failed to save subject");
+			toast.error(err instanceof Error ? err.message : "Failed to save subject");
 		} finally {
 			setSaving(false);
 		}
@@ -209,8 +209,8 @@ export function EditorCatalogPage() {
 	return (
 		<div className="gp-stack">
 			<Card title="Programs">
-				<div className="gp-between" style={{ flexWrap: "wrap", gap: "0.75rem" }}>
-					<div className="gp-row" style={{ flex: "1 1 280px" }}>
+				<div className="gp-between gp-row-wrap">
+					<div className="gp-row gp-flex-grow-sm">
 						<select
 							className="gp-select"
 							aria-label="Select program"
@@ -263,7 +263,7 @@ export function EditorCatalogPage() {
 						</div>
 
 						<div className="gp-between">
-							<span className="gp-muted" style={{ fontSize: "0.84rem" }}>
+							<span className="gp-muted gp-text-sm">
 								Click a subject to edit its details or status.
 							</span>
 							<Button type="button" onClick={openNewSubject} disabled={!selectedProgramId}>
@@ -286,17 +286,17 @@ export function EditorCatalogPage() {
 										}
 									}}
 								>
-									<div style={{ minWidth: 0 }}>
-										<div className="gp-row" style={{ marginBottom: "0.25rem" }}>
+									<div className="gp-min-w-0">
+										<div className="gp-row gp-meta-row">
 											<Badge tone="primary">Sem {sub.semester}</Badge>
 											<Badge tone={sub.status === "PUBLISHED" ? "success" : "neutral"}>{sub.status}</Badge>
 											{sub.questionBankEnabled && <Badge tone="primary">Q-Bank</Badge>}
 											{mode === "SUBJECT" && subjectForm.id === sub.id && <Badge tone="warning">Editing</Badge>}
 										</div>
-										<strong style={{ display: "block" }}>
+										<strong className="gp-block-title">
 											{sub.code} — {sub.title}
 										</strong>
-										<span className="gp-muted" style={{ fontSize: "0.78rem" }}>
+										<span className="gp-muted gp-text-xs">
 											{sub.type} • {sub.folderPath}
 										</span>
 									</div>
@@ -364,7 +364,7 @@ export function EditorCatalogPage() {
 
 							<div className="gp-form-section gp-form-section--green">
 								<span className="gp-form-section__title">Student Home Visibility</span>
-								<label className="gp-row" style={{ cursor: "pointer" }}>
+								<label className="gp-row gp-check-label">
 									<input
 										type="radio"
 										name="programVisibility"
@@ -373,7 +373,7 @@ export function EditorCatalogPage() {
 									/>
 									<span>Live (Active) — Full clickable card on Home page</span>
 								</label>
-								<label className="gp-row" style={{ cursor: "pointer" }}>
+								<label className="gp-row gp-check-label">
 									<input
 										type="radio"
 										name="programVisibility"
@@ -382,7 +382,7 @@ export function EditorCatalogPage() {
 									/>
 									<span>Coming Soon — Locked preview card on Home page</span>
 								</label>
-								<label className="gp-row" style={{ cursor: "pointer" }}>
+								<label className="gp-row gp-check-label">
 									<input
 										type="radio"
 										name="programVisibility"
@@ -392,7 +392,7 @@ export function EditorCatalogPage() {
 									<span>Hidden — Completely hidden from Student site</span>
 								</label>
 
-								<div className="gp-row" style={{ marginTop: "0.35rem" }}>
+								<div className="gp-row gp-form-actions">
 									<Button type="submit" variant="primary" disabled={saving}>
 										{saving ? "Saving..." : programForm.id ? "Update Program" : "Create Program"}
 									</Button>
@@ -472,8 +472,8 @@ export function EditorCatalogPage() {
 
 							<div className="gp-form-section gp-form-section--green">
 								<span className="gp-form-section__title">Visibility &amp; Features</span>
-								<div className="gp-row" style={{ gap: "1.25rem" }}>
-									<label className="gp-row" style={{ cursor: "pointer" }}>
+								<div className="gp-row gp-row-lg">
+									<label className="gp-row gp-check-label">
 										<input
 											type="radio"
 											name="subjectStatus"
@@ -482,7 +482,7 @@ export function EditorCatalogPage() {
 										/>
 										<span>Published (Live)</span>
 									</label>
-									<label className="gp-row" style={{ cursor: "pointer" }}>
+									<label className="gp-row gp-check-label">
 										<input
 											type="radio"
 											name="subjectStatus"
@@ -493,7 +493,7 @@ export function EditorCatalogPage() {
 									</label>
 								</div>
 
-								<label className="gp-row" style={{ cursor: "pointer" }}>
+								<label className="gp-row gp-check-label">
 									<input
 										type="checkbox"
 										checked={subjectForm.questionBankEnabled}
@@ -502,7 +502,7 @@ export function EditorCatalogPage() {
 									<span>Question Bank Enabled</span>
 								</label>
 
-								<div className="gp-row" style={{ marginTop: "0.35rem" }}>
+								<div className="gp-row gp-form-actions">
 									<Button type="submit" variant="primary" disabled={saving}>
 										{saving ? "Saving..." : subjectForm.id ? "Update Subject" : "Create Subject"}
 									</Button>
@@ -527,7 +527,6 @@ export function EditorCatalogPage() {
 				)}
 			</div>
 
-			<Toast message={toast} onDismiss={() => setToast(null)} />
 		</div>
 	);
 }

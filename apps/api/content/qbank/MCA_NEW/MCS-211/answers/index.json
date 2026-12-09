@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "subjectCode": "MCS-211",
+  "updatedAt": "2026-12-07T08:08:00.000Z",
+  "concepts": {
+    "MCS211_KRUSKALS_MST": {
+      "status": "translated",
+      "hasCommon": false,
+      "variantCodes": ["MCA_MCS211_2026_JUN_SET1_Q1H"],
+      "diagramIds": ["ANS_DIAG_KRUSKAL_2026_Q1H_MST"],
+      "languages": {
+        "hi": { "ready": false },
+        "en": { "ready": true, "style": "english", "updatedAt": "2026-12-07T08:08:00.000Z" }
+      }
+    },
+    "MCS211_RECURRENCE_TREE": {
+      "status": "translated",
+      "hasCommon": false,
+      "variantCodes": ["MCA_MCS211_2026_JUN_SET1_Q1B"],
+      "diagramIds": ["ANS_DIAG_RECURRENCE_2026_Q1B_TREE"],
+      "languages": {
+        "hi": { "ready": false },
+        "en": { "ready": true, "style": "english", "updatedAt": "2026-12-07T08:08:00.000Z" }
+      }
+    }
+  }
+}

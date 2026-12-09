@@ -29,4 +29,5 @@ Thumbs.db
 
 #temp_workspace/
 temp_working_dir/
-Ignout_book_downlaod/
+Ignout_book_downlaod/down_clean
+Ignout_book_downlaod/downloads/

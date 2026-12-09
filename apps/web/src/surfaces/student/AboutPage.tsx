@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from "react";
 import { useTranslation } from "react-i18next";
-import { Button, Card, Toast } from "@gyanpath/shared/ui";
+import { Button, Card } from "@gyanpath/shared/ui";
+import { toast } from "sonner";
 import { api } from "../../core/api.js";
 import "./qbank/qbank.css";
 
@@ -41,12 +42,11 @@ export function AboutPage() {
 	const [category, setCategory] = useState<(typeof CATEGORIES)[number]["id"]>("Suggestion");
 	const [message, setMessage] = useState("");
 	const [submitting, setSubmitting] = useState(false);
-	const [toast, setToast] = useState<string | null>(null);
 
 	async function handleSubmit(e: FormEvent) {
 		e.preventDefault();
 		if (message.trim().length < 3) {
-			setToast(t("about.minChars"));
+			toast.error(t("about.minChars"));
 			return;
 		}
 		const face = RATING_FACES.find((r) => r.score === rating) ?? RATING_FACES[4];
@@ -58,9 +58,9 @@ export function AboutPage() {
 				pagePath: "/about"
 			});
 			setMessage("");
-			setToast(t("about.thankYou"));
+			toast.success(t("about.thankYou"));
 		} catch (err) {
-			setToast(err instanceof Error ? err.message : t("about.submitError"));
+			toast.error(err instanceof Error ? err.message : t("about.submitError"));
 		} finally {
 			setSubmitting(false);
 		}
@@ -70,11 +70,11 @@ export function AboutPage() {
 		<div className="gp-backup-page">
 			{/* Section 1: About GyanPath */}
 			<Card title={t("about.section1Title")}>
-				<div style={{ display: "grid", gap: "0.75rem", fontSize: "14px", lineHeight: 1.65 }}>
-					<p style={{ margin: 0 }}>
+				<div className="gp-about-prose">
+					<p className="gp-m-0">
 						{t("about.intro")}
 					</p>
-					<ul style={{ margin: 0, paddingLeft: "1.2rem", display: "grid", gap: "0.45rem" }}>
+					<ul className="gp-about-list">
 						<li>
 							<strong>{t("about.feat1Title")}</strong> {t("about.feat1Desc")}
 						</li>
@@ -109,9 +109,9 @@ export function AboutPage() {
 
 			{/* Section 3: Feedback + Face-Emoji Rating */}
 			<Card title={t("about.section3Title")}>
-				<form onSubmit={handleSubmit} style={{ display: "grid", gap: "0.9rem" }}>
+				<form onSubmit={handleSubmit} className="gp-stack-md">
 					<div>
-						<div style={{ fontSize: "12.5px", fontWeight: 700, color: "var(--gp-muted)", marginBottom: "6px" }}>
+						<div className="gp-about-rating-label">
 							{t("about.ratingPrompt")}
 						</div>
 						<div className="gp-emoji-row" role="radiogroup" aria-label="Experience rating">
@@ -131,7 +131,7 @@ export function AboutPage() {
 						</div>
 					</div>
 
-					<div className="gp-seg-group" role="group" aria-label="Feedback Category" style={{ justifySelf: "start" }}>
+					<div className="gp-seg-group gp-justify-start" role="group" aria-label="Feedback Category">
 						{CATEGORIES.map((cat) => (
 							<button
 								key={cat.id}
@@ -168,7 +168,6 @@ export function AboutPage() {
 				<strong>{t("about.disclaimerTitle")}</strong> {t("about.disclaimerBody")} <code>ignou.ac.in</code>.
 			</section>
 
-			<Toast message={toast} onDismiss={() => setToast(null)} />
 		</div>
 	);
 }

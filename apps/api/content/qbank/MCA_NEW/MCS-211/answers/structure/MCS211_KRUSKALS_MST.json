@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "conceptId": "MCS211_KRUSKALS_MST",
+  "variants": {
+    "MCA_MCS211_2026_JUN_SET1_Q1H": {
+      "exam": [
+        { "id": "b1", "type": "heading", "textKey": "var.Q1H.b1" },
+        { "id": "b2", "type": "paragraph", "textKey": "var.Q1H.b2" },
+        { "id": "b3", "type": "paragraph", "textKey": "var.Q1H.b3" },
+        { "id": "b4", "type": "heading", "textKey": "var.Q1H.b4" },
+        {
+          "id": "b5",
+          "type": "code",
+          "language": "pseudocode",
+          "code": "Kruskal_MST(G = (V, E)):\n  MST = empty set\n  Sort edges E in ascending order of weight\n  Initialize Disjoint Sets for each vertex v in V\n  for each edge (u, v) in sorted E:\n      if Find(u) != Find(v):\n          MST = MST U {(u, v)}\n          Union(u, v)\n      if |MST| == |V| - 1: break\n  return MST"
+        },
+        { "id": "b6", "type": "heading", "textKey": "var.Q1H.b6" },
+        { "id": "b7", "type": "paragraph", "textKey": "var.Q1H.b7" },
+        {
+          "id": "b8",
+          "type": "table",
+          "headersKeys": ["var.Q1H.th1", "var.Q1H.th2", "var.Q1H.th3", "var.Q1H.th4", "var.Q1H.th5"],
+          "rows": [
+            [{ "raw": "1" }, { "raw": "(B, D)" }, { "raw": "2" }, { "textKey": "var.Q1H.no" }, { "textKey": "var.Q1H.r1" }],
+            [{ "raw": "2" }, { "raw": "(A, D)" }, { "raw": "4" }, { "textKey": "var.Q1H.no" }, { "textKey": "var.Q1H.r2" }],
+            [{ "raw": "3" }, { "raw": "(C, D)" }, { "raw": "4" }, { "textKey": "var.Q1H.no" }, { "textKey": "var.Q1H.r3" }],
+            [{ "raw": "4" }, { "raw": "(A, B)" }, { "raw": "5" }, { "textKey": "var.Q1H.r4c" }, { "textKey": "var.Q1H.skip" }],
+            [{ "raw": "5" }, { "raw": "(B, C)" }, { "raw": "7" }, { "textKey": "var.Q1H.r5c" }, { "textKey": "var.Q1H.skip" }]
+          ]
+        },
+        { "id": "b9", "type": "heading", "textKey": "var.Q1H.b9" },
+        { "id": "b10", "type": "paragraph", "textKey": "var.Q1H.b10" },
+        { "id": "b11", "type": "diagram", "diagramId": "ANS_DIAG_KRUSKAL_2026_Q1H_MST" },
+        { "id": "b12", "type": "heading", "textKey": "var.Q1H.b12" },
+        { "id": "b13", "type": "paragraph", "textKey": "var.Q1H.b13" },
+        { "id": "b14", "type": "paragraph", "textKey": "var.Q1H.b14" },
+        { "id": "b15", "type": "highlight", "textKey": "var.Q1H.b15" }
+      ]
+    }
+  }
+}

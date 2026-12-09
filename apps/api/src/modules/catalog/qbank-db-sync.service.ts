@@ -12,7 +12,7 @@ import {
 	tags
 } from "../../infrastructure/database/schema.js";
 import { qbankConceptService } from "./qbank-concept.service.js";
-import { findQBankSubjectDir, loadConceptAnswerFile, resolveQBankRoot } from "./qbank-content.repository.js";
+import { findQBankSubjectDir, resolveConceptAnswerSections, resolveQBankRoot } from "./qbank-content.repository.js";
 
 export class QBankDbSyncService {
 	async syncSubject(subjectCode: string): Promise<{ subjectCode: string; syncedConcepts: number; syncedAnswers: number }> {
@@ -106,12 +106,8 @@ export class QBankDbSyncService {
 			for (const lang of ["en", "hi"] as const) {
 				const ansFile = path.join(found.dir, "answers", lang, `${concept.id}.json`);
 				if (!fs.existsSync(ansFile)) continue;
-				const ansDoc = loadConceptAnswerFile(found.dir, concept.id, lang);
-				const sections =
-					ansDoc?.variants?.[primaryVariant.questionCode]?.exam ??
-					ansDoc?.common?.exam ??
-					null;
-				if (sections && Array.isArray(sections) && sections.length > 0) {
+				const sections = resolveConceptAnswerSections(found.dir, concept.id, primaryVariant.questionCode, lang, "exam");
+				if (sections && sections.length > 0) {
 					await db.insert(answers).values({
 						id: crypto.randomUUID(),
 						questionId: qId,

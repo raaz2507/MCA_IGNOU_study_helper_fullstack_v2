@@ -1,5 +1,6 @@
 import { useEffect, useState, type FormEvent } from "react";
-import { Badge, Button, Card, Toast } from "@gyanpath/shared/ui";
+import { Badge, Button, Card } from "@gyanpath/shared/ui";
+import { toast } from "sonner";
 import { api } from "../../core/api.js";
 
 interface AdminBanner {
@@ -51,7 +52,6 @@ function toDateTimeLocal(raw?: string | null, defaultTime = "00:00"): string {
 export function EditorBannersPage() {
 	const [banners, setBanners] = useState<AdminBanner[]>([]);
 	const [form, setForm] = useState(EMPTY_FORM);
-	const [toast, setToast] = useState<string | null>(null);
 	const [saving, setSaving] = useState(false);
 
 	async function loadBanners(selectFirstIfEmpty = false) {
@@ -103,11 +103,11 @@ export function EditorBannersPage() {
 				priority: Number(form.priority) || 0,
 				active: form.active
 			});
-			setToast(form.id ? "Banner updated!" : "Banner created!");
+			toast.success(form.id ? "Banner updated!" : "Banner created!");
 			setForm((prev) => ({ ...prev, id: saved.id }));
 			await loadBanners();
 		} catch (err) {
-			setToast(err instanceof Error ? err.message : "Failed to save banner");
+			toast.error(err instanceof Error ? err.message : "Failed to save banner");
 		} finally {
 			setSaving(false);
 		}
@@ -118,7 +118,7 @@ export function EditorBannersPage() {
 			...item,
 			active: !item.active
 		});
-		setToast(item.active ? "Banner paused" : "Banner activated");
+		toast.success(item.active ? "Banner paused" : "Banner activated");
 		await loadBanners();
 	}
 
@@ -126,7 +126,7 @@ export function EditorBannersPage() {
 		if (!window.confirm("Delete this announcement banner?")) return;
 		await api.delete(`/api/admin/academic/banners/${encodeURIComponent(id)}`);
 		if (form.id === id) setForm(EMPTY_FORM);
-		setToast("Banner deleted");
+		toast.success("Banner deleted");
 		await loadBanners();
 	}
 
@@ -135,7 +135,7 @@ export function EditorBannersPage() {
 			<Card title={`Announcements & Banners (${banners.length})`}>
 				<div className="gp-stack">
 					<div className="gp-between">
-						<span className="gp-muted" style={{ fontSize: "0.86rem" }}>
+						<span className="gp-muted gp-text-sm">
 							Shown in the Home page carousel when Active and within dates.
 						</span>
 						<Button type="button" onClick={() => setForm(EMPTY_FORM)}>
@@ -158,16 +158,16 @@ export function EditorBannersPage() {
 									}
 								}}
 							>
-								<div style={{ minWidth: 0 }}>
-									<div className="gp-row" style={{ marginBottom: "0.25rem" }}>
+								<div className="gp-min-w-0">
+									<div className="gp-row gp-meta-row">
 										<Badge tone="primary">{b.category}</Badge>
 										<Badge tone={b.active ? "success" : "neutral"}>{b.active ? "Active" : "Paused"}</Badge>
 										{form.id === b.id && <Badge tone="warning">Editing</Badge>}
-										<span className="gp-muted" style={{ fontSize: "0.78rem" }}>Priority: {b.priority}</span>
+										<span className="gp-muted gp-text-xs">Priority: {b.priority}</span>
 									</div>
-									<strong style={{ display: "block" }}>{b.title}</strong>
+									<strong className="gp-block-title">{b.title}</strong>
 									{(b.startDate || b.endDate) && (
-										<span className="gp-muted" style={{ fontSize: "0.78rem" }}>
+										<span className="gp-muted gp-text-xs">
 											{b.startDate || "Now"} → {b.endDate || "No expiry"}
 										</span>
 									)}
@@ -333,7 +333,7 @@ export function EditorBannersPage() {
 					</div>
 
 					<div className="gp-form-section gp-form-section--green">
-						<label className="gp-row" style={{ cursor: "pointer" }}>
+						<label className="gp-row gp-check-label">
 							<input
 								type="checkbox"
 								checked={Boolean(form.active)}
@@ -356,7 +356,6 @@ export function EditorBannersPage() {
 				</form>
 			</Card>
 
-			<Toast message={toast} onDismiss={() => setToast(null)} />
 		</div>
 	);
 }

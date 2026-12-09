@@ -174,12 +174,11 @@ export function BannerCarousel() {
 	return (
 		<>
 			<section
-				className="gp-banner"
+				className="gp-banner gp-clickable"
 				aria-label="Announcements"
 				onMouseEnter={() => setPaused(true)}
 				onMouseLeave={() => setPaused(false)}
 				onClick={() => openDetails(current)}
-				style={{ cursor: "pointer" }}
 			>
 				{banners.length > 1 && (
 					<button

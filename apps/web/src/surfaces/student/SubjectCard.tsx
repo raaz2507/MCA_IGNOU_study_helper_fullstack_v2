@@ -169,11 +169,10 @@ export function SubjectCard({ subject, index }: SubjectCardProps) {
 						) : (
 							<button
 								type="button"
-								className="gp-btn gp-btn--qbank"
+								className="gp-btn gp-btn--qbank gp-btn--disabled"
 								disabled
 								aria-disabled="true"
 								title="Question Bank not available yet"
-								style={{ opacity: 0.45, cursor: "not-allowed", filter: "grayscale(0.6)" }}
 							>
 								🧠 {t("card.qbank")}
 							</button>
@@ -184,7 +183,7 @@ export function SubjectCard({ subject, index }: SubjectCardProps) {
 				<div className="gp-subject-card__box gp-subject-card__box--row gp-subject-card__box--lecture">
 					<div>
 						<strong>{t("card.videoLectures")}</strong>
-						<p className="gp-muted" style={{ fontSize: "0.82rem", margin: 0 }}>
+						<p className="gp-muted gp-m-0 gp-video-link-sm">
 							{t("card.videosCount", { count: subject.lectureCount ?? 0 })}
 						</p>
 					</div>
@@ -199,7 +198,7 @@ export function SubjectCard({ subject, index }: SubjectCardProps) {
 				<div className="gp-subject-card__box gp-subject-card__box--row gp-subject-card__box--material">
 					<div>
 						<strong>📚 {t("card.studyMaterial")}</strong>
-						<p className="gp-muted" style={{ fontSize: "0.82rem", margin: 0 }}>
+						<p className="gp-muted gp-m-0 gp-video-link-sm">
 							{t("card.blocksUnits", { blocks: subject.blockCount ?? 0, units: subject.materialCount ?? 0 })}
 						</p>
 					</div>

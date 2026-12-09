@@ -14,7 +14,7 @@ export function Modal({ open, title, onClose, children }: ModalProps) {
 		<div className="gp-modal-backdrop" role="dialog" aria-modal="true" aria-label={title}>
 			<div className="gp-modal">
 				<div className="gp-modal__header">
-					<h3 style={{ margin: 0 }}>{title}</h3>
+					<h3 className="gp-m-0">{title}</h3>
 					<Button type="button" onClick={onClose} aria-label="Close modal">
 						✕
 					</Button>

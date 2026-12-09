@@ -1,0 +1,62 @@
+{
+  "base_url": "https://egyankosh.ac.in",
+  "verify_ssl": false,
+  "request_delay_seconds": 0.25,
+  "max_retries": 3,
+  "download_workers": 3,
+  "paths": {
+    "downloads_dir": "downloads",
+    "clean_downloads_dir": "down_clean",
+    "data_dir": "data",
+    "semester_prefix": "Sem_"
+  },
+  "question_papers": {
+    "ldd_base_url": "https://www.ignou.ac.in/viewFile/ldd",
+    "pre_question_index": "https://webservices.ignou.ac.in/Pre-Question/",
+    "start_year": 2021,
+    "session_overrides": {
+      "2024_Dec": "downloads"
+    },
+    "code_aliases": {
+      "BCS_111": ["BCS_011"],
+      "BCS_131": ["BCS_031"]
+    }
+  },
+  "programs": {
+    "mca_new": {
+      "program_folder": "MCA_new",
+      "display_name": "Master of Computer Applications (MCA)-New",
+      "root_handle": "123456789/72354",
+      "catalog_file": "mca_new_catalog.json",
+      "expected_courses": [
+        "MCS_211", "MCS_212", "MCS_213", "MCS_214", "MCS_215", "MCSL_216", "MCSL_217",
+        "MCS_218", "MCS_219", "MCS_220", "MCS_221", "MCSL_222", "MCSL_223",
+        "MCS_224", "MCS_225", "MCS_226", "MCS_227", "MCSL_228", "MCSL_229",
+        "MCS_230", "MCS_231", "MCS_232"
+      ]
+    },
+    "bca_new": {
+      "program_folder": "BCA_new",
+      "display_name": "Bachelor of Computer Applications (BCA_New)",
+      "root_handle": "123456789/106391",
+      "catalog_file": "bca_new_catalog.json",
+      "expected_courses": [
+        "BCOS_184", "BCOS_185", "BCSL_013", "BCSL_135", "BCSL_146", "BCSL_147", "BCSL_159",
+        "BCSP_165", "BCS_012", "BCS_040", "BCS_041", "BCS_042", "BCS_051", "BCS_053",
+        "BCS_111", "BCS_131", "BECS_184", "BEGLA_136", "BEVAE_181", "FEG_02",
+        "MCSL_204", "MCSL_205", "MCSL_209", "MCS_201", "MCS_202", "MCS_203", "MCS_206",
+        "MCS_207", "MCS_208", "MSEI_023", "MSEI_027"
+      ]
+    },
+    "pgdca_new": {
+      "program_folder": "PGDCA_new",
+      "display_name": "Post Graduate Diploma in Computer Applications (PGDCA)-New",
+      "root_handle": "123456789/72365",
+      "catalog_file": "pgdca_new_catalog.json",
+      "expected_courses": [
+        "MCSL_204", "MCSL_205", "MCSL_209", "MCSL_210",
+        "MCS_201", "MCS_202", "MCS_203", "MCS_206", "MCS_207", "MCS_208"
+      ]
+    }
+  }
+}

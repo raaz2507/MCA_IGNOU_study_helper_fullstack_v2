@@ -20,5 +20,8 @@ export const env = {
 	githubBranch: process.env.GITHUB_CONTENT_BRANCH || "main",
 	githubToken: process.env.GITHUB_TOKEN || "",
 	pdfResourceBaseUrl: (process.env.PDF_RESOURCE_BASE_URL || "").replace(/\/+$/, ""),
-	contentManifestPath: process.env.CONTENT_MANIFEST_PATH || ""
+	contentManifestPath: process.env.CONTENT_MANIFEST_PATH || "",
+	geminiApiKey: process.env.GEMINI_API_KEY || "",
+	geminiModel: process.env.GEMINI_MODEL || "gemini-2.5-flash",
+	geminiRpmLimit: Number(process.env.GEMINI_RPM_LIMIT || 10)
 } as const;

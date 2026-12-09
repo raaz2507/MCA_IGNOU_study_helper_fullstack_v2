@@ -111,7 +111,7 @@ export function PdfViewerPage() {
 		return (
 			<Card title="PDF Reader">
 				<div className="gp-stack">
-					<p className="gp-muted" style={{ margin: 0 }}>No PDF source specified.</p>
+					<p className="gp-muted gp-m-0">No PDF source specified.</p>
 					<div>
 						<button type="button" className="gp-btn" onClick={handleBack}>← Back</button>
 					</div>

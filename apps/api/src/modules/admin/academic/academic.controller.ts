@@ -159,3 +159,205 @@ export const deleteQBankEntry = asyncHandler(async (req, res) => {
 	const questionCode = String(req.params.questionCode);
 	res.json(await qbankEditorService.deleteEntry(subjectCode, questionCode));
 });
+
+export const getQBankAiStatus = asyncHandler(async (_req, res) => {
+	const { geminiService } = await import("./gemini.service.js");
+	res.json(geminiService.getStatus());
+});
+
+export const testQBankAi = asyncHandler(async (_req, res) => {
+	const { geminiService } = await import("./gemini.service.js");
+	res.json(await geminiService.testConnection());
+});
+
+export const getQBankOverview = asyncHandler(async (_req, res) => {
+	const fs = await import("node:fs");
+	const path = await import("node:path");
+	const { resolveQBankRoot, loadQBankCached } = await import("../../catalog/qbank-content.repository.js");
+	const root = resolveQBankRoot();
+	if (!root) {
+		return res.json({ subjects: [] });
+	}
+
+	const countJson = (dir: string) => {
+		if (!fs.existsSync(dir)) return 0;
+		return fs.readdirSync(dir).filter((f) => f.endsWith(".json")).length;
+	};
+
+	const subjects: Array<{
+		programCode: string;
+		subjectCode: string;
+		hasConcepts: boolean;
+		papersCount: number;
+		conceptsCount: number;
+		questionsCount: number;
+		hiAnswersCount: number;
+		enAnswersCount: number;
+	}> = [];
+
+	for (const prog of fs.readdirSync(root, { withFileTypes: true })) {
+		if (!prog.isDirectory()) continue;
+		const progDir = path.join(root, prog.name);
+		for (const subj of fs.readdirSync(progDir, { withFileTypes: true })) {
+			if (!subj.isDirectory()) continue;
+			const subjDir = path.join(progDir, subj.name);
+			if (!fs.existsSync(path.join(subjDir, "metadata.json"))) {
+				continue;
+			}
+			const hasConcepts = fs.existsSync(path.join(subjDir, "concepts.json"));
+			const { metadata, concepts } = loadQBankCached(subjDir, "en");
+			subjects.push({
+				programCode: prog.name,
+				subjectCode: subj.name,
+				hasConcepts,
+				papersCount: metadata.papers.length,
+				conceptsCount: concepts ? Object.keys(concepts.concepts).length : 0,
+				questionsCount: Object.keys(metadata.questions).length,
+				hiAnswersCount: countJson(path.join(subjDir, "answers", "hi")),
+				enAnswersCount: countJson(path.join(subjDir, "answers", "en"))
+			});
+		}
+	}
+
+	subjects.sort((a, b) => a.subjectCode.localeCompare(b.subjectCode));
+	res.json({ subjects });
+});
+
+export const getStudioSubjectState = asyncHandler(async (req, res) => {
+	const subjectCode = String(req.params.subjectCode);
+	const [{ answerStudioService }, { conceptsManagerService }] = await Promise.all([
+		import("./answer-studio.service.js"),
+		import("./concepts-manager.service.js")
+	]);
+	const state = answerStudioService.getSubjectStudioState(subjectCode);
+	const derived = await conceptsManagerService.deriveStructureFromResources(subjectCode);
+	res.json({
+		...state,
+		blocks: { ...(state.blocks ?? {}), ...derived.blocks },
+		units: { ...(state.units ?? {}), ...derived.units }
+	});
+});
+
+export const getStudioConceptDetail = asyncHandler(async (req, res) => {
+	const { answerStudioService } = await import("./answer-studio.service.js");
+	res.json(answerStudioService.getConceptDetail(String(req.params.subjectCode), String(req.params.conceptId)));
+});
+
+export const generateStudioHinglish = asyncHandler(async (req, res) => {
+	const { answerStudioService } = await import("./answer-studio.service.js");
+	const targetKey = typeof req.body?.targetKey === "string" ? req.body.targetKey : "common";
+	res.json(await answerStudioService.generateConceptHinglish(String(req.params.subjectCode), String(req.params.conceptId), targetKey));
+});
+
+export const saveStudioDraft = asyncHandler(async (req, res) => {
+	const { answerStudioService } = await import("./answer-studio.service.js");
+	res.json(answerStudioService.saveConceptDraft(String(req.params.subjectCode), String(req.params.conceptId), req.body));
+});
+
+export const approveStudioConcept = asyncHandler(async (req, res) => {
+	const { answerStudioService } = await import("./answer-studio.service.js");
+	res.json(answerStudioService.approveConcept(String(req.params.subjectCode), String(req.params.conceptId)));
+});
+
+export const translateStudioEnglish = asyncHandler(async (req, res) => {
+	const { answerStudioService } = await import("./answer-studio.service.js");
+	res.json(await answerStudioService.translateConceptToEnglish(String(req.params.subjectCode), String(req.params.conceptId)));
+});
+
+export const saveStudioEnglish = asyncHandler(async (req, res) => {
+	const { answerStudioService } = await import("./answer-studio.service.js");
+	res.json(answerStudioService.saveEnglishTexts(String(req.params.subjectCode), String(req.params.conceptId), req.body?.texts ?? {}));
+});
+
+export const deleteStudioConceptAnswer = asyncHandler(async (req, res) => {
+	const { answerStudioService } = await import("./answer-studio.service.js");
+	res.json(answerStudioService.deleteConceptAnswer(String(req.params.subjectCode), String(req.params.conceptId)));
+});
+
+export const getStudioPreview = asyncHandler(async (req, res) => {
+	const { answerStudioService } = await import("./answer-studio.service.js");
+	const qCode = typeof req.query.q === "string" ? req.query.q : "";
+	const lang = req.query.lang === "hi" ? "hi" : "en";
+	res.json({
+		sections: answerStudioService.getPreviewSections(String(req.params.subjectCode), String(req.params.conceptId), qCode, lang)
+	});
+});
+
+export const startStudioBatch = asyncHandler(async (req, res) => {
+	const { answerStudioService } = await import("./answer-studio.service.js");
+	const kind = req.body?.kind === "translate" ? "translate" : "hinglish";
+	const subjectCode = String(req.params.subjectCode);
+	const job = kind === "translate" ? answerStudioService.startBatchTranslate(subjectCode) : answerStudioService.startBatchHinglish(subjectCode);
+	res.json(job);
+});
+
+export const getStudioBatchStatus = asyncHandler(async (req, res) => {
+	const { answerStudioService } = await import("./answer-studio.service.js");
+	res.json(answerStudioService.getBatchStatus(String(req.params.subjectCode)));
+});
+
+export const stopStudioBatch = asyncHandler(async (req, res) => {
+	const { answerStudioService } = await import("./answer-studio.service.js");
+	res.json(answerStudioService.stopBatch(String(req.params.subjectCode)));
+});
+
+export const getConceptsWorkspace = asyncHandler(async (req, res) => {
+	const { conceptsManagerService } = await import("./concepts-manager.service.js");
+	res.json(conceptsManagerService.getWorkspace(String(req.params.subjectCode)));
+});
+
+export const initSubjectConcepts = asyncHandler(async (req, res) => {
+	const { conceptsManagerService } = await import("./concepts-manager.service.js");
+	res.json(await conceptsManagerService.initConcepts(String(req.params.subjectCode)));
+});
+
+export const linkSubjectConceptQuestion = asyncHandler(async (req, res) => {
+	const { conceptsManagerService } = await import("./concepts-manager.service.js");
+	res.json(conceptsManagerService.linkQuestion(String(req.params.subjectCode), req.body));
+});
+
+export const unlinkSubjectConceptQuestion = asyncHandler(async (req, res) => {
+	const { conceptsManagerService } = await import("./concepts-manager.service.js");
+	res.json(
+		conceptsManagerService.unlinkQuestion(
+			String(req.params.subjectCode),
+			String(req.body?.conceptId ?? ""),
+			String(req.body?.questionCode ?? "")
+		)
+	);
+});
+
+export const applySubjectConceptBasket = asyncHandler(async (req, res) => {
+	const { conceptsManagerService } = await import("./concepts-manager.service.js");
+	res.json(await conceptsManagerService.applyBasket(String(req.params.subjectCode), req.body));
+});
+
+export const updateSubjectConceptStructure = asyncHandler(async (req, res) => {
+	const { conceptsManagerService } = await import("./concepts-manager.service.js");
+	res.json(conceptsManagerService.updateStructure(String(req.params.subjectCode), req.body));
+});
+
+export const aiSuggestSubjectConcepts = asyncHandler(async (req, res) => {
+	const { conceptsAiService } = await import("./concepts-ai.service.js");
+	res.json(await conceptsAiService.suggestGrouping(String(req.params.subjectCode), req.body ?? {}));
+});
+
+export const startAiSuggestConceptsJob = asyncHandler(async (req, res) => {
+	const { conceptsAiService } = await import("./concepts-ai.service.js");
+	res.json(conceptsAiService.startGroupingJob(String(req.params.subjectCode), req.body ?? {}));
+});
+
+export const getAiSuggestConceptsStatus = asyncHandler(async (req, res) => {
+	const { conceptsAiService } = await import("./concepts-ai.service.js");
+	res.json(conceptsAiService.getJobStatus(String(req.params.subjectCode)));
+});
+
+export const stopAiSuggestConceptsJob = asyncHandler(async (req, res) => {
+	const { conceptsAiService } = await import("./concepts-ai.service.js");
+	res.json(conceptsAiService.stopJob(String(req.params.subjectCode)));
+});
+
+export const clearAiSuggestConceptsCache = asyncHandler(async (req, res) => {
+	const { conceptsAiService } = await import("./concepts-ai.service.js");
+	res.json(conceptsAiService.clearCache(String(req.params.subjectCode)));
+});

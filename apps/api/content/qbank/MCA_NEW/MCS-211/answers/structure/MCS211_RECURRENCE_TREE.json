@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 2,
+  "conceptId": "MCS211_RECURRENCE_TREE",
+  "variants": {
+    "MCA_MCS211_2026_JUN_SET1_Q1B": {
+      "exam": [
+        { "id": "b1", "type": "heading", "textKey": "var.Q1B.b1" },
+        { "id": "b2", "type": "paragraph", "textKey": "var.Q1B.b2" },
+        { "id": "b3", "type": "paragraph", "textKey": "var.Q1B.b3" },
+        { "id": "b4", "type": "heading", "textKey": "var.Q1B.b4" },
+        { "id": "b5", "type": "paragraph", "textKey": "var.Q1B.b5" },
+        { "id": "b6", "type": "diagram", "diagramId": "ANS_DIAG_RECURRENCE_2026_Q1B_TREE" },
+        { "id": "b7", "type": "heading", "textKey": "var.Q1B.b7" },
+        { "id": "b8", "type": "paragraph", "textKey": "var.Q1B.b8" },
+        {
+          "id": "b9",
+          "type": "table",
+          "headersKeys": ["var.Q1B.th1", "var.Q1B.th2", "var.Q1B.th3", "var.Q1B.th4"],
+          "rows": [
+            [{ "raw": "0" }, { "raw": "n" }, { "raw": "1" }, { "raw": "2" }],
+            [{ "raw": "1" }, { "raw": "n / 2" }, { "raw": "1" }, { "raw": "2" }],
+            [{ "raw": "2" }, { "raw": "n / 4" }, { "raw": "1" }, { "raw": "2" }],
+            [{ "raw": "..." }, { "raw": "..." }, { "raw": "..." }, { "raw": "..." }],
+            [{ "raw": "k - 1" }, { "raw": "n / 2^(k-1)" }, { "raw": "1" }, { "raw": "2" }],
+            [{ "textKey": "var.Q1B.kleaf" }, { "raw": "n / 2^k = 1" }, { "raw": "1" }, { "raw": "T(1) = 1" }]
+          ]
+        },
+        { "id": "b10", "type": "heading", "textKey": "var.Q1B.b10" },
+        { "id": "b11", "type": "paragraph", "textKey": "var.Q1B.b11" },
+        { "id": "b12", "type": "paragraph", "textKey": "var.Q1B.b12" },
+        { "id": "b13", "type": "paragraph", "textKey": "var.Q1B.b13" },
+        { "id": "b14", "type": "heading", "textKey": "var.Q1B.b14" },
+        { "id": "b15", "type": "paragraph", "textKey": "var.Q1B.b15" },
+        { "id": "b16", "type": "highlight", "textKey": "var.Q1B.b16" }
+      ]
+    }
+  }
+}

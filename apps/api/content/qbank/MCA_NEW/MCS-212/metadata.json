@@ -951,6 +951,22 @@
         {
           "qNum": "5bi",
           "questionCode": "MCA_MCS212_2026_JUN_SET1_Q5BI"
+        },
+        {
+          "qNum": "5bii",
+          "questionCode": "MCA_MCS212_2026_JUN_SET1_Q5BII"
+        },
+        {
+          "qNum": "5biii",
+          "questionCode": "MCA_MCS212_2026_JUN_SET1_Q5BIII"
+        },
+        {
+          "qNum": "5biv",
+          "questionCode": "MCA_MCS212_2026_JUN_SET1_Q5BIV"
+        },
+        {
+          "qNum": "5bv",
+          "questionCode": "MCA_MCS212_2026_JUN_SET1_Q5BV"
         }
       ],
       "note": "Question No. 1 is compulsory and carries 40 marks. Attempt any three questions from the rest four questions (Question No. 2 to 5)"
@@ -1922,8 +1938,24 @@
       ]
     },
     "MCA_MCS212_2026_JUN_SET1_Q5BI": {
-      "marks": 5,
-      "marksLabel": "5"
+      "marks": 3,
+      "marksLabel": "3"
+    },
+    "MCA_MCS212_2026_JUN_SET1_Q5BII": {
+      "marks": 3,
+      "marksLabel": "3"
+    },
+    "MCA_MCS212_2026_JUN_SET1_Q5BIII": {
+      "marks": 3,
+      "marksLabel": "3"
+    },
+    "MCA_MCS212_2026_JUN_SET1_Q5BIV": {
+      "marks": 3,
+      "marksLabel": "3"
+    },
+    "MCA_MCS212_2026_JUN_SET1_Q5BV": {
+      "marks": 3,
+      "marksLabel": "3"
     }
   }
 }

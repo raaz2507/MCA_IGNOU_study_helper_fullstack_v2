@@ -1,0 +1,944 @@
+{
+  "program": "MCA_new",
+  "type": "question_papers",
+  "generated_at": "2026-12-03T20:22:52.579278+00:00",
+  "total_pdfs": 162,
+  "subjects": {
+    "MCSL_216": {
+      "folder": "MCA_new/Sem_1/MCSL_216/exam_papers",
+      "papers": {
+        "2023": {
+          "June": {
+            "Set-1": {
+              "filename": "MCSL-216_2023_June_Set-1.pdf",
+              "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/PRACTICAL-LAB/pdf-1/MCSL-216%20(Set-1).pdf"
+            },
+            "Set-2": {
+              "filename": "MCSL-216_2023_June_Set-2.pdf",
+              "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/PRACTICAL-LAB/pdf-1/MCSL-216%20(Set-2).pdf"
+            },
+            "Set-3": {
+              "filename": "MCSL-216_2023_June_Set-3.pdf",
+              "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/PRACTICAL-LAB/pdf-1/MCSL-216%20(Set-3).pdf"
+            },
+            "Set-4": {
+              "filename": "MCSL-216_2023_June_Set-4.pdf",
+              "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/PRACTICAL-LAB/pdf-1/MCSL-216%20(Set-4).pdf"
+            }
+          }
+        }
+      }
+    },
+    "MCSL_217": {
+      "folder": "MCA_new/Sem_1/MCSL_217/exam_papers",
+      "papers": {
+        "2023": {
+          "June": {
+            "Set-1": {
+              "filename": "MCSL-217_2023_June_Set-1.pdf",
+              "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/PRACTICAL-LAB/pdf-1/MCSL-217%20(Set-1).pdf"
+            },
+            "Set-2": {
+              "filename": "MCSL-217_2023_June_Set-2.pdf",
+              "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/PRACTICAL-LAB/pdf-1/MCSL-217%20(Set-2).pdf"
+            },
+            "Set-3": {
+              "filename": "MCSL-217_2023_June_Set-3.pdf",
+              "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/PRACTICAL-LAB/pdf-1/MCSL-217%20(Set-3).pdf"
+            },
+            "Set-4": {
+              "filename": "MCSL-217_2023_June_Set-4.pdf",
+              "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/PRACTICAL-LAB/pdf-1/MCSL-217%20(Set-4).pdf"
+            }
+          }
+        }
+      }
+    },
+    "MCSL_222": {
+      "folder": "MCA_new/Sem_2/MCSL_222/exam_papers",
+      "papers": {
+        "2023": {
+          "June": {
+            "Set-1": {
+              "filename": "MCSL-222_2023_June_Set-1.pdf",
+              "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/PRACTICAL-LAB/pdf-1/MCSL-222%20(Set-1).pdf"
+            },
+            "Set-2": {
+              "filename": "MCSL-222_2023_June_Set-2.pdf",
+              "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/PRACTICAL-LAB/pdf-1/MCSL-222%20(Set-2).pdf"
+            },
+            "Set-3": {
+              "filename": "MCSL-222_2023_June_Set-3.pdf",
+              "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/PRACTICAL-LAB/pdf-1/MCSL-222%20(Set-3).pdf"
+            },
+            "Set-4": {
+              "filename": "MCSL-222_2023_June_Set-4.pdf",
+              "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/PRACTICAL-LAB/pdf-1/MCSL-222%20(Set-4).pdf"
+            }
+          }
+        }
+      }
+    },
+    "MCSL_228": {
+      "folder": "MCA_new/Sem_3/MCSL_228/exam_papers",
+      "papers": {
+        "2023": {
+          "June": {
+            "Set-1": {
+              "filename": "MCSL-228_2023_June_Set-1.pdf",
+              "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/PRACTICAL-LAB/pdf-1/MCSL-228%20(Set-1).pdf"
+            },
+            "Set-2": {
+              "filename": "MCSL-228_2023_June_Set-2.pdf",
+              "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/PRACTICAL-LAB/pdf-1/MCSL-228%20(Set-2).pdf"
+            },
+            "Set-3": {
+              "filename": "MCSL-228_2023_June_Set-3.pdf",
+              "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/PRACTICAL-LAB/pdf-1/MCSL-228%20(Set-3).pdf"
+            },
+            "Set-4": {
+              "filename": "MCSL-228_2023_June_Set-4.pdf",
+              "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/PRACTICAL-LAB/pdf-1/MCSL-228%20(Set-4).pdf"
+            }
+          }
+        }
+      }
+    },
+    "MCSL_229": {
+      "folder": "MCA_new/Sem_3/MCSL_229/exam_papers",
+      "papers": {
+        "2023": {
+          "June": {
+            "Set-1": {
+              "filename": "MCSL-229_2023_June_Set-1.pdf",
+              "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/PRACTICAL-LAB/pdf-1/MCSL-229%20(Set-1).pdf"
+            },
+            "Set-2": {
+              "filename": "MCSL-229_2023_June_Set-2.pdf",
+              "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/PRACTICAL-LAB/pdf-1/MCSL-229%20(Set-2).pdf"
+            },
+            "Set-3": {
+              "filename": "MCSL-229_2023_June_Set-3.pdf",
+              "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/PRACTICAL-LAB/pdf-1/MCSL-229%20(Set-3).pdf"
+            },
+            "Set-4": {
+              "filename": "MCSL-229_2023_June_Set-4.pdf",
+              "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/PRACTICAL-LAB/pdf-1/MCSL-229%20(Set-4).pdf"
+            }
+          }
+        }
+      }
+    },
+    "MCS_211": {
+      "folder": "MCA_new/Sem_1/MCS_211/exam_papers",
+      "papers": {
+        "2021": {
+          "Dec": {
+            "filename": "MCS-211_2021_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202021/SOCIS/MCA_NEW/MCS-211.pdf"
+          }
+        },
+        "2022": {
+          "Dec": {
+            "filename": "MCS-211_2022_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202022/SOCIS/MCA_NEW/MCS-211.pdf"
+          },
+          "June": {
+            "filename": "MCS-211_2022_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202022/SOCIS/MCA_NEW/MCS211.pdf"
+          }
+        },
+        "2023": {
+          "Dec": {
+            "filename": "MCS-211_2023_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202023/SOCIS/MCA_NEW/MCS-211.pdf"
+          },
+          "June": {
+            "filename": "MCS-211_2023_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/E%20VIDYA%20BHARTI/pdf-1/MCS-211.pdf"
+          }
+        },
+        "2024": {
+          "Dec": {
+            "filename": "MCS-211_2024_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/downloads/MCS-211.pdf"
+          },
+          "June": {
+            "filename": "MCS-211_2024_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202024/SOCIS/MCA_NEW/MCS-211.pdf"
+          }
+        },
+        "2025": {
+          "Dec": {
+            "filename": "MCS-211_2025_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpdec2025/MCS-211.pdf"
+          },
+          "June": {
+            "filename": "MCS-211_2025_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2025/MCS-211.pdf"
+          }
+        },
+        "2026": {
+          "June": {
+            "filename": "MCS-211_2026_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2026/MCS-211.pdf"
+          }
+        }
+      }
+    },
+    "MCS_212": {
+      "folder": "MCA_new/Sem_1/MCS_212/exam_papers",
+      "papers": {
+        "2021": {
+          "Dec": {
+            "filename": "MCS-212_2021_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202021/SOCIS/MCA_NEW/MCS-212.pdf"
+          }
+        },
+        "2022": {
+          "Dec": {
+            "filename": "MCS-212_2022_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202022/SOCIS/MCA_NEW/MCS-212.pdf"
+          },
+          "June": {
+            "filename": "MCS-212_2022_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202022/SOCIS/MCA_NEW/MCS-212.pdf"
+          }
+        },
+        "2023": {
+          "Dec": {
+            "filename": "MCS-212_2023_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202023/SOCIS/MCA_NEW/MCS-212.pdf"
+          },
+          "June": {
+            "filename": "MCS-212_2023_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/E%20VIDYA%20BHARTI/pdf-1/MCS-212.pdf"
+          }
+        },
+        "2024": {
+          "Dec": {
+            "filename": "MCS-212_2024_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/downloads/MCS-212.pdf"
+          },
+          "June": {
+            "filename": "MCS-212_2024_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202024/SOCIS/MCA_NEW/MCS-212.pdf"
+          }
+        },
+        "2025": {
+          "Dec": {
+            "filename": "MCS-212_2025_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpdec2025/MCS-212.pdf"
+          },
+          "June": {
+            "filename": "MCS-212_2025_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2025/MCS-212.pdf"
+          }
+        },
+        "2026": {
+          "June": {
+            "filename": "MCS-212_2026_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2026/MCS-212.pdf"
+          }
+        }
+      }
+    },
+    "MCS_213": {
+      "folder": "MCA_new/Sem_1/MCS_213/exam_papers",
+      "papers": {
+        "2021": {
+          "Dec": {
+            "filename": "MCS-213_2021_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202021/SOCIS/MCA_NEW/MCS-213.pdf"
+          }
+        },
+        "2022": {
+          "Dec": {
+            "filename": "MCS-213_2022_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202022/SOCIS/MCA_NEW/MCS-213.pdf"
+          },
+          "June": {
+            "filename": "MCS-213_2022_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202022/SOCIS/MCA_NEW/MCS-213.pdf"
+          }
+        },
+        "2023": {
+          "Dec": {
+            "filename": "MCS-213_2023_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202023/SOCIS/MCA_NEW/MCS-213.pdf"
+          },
+          "June": {
+            "filename": "MCS-213_2023_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/E%20VIDYA%20BHARTI/pdf-1/MCS-213.pdf"
+          }
+        },
+        "2024": {
+          "Dec": {
+            "filename": "MCS-213_2024_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/downloads/MCS-213.pdf"
+          },
+          "June": {
+            "filename": "MCS-213_2024_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202024/SOCIS/MCA_NEW/MCS-213.pdf"
+          }
+        },
+        "2025": {
+          "Dec": {
+            "filename": "MCS-213_2025_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpdec2025/MCS-213.pdf"
+          },
+          "June": {
+            "filename": "MCS-213_2025_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2025/MCS-213.pdf"
+          }
+        },
+        "2026": {
+          "June": {
+            "filename": "MCS-213_2026_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2026/MCS-213.pdf"
+          }
+        }
+      }
+    },
+    "MCS_214": {
+      "folder": "MCA_new/Sem_1/MCS_214/exam_papers",
+      "papers": {
+        "2021": {
+          "Dec": {
+            "filename": "MCS-214_2021_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202021/SOCIS/MCA_NEW/MCS-214.pdf"
+          }
+        },
+        "2022": {
+          "Dec": {
+            "filename": "MCS-214_2022_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202022/SOCIS/MCA_NEW/MCS-214.pdf"
+          },
+          "June": {
+            "filename": "MCS-214_2022_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202022/SOCIS/MCA_NEW/MCS-214.pdf"
+          }
+        },
+        "2023": {
+          "Dec": {
+            "filename": "MCS-214_2023_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202023/SOCIS/MCA_NEW/MCS-214.pdf"
+          },
+          "June": {
+            "filename": "MCS-214_2023_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/E%20VIDYA%20BHARTI/pdf-1/MCS-214.pdf"
+          }
+        },
+        "2024": {
+          "Dec": {
+            "filename": "MCS-214_2024_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/downloads/MCS-214.pdf"
+          },
+          "June": {
+            "filename": "MCS-214_2024_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202024/SOCIS/MCA_NEW/MCS-214.pdf"
+          }
+        },
+        "2025": {
+          "Dec": {
+            "filename": "MCS-214_2025_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpdec2025/MCS-214.pdf"
+          },
+          "June": {
+            "filename": "MCS-214_2025_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2025/MCS-214.pdf"
+          }
+        },
+        "2026": {
+          "June": {
+            "filename": "MCS-214_2026_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2026/MCS-214.pdf"
+          }
+        }
+      }
+    },
+    "MCS_215": {
+      "folder": "MCA_new/Sem_1/MCS_215/exam_papers",
+      "papers": {
+        "2021": {
+          "Dec": {
+            "filename": "MCS-215_2021_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202021/SOCIS/MCA_NEW/MCS-215.pdf"
+          }
+        },
+        "2022": {
+          "Dec": {
+            "filename": "MCS-215_2022_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202022/SOCIS/MCA_NEW/MCS-215.pdf"
+          },
+          "June": {
+            "filename": "MCS-215_2022_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202022/SOCIS/MCA_NEW/MCS-215.pdf"
+          }
+        },
+        "2023": {
+          "Dec": {
+            "filename": "MCS-215_2023_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202023/SOCIS/MCA_NEW/MCS-215.pdf"
+          },
+          "June": {
+            "filename": "MCS-215_2023_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/E%20VIDYA%20BHARTI/pdf-1/MCS-215.pdf"
+          }
+        },
+        "2024": {
+          "Dec": {
+            "filename": "MCS-215_2024_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/downloads/MCS-215.pdf"
+          },
+          "June": {
+            "filename": "MCS-215_2024_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202024/SOCIS/MCA_NEW/MCS-215.pdf"
+          }
+        },
+        "2025": {
+          "Dec": {
+            "filename": "MCS-215_2025_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpdec2025/MCS-215.pdf"
+          },
+          "June": {
+            "filename": "MCS-215_2025_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2025/MCS-215.pdf"
+          }
+        },
+        "2026": {
+          "June": {
+            "filename": "MCS-215_2026_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2026/MCS-215.pdf"
+          }
+        }
+      }
+    },
+    "MCS_218": {
+      "folder": "MCA_new/Sem_2/MCS_218/exam_papers",
+      "papers": {
+        "2021": {
+          "Dec": {
+            "filename": "MCS-218_2021_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202021/SOCIS/MCA_NEW/MCS-218.pdf"
+          }
+        },
+        "2022": {
+          "Dec": {
+            "filename": "MCS-218_2022_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202022/SOCIS/MCA_NEW/MCS-218.pdf"
+          },
+          "June": {
+            "filename": "MCS-218_2022_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202022/SOCIS/MCA_NEW/MCS-218.pdf"
+          }
+        },
+        "2023": {
+          "Dec": {
+            "filename": "MCS-218_2023_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202023/SOCIS/MCA_NEW/MCS-218.pdf"
+          },
+          "June": {
+            "filename": "MCS-218_2023_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/E%20VIDYA%20BHARTI/pdf-1/MCS-218.pdf"
+          }
+        },
+        "2024": {
+          "Dec": {
+            "filename": "MCS-218_2024_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/downloads/MCS-218.pdf"
+          },
+          "June": {
+            "filename": "MCS-218_2024_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202024/SOCIS/MCA_NEW/MCS-218.pdf"
+          }
+        },
+        "2025": {
+          "Dec": {
+            "filename": "MCS-218_2025_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpdec2025/MCS-218.pdf"
+          },
+          "June": {
+            "filename": "MCS-218_2025_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2025/MCS-218.pdf"
+          }
+        },
+        "2026": {
+          "June": {
+            "filename": "MCS-218_2026_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2026/MCS-218.pdf"
+          }
+        }
+      }
+    },
+    "MCS_219": {
+      "folder": "MCA_new/Sem_2/MCS_219/exam_papers",
+      "papers": {
+        "2021": {
+          "Dec": {
+            "filename": "MCS-219_2021_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202021/SOCIS/MCA_NEW/MCS-219.pdf"
+          }
+        },
+        "2022": {
+          "Dec": {
+            "filename": "MCS-219_2022_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202022/SOCIS/MCA_NEW/MCS-219.pdf"
+          },
+          "June": {
+            "filename": "MCS-219_2022_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202022/SOCIS/MCA_NEW/MCS-219.pdf"
+          }
+        },
+        "2023": {
+          "Dec": {
+            "filename": "MCS-219_2023_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202023/SOCIS/MCA_NEW/MCS-219.pdf"
+          },
+          "June": {
+            "filename": "MCS-219_2023_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/E%20VIDYA%20BHARTI/pdf-1/MCS-219.pdf"
+          }
+        },
+        "2024": {
+          "Dec": {
+            "filename": "MCS-219_2024_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/downloads/MCS-219.pdf"
+          },
+          "June": {
+            "filename": "MCS-219_2024_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202024/SOCIS/MCA_NEW/MCS-219.pdf"
+          }
+        },
+        "2025": {
+          "Dec": {
+            "filename": "MCS-219_2025_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpdec2025/MCS-219.pdf"
+          },
+          "June": {
+            "filename": "MCS-219_2025_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2025/MCS-219.pdf"
+          }
+        },
+        "2026": {
+          "June": {
+            "filename": "MCS-219_2026_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2026/MCS-219.pdf"
+          }
+        }
+      }
+    },
+    "MCS_220": {
+      "folder": "MCA_new/Sem_2/MCS_220/exam_papers",
+      "papers": {
+        "2021": {
+          "Dec": {
+            "filename": "MCS-220_2021_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202021/SOCIS/MCA_NEW/MCS-220.pdf"
+          }
+        },
+        "2022": {
+          "Dec": {
+            "filename": "MCS-220_2022_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202022/SOCIS/MCA_NEW/MCS-220.pdf"
+          },
+          "June": {
+            "filename": "MCS-220_2022_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202022/SOCIS/MCA_NEW/MCS-220.pdf"
+          }
+        },
+        "2023": {
+          "Dec": {
+            "filename": "MCS-220_2023_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202023/SOCIS/MCA_NEW/MCS-220.pdf"
+          },
+          "June": {
+            "filename": "MCS-220_2023_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/E%20VIDYA%20BHARTI/pdf-1/MCS-220.pdf"
+          }
+        },
+        "2024": {
+          "Dec": {
+            "filename": "MCS-220_2024_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/downloads/MCS-220.pdf"
+          },
+          "June": {
+            "filename": "MCS-220_2024_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202024/SOCIS/MCA_NEW/MCS-220.pdf"
+          }
+        },
+        "2025": {
+          "Dec": {
+            "filename": "MCS-220_2025_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpdec2025/MCS-220.pdf"
+          },
+          "June": {
+            "filename": "MCS-220_2025_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2025/MCS-220.pdf"
+          }
+        },
+        "2026": {
+          "June": {
+            "filename": "MCS-220_2026_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2026/MCS-220.pdf"
+          }
+        }
+      }
+    },
+    "MCS_221": {
+      "folder": "MCA_new/Sem_2/MCS_221/exam_papers",
+      "papers": {
+        "2021": {
+          "Dec": {
+            "filename": "MCS-221_2021_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202021/SOCIS/MCA_NEW/MCS-221.pdf"
+          }
+        },
+        "2022": {
+          "Dec": {
+            "filename": "MCS-221_2022_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202022/SOCIS/MCA_NEW/MCS-221.pdf"
+          },
+          "June": {
+            "filename": "MCS-221_2022_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202022/SOCIS/MCA_NEW/MCS-221.pdf"
+          }
+        },
+        "2023": {
+          "Dec": {
+            "filename": "MCS-221_2023_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202023/SOCIS/MCA_NEW/MCS-221.pdf"
+          },
+          "June": {
+            "filename": "MCS-221_2023_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/E%20VIDYA%20BHARTI/pdf-1/MCS-221.pdf"
+          }
+        },
+        "2024": {
+          "Dec": {
+            "filename": "MCS-221_2024_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/downloads/MCS-221.pdf"
+          },
+          "June": {
+            "filename": "MCS-221_2024_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202024/SOCIS/MCA_NEW/MCS-221.pdf"
+          }
+        },
+        "2025": {
+          "Dec": {
+            "filename": "MCS-221_2025_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpdec2025/MCS-221.pdf"
+          },
+          "June": {
+            "filename": "MCS-221_2025_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2025/MCS-221.pdf"
+          }
+        },
+        "2026": {
+          "June": {
+            "filename": "MCS-221_2026_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2026/MCS-221.pdf"
+          }
+        }
+      }
+    },
+    "MCS_224": {
+      "folder": "MCA_new/Sem_3/MCS_224/exam_papers",
+      "papers": {
+        "2022": {
+          "Dec": {
+            "filename": "MCS-224_2022_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202022/SOCIS/MCA_NEW/MCS-224.pdf"
+          },
+          "June": {
+            "filename": "MCS-224_2022_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202022/SOCIS/MCA_NEW/MCS-224.pdf"
+          }
+        },
+        "2023": {
+          "Dec": {
+            "filename": "MCS-224_2023_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202023/SOCIS/MCA_NEW/MCS-224.pdf"
+          },
+          "June": {
+            "filename": "MCS-224_2023_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/E%20VIDYA%20BHARTI/pdf-1/MCS-224.pdf"
+          }
+        },
+        "2024": {
+          "Dec": {
+            "filename": "MCS-224_2024_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/downloads/MCS-224.pdf"
+          },
+          "June": {
+            "filename": "MCS-224_2024_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202024/SOCIS/MCA_NEW/MCS-224.pdf"
+          }
+        },
+        "2025": {
+          "Dec": {
+            "filename": "MCS-224_2025_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpdec2025/MCS-224.pdf"
+          },
+          "June": {
+            "filename": "MCS-224_2025_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2025/MCS-224.pdf"
+          }
+        },
+        "2026": {
+          "June": {
+            "filename": "MCS-224_2026_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2026/MCS-224.pdf"
+          }
+        }
+      }
+    },
+    "MCS_225": {
+      "folder": "MCA_new/Sem_3/MCS_225/exam_papers",
+      "papers": {
+        "2022": {
+          "Dec": {
+            "filename": "MCS-225_2022_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202022/SOCIS/MCA_NEW/MCS-225.pdf"
+          },
+          "June": {
+            "filename": "MCS-225_2022_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202022/SOCIS/MCA_NEW/MCS-225.pdf"
+          }
+        },
+        "2023": {
+          "Dec": {
+            "filename": "MCS-225_2023_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202023/SOCIS/MCA_NEW/MCS-225.pdf"
+          },
+          "June": {
+            "filename": "MCS-225_2023_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/SOCIS/MCA_NEW/MCS-225.pdf"
+          }
+        },
+        "2024": {
+          "Dec": {
+            "filename": "MCS-225_2024_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/downloads/MCS-225.pdf"
+          },
+          "June": {
+            "filename": "MCS-225_2024_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202024/SOCIS/MCA_NEW/MCS-225.pdf"
+          }
+        },
+        "2025": {
+          "Dec": {
+            "filename": "MCS-225_2025_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpdec2025/MCS-225.pdf"
+          },
+          "June": {
+            "filename": "MCS-225_2025_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2025/MCS-225.pdf"
+          }
+        },
+        "2026": {
+          "June": {
+            "filename": "MCS-225_2026_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2026/MCS-225.pdf"
+          }
+        }
+      }
+    },
+    "MCS_226": {
+      "folder": "MCA_new/Sem_3/MCS_226/exam_papers",
+      "papers": {
+        "2022": {
+          "Dec": {
+            "filename": "MCS-226_2022_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202022/SOCIS/MCA_NEW/MCS-226.pdf"
+          },
+          "June": {
+            "filename": "MCS-226_2022_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202022/SOCIS/MCA_NEW/MCS226.pdf"
+          }
+        },
+        "2023": {
+          "Dec": {
+            "filename": "MCS-226_2023_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202023/SOCIS/MCA_NEW/MCS-226.pdf"
+          },
+          "June": {
+            "filename": "MCS-226_2023_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/SOCIS/MCA_NEW/MCS-226.pdf"
+          }
+        },
+        "2024": {
+          "Dec": {
+            "filename": "MCS-226_2024_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/downloads/MCS-226.pdf"
+          },
+          "June": {
+            "filename": "MCS-226_2024_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202024/SOCIS/MCA_NEW/MCS-226.pdf"
+          }
+        },
+        "2025": {
+          "Dec": {
+            "filename": "MCS-226_2025_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpdec2025/MCS-226.pdf"
+          },
+          "June": {
+            "filename": "MCS-226_2025_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2025/MCS-226.pdf"
+          }
+        },
+        "2026": {
+          "June": {
+            "filename": "MCS-226_2026_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2026/MCS-226.pdf"
+          }
+        }
+      }
+    },
+    "MCS_227": {
+      "folder": "MCA_new/Sem_3/MCS_227/exam_papers",
+      "papers": {
+        "2022": {
+          "Dec": {
+            "filename": "MCS-227_2022_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202022/SOCIS/MCA_NEW/MCS-227.pdf"
+          },
+          "June": {
+            "filename": "MCS-227_2022_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202022/SOCIS/MCA_NEW/MCS-227.pdf"
+          }
+        },
+        "2023": {
+          "Dec": {
+            "filename": "MCS-227_2023_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202023/SOCIS/MCA_NEW/MCS-227.pdf"
+          },
+          "June": {
+            "filename": "MCS-227_2023_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/SOCIS/MCA_NEW/MCS-227.pdf"
+          }
+        },
+        "2024": {
+          "Dec": {
+            "filename": "MCS-227_2024_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/downloads/MCS-227.pdf"
+          },
+          "June": {
+            "filename": "MCS-227_2024_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202024/SOCIS/MCA_NEW/MCS-227.pdf"
+          }
+        },
+        "2025": {
+          "Dec": {
+            "filename": "MCS-227_2025_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpdec2025/MCS-227.pdf"
+          },
+          "June": {
+            "filename": "MCS-227_2025_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2025/MCS-227.pdf"
+          }
+        },
+        "2026": {
+          "June": {
+            "filename": "MCS-227_2026_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2026/MCS-227.pdf"
+          }
+        }
+      }
+    },
+    "MCS_230": {
+      "folder": "MCA_new/Sem_4/MCS_230/exam_papers",
+      "papers": {
+        "2022": {
+          "Dec": {
+            "filename": "MCS-230_2022_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202022/SOCIS/MCA_NEW/MCS-230.pdf"
+          }
+        },
+        "2023": {
+          "Dec": {
+            "filename": "MCS-230_2023_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202023/SOCIS/MCA_NEW/MCS-230.pdf"
+          },
+          "June": {
+            "filename": "MCS-230_2023_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/SOCIS/MCA_NEW/MCS-230.pdf"
+          }
+        },
+        "2024": {
+          "Dec": {
+            "filename": "MCS-230_2024_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/downloads/MCS-230.pdf"
+          },
+          "June": {
+            "filename": "MCS-230_2024_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202024/SOCIS/MCA_NEW/MCS-230.pdf"
+          }
+        },
+        "2025": {
+          "Dec": {
+            "filename": "MCS-230_2025_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpdec2025/MCS-230.pdf"
+          },
+          "June": {
+            "filename": "MCS-230_2025_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2025/MCS-230.pdf"
+          }
+        },
+        "2026": {
+          "June": {
+            "filename": "MCS-230_2026_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2026/MCS-230.pdf"
+          }
+        }
+      }
+    },
+    "MCS_231": {
+      "folder": "MCA_new/Sem_4/MCS_231/exam_papers",
+      "papers": {
+        "2022": {
+          "Dec": {
+            "filename": "MCS-231_2022_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202022/SOCIS/MCA_NEW/MCS-231.pdf"
+          }
+        },
+        "2023": {
+          "Dec": {
+            "filename": "MCS-231_2023_Dec.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202023/SOCIS/MCA_NEW/MCS-231.pdf"
+          },
+          "June": {
+            "filename": "MCS-231_2023_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/SOCIS/MCA_NEW/MCS-231.pdf"
+          }
+        },
+        "2024": {
+          "Dec": {
+            "filename": "MCS-231_2024_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/downloads/MCS-231.pdf"
+          },
+          "June": {
+            "filename": "MCS-231_2024_June.pdf",
+            "url": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202024/SOCIS/MCA_NEW/MCS-231.pdf"
+          }
+        },
+        "2025": {
+          "Dec": {
+            "filename": "MCS-231_2025_Dec.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpdec2025/MCS-231.pdf"
+          },
+          "June": {
+            "filename": "MCS-231_2025_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2025/MCS-231.pdf"
+          }
+        },
+        "2026": {
+          "June": {
+            "filename": "MCS-231_2026_June.pdf",
+            "url": "https://www.ignou.ac.in/viewFile/ldd/qpjune2026/MCS-231.pdf"
+          }
+        }
+      }
+    }
+  }
+}

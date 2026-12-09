@@ -180,10 +180,9 @@ export function AdminOverviewPage() {
 			</div>
 
 			<Card title={`Visited Pages (${sortedPages.length} pages · ${traffic.totalVisits} total visits)`}>
-				<div style={{ display: "flex", flexWrap: "wrap", gap: "0.65rem", alignItems: "center", marginBottom: "0.85rem" }}>
+				<div className="gp-filter-bar">
 					<input
-						className="gp-input"
-						style={{ flex: "1 1 220px" }}
+						className="gp-input gp-flex-grow-sm"
 						placeholder="Filter by page path (e.g. /question-bank, /progress)..."
 						value={trafficSearch}
 						onChange={(e) => setTrafficSearch(e.target.value)}
@@ -223,10 +222,9 @@ export function AdminOverviewPage() {
 			</Card>
 
 			<Card title={`Audit Logs (${filteredLogs.length}${loading ? " · Loading..." : ""})`}>
-				<div style={{ display: "flex", flexWrap: "wrap", gap: "0.65rem", alignItems: "center", marginBottom: "0.85rem" }}>
+				<div className="gp-filter-bar">
 					<input
-						className="gp-input"
-						style={{ flex: "1 1 220px" }}
+						className="gp-input gp-flex-grow-sm"
 						placeholder="Search action, entity, or ID..."
 						value={search}
 						onChange={(e) => setSearch(e.target.value)}
@@ -277,7 +275,7 @@ export function AdminOverviewPage() {
 							render: (r) => (
 								<span>
 									<strong>{r.actorName ?? r.actorUsername ?? "System"}</strong>
-									{r.actorUsername ? <span style={{ color: "var(--gp-text-muted)", fontSize: "12px" }}> (@{r.actorUsername})</span> : null}
+									{r.actorUsername ? <span className="gp-muted gp-text-xs"> (@{r.actorUsername})</span> : null}
 								</span>
 							)
 						},

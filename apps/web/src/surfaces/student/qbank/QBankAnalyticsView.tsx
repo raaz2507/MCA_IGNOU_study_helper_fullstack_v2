@@ -261,7 +261,7 @@ export function QBankAnalyticsView({
 										onClick={() => onJumpToConcept(c.id, firstV.questionCode)}
 										title="Click to inspect this topic in Paper View"
 									>
-										<td style={{ fontWeight: 700 }}>{c.title}</td>
+										<td className="gp-analytics-title-cell">{c.title}</td>
 										<td>
 											{c.blockId} · {c.unitName.replace(/^Unit-\d+:\s*/, "")}
 										</td>
@@ -270,7 +270,7 @@ export function QBankAnalyticsView({
 										</td>
 										<td>{c.dominantMatchType}</td>
 										<td>{totalM}</td>
-										<td style={{ fontSize: "12px", color: "var(--gp-muted)" }}>
+										<td className="gp-analytics-unit-cell">
 											{c.variants.map((v) => `${v.session} (${v.qNum})`).join(", ")}
 										</td>
 									</tr>

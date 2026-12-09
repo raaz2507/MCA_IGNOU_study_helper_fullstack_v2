@@ -1,71 +1,27 @@
 {
+  "schemaVersion": 2,
   "conceptId": "MCS211_RECURRENCE_TREE",
-  "variants": {
-    "MCA_MCS211_2026_JUN_SET1_Q1B": {
-      "exam": [
-        {
-          "heading": "1. Given Recurrence Relation & Base Case",
-          "paragraphs": [
-            "We are given the recurrence relation $T(n) = T(n/2) + 2$ for $n > 1$, with the base condition $T(1) = 1$.",
-            "In the Recurrence Tree Method, we expand the recurrence step by step into a tree where each node represents the non-recursive work done at that recursive call, and each branch represents the subproblem passed to the next level."
-          ]
-        },
-        {
-          "heading": "2. Constructing the Recurrence Tree",
-          "paragraphs": [
-            "At the root (Level 0), the problem size is $n$, the non-recursive cost is $2$, and it generates one subproblem of size $n/2$. At Level 1, the subproblem size is $n/2$ with cost $2$, generating a subproblem of size $n/4$. This continues until the subproblem size reaches $1$ at Level $k$, where the base cost is $T(1) = 1$."
-          ],
-          "diagram": {
-            "kind": "graph",
-            "directed": true,
-            "weighted": true,
-            "nodes": [
-              { "id": "L0", "label": "T(n):2", "x": 50, "y": 14 },
-              { "id": "L1", "label": "T(n/2):2", "x": 50, "y": 38 },
-              { "id": "L2", "label": "T(n/4):2", "x": 50, "y": 62 },
-              { "id": "Lk", "label": "T(1):1", "x": 50, "y": 88 }
-            ],
-            "edges": [
-              { "from": "L0", "to": "L1", "weight": "n/2" },
-              { "from": "L1", "to": "L2", "weight": "n/4" },
-              { "from": "L2", "to": "Lk", "weight": "... 1" }
-            ]
-          }
-        },
-        {
-          "heading": "3. Level-by-Level Cost Breakdown",
-          "paragraphs": [
-            "Since each node has only one child (a linear chain rather than a branching tree), the number of nodes at every level from $0$ to $k-1$ is $1$, and the cost at each of those levels is constant ($2$)."
-          ],
-          "diagram": {
-            "kind": "table",
-            "headers": ["Level (i)", "Subproblem Size", "No. of Nodes", "Cost at Level"],
-            "rows": [
-              ["0", "n", "1", "2"],
-              ["1", "n / 2", "1", "2"],
-              ["2", "n / 4", "1", "2"],
-              ["...", "...", "...", "..."],
-              ["k - 1", "n / 2^(k-1)", "1", "2"],
-              ["k (Leaf)", "n / 2^k = 1", "1", "T(1) = 1"]
-            ]
-          }
-        },
-        {
-          "heading": "4. Finding Tree Height & Total Time Complexity",
-          "paragraphs": [
-            "The recursion terminates at level $k$ when the subproblem size becomes $1$: $n / 2^k = 1 \\implies 2^k = n \\implies k = \\log_2 n$.",
-            "Therefore, there are $k = \\log_2 n$ non-leaf levels (from level $0$ to $k-1$), each contributing a cost of $2$, plus the single leaf level contributing $T(1) = 1$.",
-            "Summing the costs across all levels gives: $T(n) = (2 + 2 + \\dots + 2 \\text{ [}k\\text{ times]}) + T(1) = 2k + 1 = 2\\log_2 n + 1$."
-          ]
-        },
-        {
-          "heading": "5. Verification using Master Theorem",
-          "paragraphs": [
-            "Comparing $T(n) = 1 \\cdot T(n/2) + 2$ with $T(n) = aT(n/b) + f(n)$, we have $a = 1$, $b = 2$, and $f(n) = 2 = \\Theta(1)$. Since $n^{\\log_b a} = n^{\\log_2 1} = n^0 = 1$, we have $f(n) = \\Theta(n^{\\log_b a})$ (Case 2 of the Master Theorem), which yields $T(n) = \\Theta(\\log n)$."
-          ],
-          "highlight": "Final Answer: T(n) = 2 log2(n) + 1 = Theta(log n). Space Complexity (recursion stack): O(log n)."
-        }
-      ]
-    }
+  "lang": "en",
+  "style": "english",
+  "texts": {
+    "var.Q1B.b1": "1. Given Recurrence Relation & Base Case",
+    "var.Q1B.b2": "We are given the recurrence relation $T(n) = T(n/2) + 2$ for $n > 1$, with the base condition $T(1) = 1$.",
+    "var.Q1B.b3": "In the Recurrence Tree Method, we expand the recurrence step by step into a tree where each node represents the non-recursive work done at that recursive call, and each branch represents the subproblem passed to the next level.",
+    "var.Q1B.b4": "2. Constructing the Recurrence Tree",
+    "var.Q1B.b5": "At the root (Level 0), the problem size is $n$, the non-recursive cost is $2$, and it generates one subproblem of size $n/2$. At Level 1, the subproblem size is $n/2$ with cost $2$, generating a subproblem of size $n/4$. This continues until the subproblem size reaches $1$ at Level $k$, where the base cost is $T(1) = 1$.",
+    "var.Q1B.b7": "3. Level-by-Level Cost Breakdown",
+    "var.Q1B.b8": "Since each node has only one child (a linear chain rather than a branching tree), the number of nodes at every level from $0$ to $k-1$ is $1$, and the cost at each of those levels is constant ($2$).",
+    "var.Q1B.th1": "Level (i)",
+    "var.Q1B.th2": "Subproblem Size",
+    "var.Q1B.th3": "No. of Nodes",
+    "var.Q1B.th4": "Cost at Level",
+    "var.Q1B.kleaf": "k (Leaf)",
+    "var.Q1B.b10": "4. Finding Tree Height & Total Time Complexity",
+    "var.Q1B.b11": "The recursion terminates at level $k$ when the subproblem size becomes $1$: $n / 2^k = 1 \\implies 2^k = n \\implies k = \\log_2 n$.",
+    "var.Q1B.b12": "Therefore, there are $k = \\log_2 n$ non-leaf levels (from level $0$ to $k-1$), each contributing a cost of $2$, plus the single leaf level contributing $T(1) = 1$.",
+    "var.Q1B.b13": "Summing the costs across all levels gives: $T(n) = (2 + 2 + \\dots + 2 \\text{ [}k\\text{ times]}) + T(1) = 2k + 1 = 2\\log_2 n + 1$.",
+    "var.Q1B.b14": "5. Verification using Master Theorem",
+    "var.Q1B.b15": "Comparing $T(n) = 1 \\cdot T(n/2) + 2$ with $T(n) = aT(n/b) + f(n)$, we have $a = 1$, $b = 2$, and $f(n) = 2 = \\Theta(1)$. Since $n^{\\log_b a} = n^{\\log_2 1} = n^0 = 1$, we have $f(n) = \\Theta(n^{\\log_b a})$ (Case 2 of the Master Theorem), which yields $T(n) = \\Theta(\\log n)$.",
+    "var.Q1B.b16": "Final Answer: T(n) = 2 log2(n) + 1 = Theta(log n). Space Complexity (recursion stack): O(log n)."
   }
 }

@@ -4,8 +4,8 @@
 	flex-direction: column;
 	align-items: center;
 	gap: 22px;
-	padding: 20px 14px 28px;
-	background: #e2e8f0;
+	padding: 12px 6px 24px;
+	background: transparent;
 }
 
 .hw-sheet {
@@ -59,10 +59,12 @@
 /* 2. Fixed A4 Ruled Writing Area (32 lines x 30px = 960px) */
 .hw-writing-zone {
 	position: relative;
+	box-sizing: border-box;
 	flex: 1;
 	height: 960px;
 	padding: 0 66px 0 86px;
 	overflow: hidden;
+	line-height: var(--hw-pitch);
 }
 
 .hw-sheet.handwritten .hw-writing-zone {
@@ -70,7 +72,17 @@
 	font-size: 20px;
 	line-height: var(--hw-pitch);
 	letter-spacing: 0.15px;
-	background-position: 0 3px;
+}
+
+.hw-sheet.clean .hw-writing-zone {
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 15.5px;
+	line-height: var(--hw-pitch);
+}
+
+.hw-sheet.paper-ruled .hw-writing-zone,
+.hw-sheet.paper-cream .hw-writing-zone {
+	background-position: 0 0;
 	background-image:
 		linear-gradient(90deg, transparent 68px, var(--hw-red-margin) 68px, var(--hw-red-margin) 69.5px, transparent 69.5px, transparent 74px, var(--hw-red-margin) 74px, var(--hw-red-margin) 75.5px, transparent 75.5px),
 		linear-gradient(90deg, transparent calc(100% - 54px), var(--hw-right-guide) calc(100% - 54px), var(--hw-right-guide) calc(100% - 53px), transparent calc(100% - 53px)),
@@ -83,20 +95,45 @@
 		);
 }
 
+.hw-sheet.paper-cream {
+	--hw-paper-bg: #fdf6e3;
+	--hw-rule-color: rgba(146, 118, 78, 0.36);
+}
+
+.hw-sheet.paper-grid .hw-writing-zone {
+	background-position: 0 0;
+	background-image:
+		linear-gradient(90deg, transparent 68px, var(--hw-red-margin) 68px, var(--hw-red-margin) 69.5px, transparent 69.5px, transparent 74px, var(--hw-red-margin) 74px, var(--hw-red-margin) 75.5px, transparent 75.5px),
+		repeating-linear-gradient(
+			to right,
+			transparent 0px,
+			transparent 29px,
+			rgba(65, 125, 180, 0.22) 29px,
+			rgba(65, 125, 180, 0.22) 30px
+		),
+		repeating-linear-gradient(
+			to bottom,
+			transparent 0px,
+			transparent 29px,
+			rgba(65, 125, 180, 0.28) 29px,
+			rgba(65, 125, 180, 0.28) 30px
+		);
+}
+
+.hw-sheet.paper-plain {
+	--hw-paper-bg: #ffffff;
+}
+
+.hw-sheet.paper-plain .hw-writing-zone {
+	background-image:
+		linear-gradient(90deg, transparent 68px, rgba(203, 213, 225, 0.75) 68px, rgba(203, 213, 225, 0.75) 69px, transparent 69px);
+}
+
 .hw-sheet.handwritten .hw-writing-zone math,
 .hw-sheet.handwritten .hw-writing-zone math * {
 	font-family: "Caveat", "Kalam", cursive !important;
 	font-size: 0.96em;
 	line-height: 1;
-}
-
-.hw-sheet.clean .hw-writing-zone {
-	font-family: Georgia, "Times New Roman", serif;
-	font-size: 15px;
-	line-height: 1.65;
-	padding: 18px 58px 20px 76px;
-	background-image:
-		linear-gradient(90deg, transparent 58px, rgba(203, 213, 225, 0.7) 58px, rgba(203, 213, 225, 0.7) 59px, transparent 59px);
 }
 
 /* 3. Bottom Unlined Footer Zone */
@@ -164,16 +201,54 @@
 	line-height: var(--hw-pitch);
 }
 
+.hw-editable-block {
+	cursor: pointer;
+	border-radius: 4px;
+	transition: background-color 0.12s ease, outline-color 0.12s ease;
+}
+
+.hw-editable-block:hover {
+	background: rgba(59, 130, 246, 0.08);
+	outline: 1px dashed rgba(59, 130, 246, 0.45);
+}
+
+.hw-editable-block--selected {
+	background: rgba(254, 240, 138, 0.34);
+	outline: 1.5px solid rgba(37, 99, 235, 0.72);
+}
+
+.hw-code-box-wrap {
+	position: relative;
+	margin: 0;
+}
+
+.hw-rough-code-overlay {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	pointer-events: none;
+}
+
 .hw-code-block {
+	position: relative;
 	margin: 0;
 	padding: 0 14px;
-	border-left: 2.5px solid var(--hw-h-ink);
-	background: rgba(240, 253, 244, 0.42);
+	border-left: none;
+	background: transparent;
 	color: var(--hw-a-ink);
 	font-family: "Caveat", Consolas, monospace;
 	font-size: 18px;
 	line-height: var(--hw-pitch);
 	white-space: pre-wrap;
+}
+
+.hw-sheet.has-font-override .hw-q-block,
+.hw-sheet.has-font-override .hw-ans-block,
+.hw-sheet.has-font-override .hw-code-block,
+.hw-sheet.has-font-override .hw-page-header-val {
+	font-family: var(--hw-font-override) !important;
+	line-height: var(--hw-pitch);
 }
 
 .hw-highlight {
@@ -244,6 +319,23 @@
 	height: 300px;
 	background: transparent;
 	border: none;
+}
+
+.hw-center {
+	text-align: center;
+}
+
+.hw-math-display {
+	text-align: center;
+	margin: 4px 0;
+}
+
+.hw-p {
+	margin: 0;
+}
+
+.hw-margin-label--ans {
+	color: var(--hw-a-ink);
 }
 
 @media (max-width: 680px) {

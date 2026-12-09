@@ -11,7 +11,7 @@ export function LecturesPage() {
 
 	return (
 		<>
-			<h2 style={{ margin: 0 }}>Video Lectures</h2>
+			<h2 className="gp-m-0">Video Lectures</h2>
 			<VideoLectureWorkspace lectures={lectures} onLecturesChange={setLectures} />
 		</>
 	);

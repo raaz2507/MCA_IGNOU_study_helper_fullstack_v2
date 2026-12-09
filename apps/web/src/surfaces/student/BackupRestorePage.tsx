@@ -76,7 +76,7 @@ export function BackupRestorePage() {
 				</div>
 				<div className="gp-stat-card">
 					<span className="gp-stat-label">Sync Mode</span>
-					<strong className="gp-stat-value" style={{ fontSize: "18px", paddingTop: "6px" }}>
+					<strong className="gp-stat-value gp-stat-value--compact">
 						{user ? "Cloud SQLite + Local" : "Browser Local"}
 					</strong>
 					<span className="gp-stat-sub">
@@ -97,7 +97,7 @@ export function BackupRestorePage() {
 						<h3>Export Backup (.json)</h3>
 						<span>Downloads all subjects</span>
 					</div>
-					<p style={{ margin: 0, fontSize: "13.5px", color: "var(--gp-muted)", lineHeight: 1.6 }}>
+					<p className="gp-prose-muted">
 						Creates a lightweight JSON snapshot of all your Revised and Bookmarked concepts so you never lose your study progress even if you clear browser data.
 					</p>
 					<div>
@@ -120,7 +120,7 @@ export function BackupRestorePage() {
 						<h3>Restore from Backup</h3>
 						<span>Merges into local {user ? "& SQLite DB" : "storage"}</span>
 					</div>
-					<p style={{ margin: 0, fontSize: "13.5px", color: "var(--gp-muted)", lineHeight: 1.6 }}>
+					<p className="gp-prose-muted">
 						Select a previously exported <code>.json</code> backup file. All valid Revised and Bookmark entries will be restored immediately.
 					</p>
 					<div>
@@ -135,7 +135,7 @@ export function BackupRestorePage() {
 							ref={fileInputRef}
 							type="file"
 							accept="application/json,.json"
-							style={{ display: "none" }}
+							className="gp-hidden-input"
 							onChange={async (e) => {
 								const file = e.target.files?.[0];
 								e.target.value = "";
@@ -165,7 +165,7 @@ export function BackupRestorePage() {
 					<span>{loading ? "Loading..." : `${summaryBySubject.length} subject(s)`}</span>
 				</div>
 				{summaryBySubject.length === 0 ? (
-					<p style={{ margin: 0, fontSize: "13.5px", color: "var(--gp-muted)" }}>
+					<p className="gp-prose-muted">
 						No revised or bookmarked concepts recorded yet. Open any Question Bank paper to start tracking your progress.
 					</p>
 				) : (
@@ -181,11 +181,11 @@ export function BackupRestorePage() {
 							</thead>
 							<tbody>
 								{summaryBySubject.map((row) => (
-									<tr key={row.subjectCode} style={{ cursor: "default" }}>
-										<td style={{ fontWeight: 700 }}>{row.subjectCode}</td>
+									<tr key={row.subjectCode} className="gp-row-default">
+										<td className="gp-analytics-title-cell">{row.subjectCode}</td>
 										<td>{row.revised}</td>
 										<td>{row.bookmarked}</td>
-										<td style={{ fontSize: "12px", color: "var(--gp-muted)" }}>
+										<td className="gp-analytics-unit-cell">
 											{new Date(row.lastUpdated).toLocaleString()}
 										</td>
 									</tr>

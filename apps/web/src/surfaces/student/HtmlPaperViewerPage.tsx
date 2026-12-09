@@ -57,7 +57,7 @@ export function HtmlPaperViewerPage() {
 				<header className="gp-pdf-topbar">
 					<button type="button" className="gp-pdf-back-btn" onClick={handleBack} aria-label="Go back" title="Back" />
 				</header>
-				<div style={{ padding: "1.5rem" }}>No HTML paper specified.</div>
+				<div className="gp-pad-lg-box">No HTML paper specified.</div>
 			</div>
 		);
 	}
@@ -88,9 +88,9 @@ export function HtmlPaperViewerPage() {
 			</header>
 
 			{loading ? (
-				<div style={{ padding: "1.5rem" }}>Loading HTML paper...</div>
+				<div className="gp-pad-lg-box">Loading HTML paper...</div>
 			) : error ? (
-				<div style={{ padding: "1.5rem" }}>{error}</div>
+				<div className="gp-pad-lg-box">{error}</div>
 			) : (
 				<iframe
 					ref={frameRef}

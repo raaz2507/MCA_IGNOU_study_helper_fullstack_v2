@@ -1,5 +1,6 @@
 import { useEffect, useState, type FormEvent } from "react";
-import { Button, Card, Toast } from "@gyanpath/shared/ui";
+import { Button, Card } from "@gyanpath/shared/ui";
+import { toast } from "sonner";
 import { api } from "../../core/api.js";
 
 interface FeatureFlagsState {
@@ -29,7 +30,6 @@ export function AdminSettingsPage() {
 	});
 	const [syncing, setSyncing] = useState(false);
 	const [syncSummary, setSyncSummary] = useState<string | null>(null);
-	const [toast, setToast] = useState<string | null>(null);
 
 	useEffect(() => {
 		api.get<{ flags: FeatureFlagsState }>("/api/admin/settings/feature-flags")
@@ -43,16 +43,16 @@ export function AdminSettingsPage() {
 	async function saveFlags(e: FormEvent) {
 		e.preventDefault();
 		await api.put("/api/admin/settings/feature-flags", flags);
-		setToast("Control plane feature flags saved.");
+		toast.success("Control plane feature flags saved.");
 	}
 
 	async function saveShareConfig(e: FormEvent) {
 		e.preventDefault();
 		try {
 			await api.put("/api/admin/settings/share", share);
-			setToast("Site Base URL & share settings saved.");
+			toast.success("Site Base URL & share settings saved.");
 		} catch (err) {
-			setToast(err instanceof Error ? err.message : "Failed to save Base URL settings");
+			toast.error(err instanceof Error ? err.message : "Failed to save Base URL settings");
 		}
 	}
 
@@ -65,7 +65,7 @@ export function AdminSettingsPage() {
 		a.download = `gyanpath-v2-backup-${new Date().toISOString().slice(0, 10)}.json`;
 		a.click();
 		URL.revokeObjectURL(url);
-		setToast("Database backup exported.");
+		toast.success("Database backup exported.");
 	}
 
 	async function syncAllQBank() {
@@ -79,9 +79,9 @@ export function AdminSettingsPage() {
 				.map((r) => `${r.subjectCode}: ${r.syncedConcepts} concepts, ${r.syncedAnswers} answers`)
 				.join(" · ");
 			setSyncSummary(summary || "No Q-Bank subjects found to sync.");
-			setToast("Q-Bank JSON content synced to SQLite.");
+			toast.success("Q-Bank JSON content synced to SQLite.");
 		} catch (err) {
-			setToast(err instanceof Error ? err.message : "Failed to sync Q-Bank content.");
+			toast.error(err instanceof Error ? err.message : "Failed to sync Q-Bank content.");
 		} finally {
 			setSyncing(false);
 		}
@@ -90,8 +90,8 @@ export function AdminSettingsPage() {
 	return (
 		<>
 			<Card title="Admin Control Plane (Feature Flags)">
-				<form onSubmit={saveFlags} style={{ display: "grid", gap: "0.75rem" }}>
-					<label style={{ display: "flex", gap: "0.5rem", alignItems: "center" }}>
+				<form onSubmit={saveFlags} className="gp-stack-sm">
+					<label className="gp-row gp-check-label">
 						<input
 							type="checkbox"
 							checked={flags.questionBankEnabled}
@@ -99,7 +99,7 @@ export function AdminSettingsPage() {
 						/>
 						Enable Question Bank
 					</label>
-					<label style={{ display: "flex", gap: "0.5rem", alignItems: "center" }}>
+					<label className="gp-row gp-check-label">
 						<input
 							type="checkbox"
 							checked={flags.videoLecturesEnabled}
@@ -107,7 +107,7 @@ export function AdminSettingsPage() {
 						/>
 						Enable Video Lectures
 					</label>
-					<label style={{ display: "flex", gap: "0.5rem", alignItems: "center" }}>
+					<label className="gp-row gp-check-label">
 						<input
 							type="checkbox"
 							checked={flags.emailVerificationRequired}
@@ -159,7 +159,7 @@ export function AdminSettingsPage() {
 			</Card>
 
 			<Card title="Content Sync &amp; Database Backup">
-				<div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", alignItems: "center" }}>
+				<div className="gp-row-wrap">
 					<Button type="button" variant="primary" disabled={syncing} onClick={() => void syncAllQBank()}>
 						{syncing ? "Syncing Q-Bank..." : "Sync All Q-Bank Content to SQLite"}
 					</Button>
@@ -168,12 +168,11 @@ export function AdminSettingsPage() {
 					</Button>
 				</div>
 				{syncSummary && (
-					<p style={{ margin: "0.75rem 0 0 0", fontSize: "0.875rem", color: "#15803d", fontWeight: 600 }}>
+					<p className="gp-status-ok">
 						{syncSummary}
 					</p>
 				)}
 			</Card>
-			<Toast message={toast} onDismiss={() => setToast(null)} />
 		</>
 	);
 }

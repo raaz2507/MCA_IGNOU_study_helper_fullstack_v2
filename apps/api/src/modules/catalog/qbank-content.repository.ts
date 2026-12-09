@@ -59,10 +59,69 @@ export interface QBankConceptsFile {
 export type QBankI18nMap = Record<string, { title?: string; question?: string }>;
 export type QBankDiagramMap = Record<string, Omit<QBankMediaItem, "id"> & { id?: string }>;
 
-export interface ConceptAnswerFile {
+export interface AnswerSectionResolved {
+	heading?: string;
+	paragraphs?: string[];
+	code?: string;
+	diagram?: Record<string, unknown>;
+	highlight?: string;
+	blockIds?: {
+		heading?: string;
+		paragraphs?: string[];
+		code?: string;
+		diagram?: string;
+		highlight?: string;
+	};
+}
+
+export type AnswerBlock =
+	| { id: string; type: "heading"; textKey: string }
+	| { id: string; type: "paragraph"; textKey: string }
+	| { id: string; type: "code"; language?: string; code: string; captionKey?: string }
+	| { id: string; type: "diagram"; diagramId: string; captionKey?: string }
+	| {
+			id: string;
+			type: "table";
+			headersKeys: string[];
+			rows: Array<Array<{ textKey?: string; raw?: string }>>;
+			captionKey?: string;
+	  }
+	| { id: string; type: "highlight"; textKey: string };
+
+export interface AnswerModeLayout {
+	exam: AnswerBlock[];
+	simple?: AnswerBlock[];
+}
+
+export interface AnswerStructureFile {
+	schemaVersion: 2;
 	conceptId: string;
-	common?: { exam?: unknown[]; simple?: unknown[] };
-	variants?: Record<string, { exam?: unknown[]; simple?: unknown[] }>;
+	common?: AnswerModeLayout;
+	variants?: Record<string, AnswerModeLayout>;
+}
+
+export interface AnswerLangFile {
+	schemaVersion: 2;
+	conceptId: string;
+	lang: string;
+	style?: "hinglish" | "hindi" | "english";
+	texts: Record<string, string>;
+}
+
+export interface AnswerIndexFile {
+	schemaVersion: 2;
+	subjectCode: string;
+	updatedAt: string;
+	concepts: Record<
+		string,
+		{
+			status: "missing" | "draft" | "approved" | "translated";
+			hasCommon: boolean;
+			variantCodes: string[];
+			diagramIds: string[];
+			languages: Record<string, { ready: boolean; style?: string; updatedAt?: string }>;
+		}
+	>;
 }
 
 interface CachedQBankEntry {
@@ -122,7 +181,7 @@ export function loadQBankCached(
 	fallbackI18n: QBankI18nMap;
 } {
 	const metaPath = path.join(subjDir, "metadata.json");
-	const diagPath = path.join(subjDir, "diagrams.json");
+	const diagPath = path.join(subjDir, "diagrams.que.json");
 	const conceptsPath = path.join(subjDir, "concepts.json");
 	const enPath = path.join(subjDir, "i18n", "en.json");
 	const langPath = path.join(subjDir, "i18n", `${safeLang}.json`);
@@ -138,6 +197,13 @@ export function loadQBankCached(
 	let cached = qbankMemoryCache.get(subjDir);
 	if (!cached || cached.mtimeMs < latestMtime) {
 		const metadata = JSON.parse(fs.readFileSync(metaPath, "utf-8")) as QBankMetadata;
+		for (const p of metadata.papers ?? []) {
+			if (p.year && p.session && !p.session.includes(String(p.year))) {
+				p.session = `${p.session.trim()}, ${p.year}`;
+			} else if (p.year && !p.session) {
+				p.session = String(p.year);
+			}
+		}
 		const diagrams = fs.existsSync(diagPath) ? (JSON.parse(fs.readFileSync(diagPath, "utf-8")) as QBankDiagramMap) : {};
 		const concepts = fs.existsSync(conceptsPath) ? (JSON.parse(fs.readFileSync(conceptsPath, "utf-8")) as QBankConceptsFile) : null;
 		const i18nByLang = new Map<string, QBankI18nMap>();
@@ -166,7 +232,28 @@ export function loadQBankCached(
 	};
 }
 
-export function loadConceptAnswerFile(subjDir: string, conceptId: string, safeLang: string): ConceptAnswerFile | null {
+export function loadAnswerIndex(subjDir: string): AnswerIndexFile | null {
+	const indexPath = path.resolve(subjDir, "answers", "index.json");
+	if (!fs.existsSync(indexPath)) return null;
+	return JSON.parse(fs.readFileSync(indexPath, "utf-8")) as AnswerIndexFile;
+}
+
+export function loadAnswerDiagrams(subjDir: string): Record<string, Record<string, unknown>> {
+	const diagPath = path.resolve(subjDir, "answers", "diagrams.ans.json");
+	if (!fs.existsSync(diagPath)) return {};
+	return JSON.parse(fs.readFileSync(diagPath, "utf-8")) as Record<string, Record<string, unknown>>;
+}
+
+export function loadAnswerStructure(subjDir: string, conceptId: string): AnswerStructureFile | null {
+	const safeConcept = conceptId.replace(/[^A-Za-z0-9_-]/g, "");
+	if (!safeConcept) return null;
+	const structRoot = path.resolve(subjDir, "answers", "structure");
+	const filePath = path.resolve(structRoot, `${safeConcept}.json`);
+	if (!filePath.startsWith(`${structRoot}${path.sep}`) || !fs.existsSync(filePath)) return null;
+	return JSON.parse(fs.readFileSync(filePath, "utf-8")) as AnswerStructureFile;
+}
+
+export function loadAnswerLang(subjDir: string, conceptId: string, safeLang: string): AnswerLangFile | null {
 	const safeConcept = conceptId.replace(/[^A-Za-z0-9_-]/g, "");
 	if (!safeConcept) return null;
 	const answersRoot = path.resolve(subjDir, "answers");
@@ -176,8 +263,90 @@ export function loadConceptAnswerFile(subjDir: string, conceptId: string, safeLa
 	];
 	for (const filePath of candidates) {
 		if (filePath.startsWith(`${answersRoot}${path.sep}`) && fs.existsSync(filePath)) {
-			return JSON.parse(fs.readFileSync(filePath, "utf-8")) as ConceptAnswerFile;
+			return JSON.parse(fs.readFileSync(filePath, "utf-8")) as AnswerLangFile;
 		}
 	}
 	return null;
+}
+
+export function resolveConceptAnswerSections(
+	subjDir: string,
+	conceptId: string,
+	questionCode: string,
+	safeLang: string,
+	mode: "exam" | "simple" = "exam"
+): AnswerSectionResolved[] | null {
+	const structure = loadAnswerStructure(subjDir, conceptId);
+	if (!structure) return null;
+
+	const blocks =
+		structure.variants?.[questionCode]?.[mode] ??
+		structure.variants?.[questionCode]?.exam ??
+		structure.common?.[mode] ??
+		structure.common?.exam ??
+		null;
+	if (!blocks || blocks.length === 0) return null;
+
+	const langDoc = loadAnswerLang(subjDir, conceptId, safeLang);
+	const texts = langDoc?.texts ?? {};
+	const diagrams = loadAnswerDiagrams(subjDir);
+	const t = (key?: string) => (key ? texts[key] ?? key : "");
+
+	const sections: AnswerSectionResolved[] = [];
+	let current: AnswerSectionResolved = {};
+	const flush = () => {
+		if (current.heading || current.paragraphs?.length || current.code || current.diagram || current.highlight) {
+			sections.push(current);
+			current = {};
+		}
+	};
+
+	for (const block of blocks) {
+		if (block.type === "heading") {
+			flush();
+			current.heading = t(block.textKey);
+			current.blockIds = { ...(current.blockIds ?? {}), heading: block.id };
+		} else if (block.type === "paragraph") {
+			current.paragraphs = current.paragraphs ?? [];
+			current.paragraphs.push(t(block.textKey));
+			current.blockIds = { ...(current.blockIds ?? {}), paragraphs: [...(current.blockIds?.paragraphs ?? []), block.id] };
+		} else if (block.type === "code") {
+			if (current.code) flush();
+			current.code = block.code;
+			current.blockIds = { ...(current.blockIds ?? {}), code: block.id };
+			if (block.captionKey) {
+				current.paragraphs = current.paragraphs ?? [];
+				current.paragraphs.push(t(block.captionKey));
+			}
+		} else if (block.type === "diagram") {
+			if (current.diagram) flush();
+			const spec = diagrams[block.diagramId];
+			if (spec) {
+				current.diagram = spec;
+				current.blockIds = { ...(current.blockIds ?? {}), diagram: block.id };
+			}
+			if (block.captionKey) {
+				current.paragraphs = current.paragraphs ?? [];
+				current.paragraphs.push(t(block.captionKey));
+			}
+		} else if (block.type === "table") {
+			if (current.diagram) flush();
+			current.diagram = {
+				kind: "table",
+				headers: block.headersKeys.map((k) => t(k)),
+				rows: block.rows.map((row) => row.map((cell) => (cell.textKey ? t(cell.textKey) : cell.raw ?? "")))
+			};
+			current.blockIds = { ...(current.blockIds ?? {}), diagram: block.id };
+			if (block.captionKey) {
+				current.paragraphs = current.paragraphs ?? [];
+				current.paragraphs.push(t(block.captionKey));
+			}
+		} else if (block.type === "highlight") {
+			current.highlight = t(block.textKey);
+			current.blockIds = { ...(current.blockIds ?? {}), highlight: block.id };
+		}
+	}
+	flush();
+
+	return sections.length > 0 ? sections : null;
 }
