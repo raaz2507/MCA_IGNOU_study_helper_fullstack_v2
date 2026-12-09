@@ -1,10 +1,5 @@
 import type { ReactNode } from "react";
-
-export interface QBankSubjectOption {
-	programCode: string;
-	subjectCode: string;
-	label: string;
-}
+import { ProgramSubjectBar, type ProgramSubjectSelection } from "./ProgramSubjectBar.js";
 
 export interface QBankStatItem {
 	label: string;
@@ -13,12 +8,9 @@ export interface QBankStatItem {
 
 interface QBankStudioHeaderProps {
 	title: string;
-	programs: string[];
-	programCode: string;
-	onProgramChange: (programCode: string) => void;
-	subjects: QBankSubjectOption[];
-	subjectCode: string;
-	onSubjectChange: (subjectCode: string) => void;
+	preferredSubjectCode?: string;
+	subjectSuffix?: (subjectCode: string) => string | undefined;
+	onProgramSubjectSelect: (selection: ProgramSubjectSelection) => void;
 	extraSelectors?: ReactNode;
 	stats: QBankStatItem[];
 	badgeText: string;
@@ -28,12 +20,9 @@ interface QBankStudioHeaderProps {
 
 export function QBankStudioHeader({
 	title,
-	programs,
-	programCode,
-	onProgramChange,
-	subjects,
-	subjectCode,
-	onSubjectChange,
+	preferredSubjectCode,
+	subjectSuffix,
+	onProgramSubjectSelect,
 	extraSelectors,
 	stats,
 	badgeText,
@@ -47,39 +36,12 @@ export function QBankStudioHeader({
 					<h1 className="gp-ed-studio-title">{title}</h1>
 
 					<div className="gp-row gp-ed-selectors">
-						<label className="gp-row gp-ed-select-label">
-							<strong>Program:</strong>
-							<select
-								className="gp-input gp-ed-select"
-								value={programCode}
-								onChange={(e) => onProgramChange(e.target.value)}
-							>
-								{programs.length === 0 ? (
-									<option value="MCA_NEW">MCA_NEW</option>
-								) : (
-									programs.map((p) => (
-										<option key={p} value={p}>
-											{p}
-										</option>
-									))
-								)}
-							</select>
-						</label>
-
-						<label className="gp-row gp-ed-select-label">
-							<strong>Subject:</strong>
-							<select
-								className="gp-input gp-ed-select"
-								value={subjectCode}
-								onChange={(e) => onSubjectChange(e.target.value)}
-							>
-								{subjects.map((s) => (
-									<option key={s.subjectCode} value={s.subjectCode}>
-										{s.label}
-									</option>
-								))}
-							</select>
-						</label>
+						<ProgramSubjectBar
+							layout="inline"
+							preferredSubjectCode={preferredSubjectCode}
+							subjectSuffix={subjectSuffix}
+							onSelect={onProgramSubjectSelect}
+						/>
 
 						{extraSelectors}
 					</div>

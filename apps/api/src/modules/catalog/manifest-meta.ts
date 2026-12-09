@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { env } from "../../config/env.js";
+import { resolveContentManifestPath } from "../../config/manifest-path.js";
 
 export interface ManifestFileMeta {
 	sizeBytes: number | null;
@@ -50,7 +51,7 @@ function resolveLocalPdfPath(relativePath: string): string | null {
 function loadManifestMetaMap(): Map<string, ManifestFileMeta> {
 	if (cachedMetaMap) return cachedMetaMap;
 	const map = new Map<string, ManifestFileMeta>();
-	const candidatePath = env.contentManifestPath || path.resolve(process.cwd(), "data/content.manifest.json");
+	const candidatePath = resolveContentManifestPath();
 	try {
 		if (fs.existsSync(candidatePath)) {
 			const raw = JSON.parse(fs.readFileSync(candidatePath, "utf-8")) as { files?: ManifestFileEntry[] };

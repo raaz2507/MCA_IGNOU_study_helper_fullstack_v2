@@ -302,19 +302,6 @@ export function EditorConceptsPage() {
 		void loadOverview();
 	}, [loadOverview]);
 
-	const programs = useMemo(() => Array.from(new Set(overview.map((s) => s.programCode))), [overview]);
-	const programSubjects = useMemo(
-		() => overview.filter((s) => s.programCode === programCode),
-		[overview, programCode]
-	);
-
-	useEffect(() => {
-		if (programSubjects.length > 0 && !programSubjects.some((s) => s.subjectCode === subjectCode)) {
-			const mcs212 = programSubjects.find((s) => s.subjectCode === "MCS-212");
-			setSubjectCode((mcs212 ?? programSubjects[0]!).subjectCode);
-		}
-	}, [programSubjects, subjectCode]);
-
 	useEffect(() => {
 		if (subjectCode) {
 			setBasketAdd([]);
@@ -924,16 +911,16 @@ export function EditorConceptsPage() {
 
 			<QBankStudioHeader
 				title="Question Grouping"
-				programs={programs}
-				programCode={programCode}
-				onProgramChange={setProgramCode}
-				subjects={programSubjects.map((s) => ({
-					programCode: s.programCode,
-					subjectCode: s.subjectCode,
-					label: `${s.subjectCode} ${s.hasConcepts ? `(${s.conceptsCount} groups)` : "(Needs Init)"}`
-				}))}
-				subjectCode={subjectCode}
-				onSubjectChange={setSubjectCode}
+				preferredSubjectCode="MCS-212"
+				subjectSuffix={(code) => {
+					const info = overview.find((s) => s.subjectCode === code);
+					if (!info) return "(No Q-Bank)";
+					return info.hasConcepts ? `(${info.conceptsCount} groups)` : "(Needs Init)";
+				}}
+				onProgramSubjectSelect={(sel) => {
+					setProgramCode(sel.programCode);
+					setSubjectCode(sel.subjectCode);
+				}}
 				extraSelectors={
 					<div className="gp-seg-group" role="radiogroup" aria-label="Paper View Mode">
 						<button

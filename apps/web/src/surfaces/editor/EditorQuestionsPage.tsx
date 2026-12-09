@@ -155,15 +155,11 @@ export function EditorQuestionsPage() {
 	const loadOverview = useCallback(async () => {
 		try {
 			const res = await api.get<{ subjects: QBankSubjectOverview[] }>("/api/admin/academic/qbank/overview");
-			const list = res.subjects ?? [];
-			setOverview(list);
-			if (list.length > 0 && !list.some((s) => s.programCode === programCode)) {
-				setProgramCode(list[0]!.programCode);
-			}
+			setOverview(res.subjects ?? []);
 		} catch {
 			setOverview([]);
 		}
-	}, [programCode]);
+	}, []);
 
 	const loadSubjectState = useCallback(
 		async (code: string) => {
@@ -205,18 +201,6 @@ export function EditorQuestionsPage() {
 		void loadOverview();
 		void api.get<AiStatus>("/api/admin/academic/qbank/ai-status").then(setAiStatus).catch(() => setAiStatus(null));
 	}, [loadOverview]);
-
-	const programs = useMemo(() => Array.from(new Set(overview.map((s) => s.programCode))), [overview]);
-	const programSubjects = useMemo(
-		() => overview.filter((s) => s.programCode === programCode),
-		[overview, programCode]
-	);
-
-	useEffect(() => {
-		if (programSubjects.length > 0 && !programSubjects.some((s) => s.subjectCode === subjectCode)) {
-			setSubjectCode(programSubjects[0]!.subjectCode);
-		}
-	}, [programSubjects, subjectCode]);
 
 	useEffect(() => {
 		if (subjectCode) void loadSubjectState(subjectCode);
@@ -666,16 +650,16 @@ export function EditorQuestionsPage() {
 
 			<QBankStudioHeader
 				title="Answer Studio"
-				programs={programs}
-				programCode={programCode}
-				onProgramChange={setProgramCode}
-				subjects={programSubjects.map((s) => ({
-					programCode: s.programCode,
-					subjectCode: s.subjectCode,
-					label: `${s.subjectCode} ${s.hasConcepts ? `(${s.conceptsCount} concepts)` : "(Needs Concepts)"}`
-				}))}
-				subjectCode={subjectCode}
-				onSubjectChange={setSubjectCode}
+				preferredSubjectCode="MCS-211"
+				subjectSuffix={(code) => {
+					const info = overview.find((s) => s.subjectCode === code);
+					if (!info) return "(No Q-Bank)";
+					return info.hasConcepts ? `(${info.conceptsCount} concepts)` : "(Needs Concepts)";
+				}}
+				onProgramSubjectSelect={(sel) => {
+					setProgramCode(sel.programCode);
+					setSubjectCode(sel.subjectCode);
+				}}
 				extraSelectors={
 					<label className="gp-row gp-ed-select-label">
 						<strong>Paper:</strong>

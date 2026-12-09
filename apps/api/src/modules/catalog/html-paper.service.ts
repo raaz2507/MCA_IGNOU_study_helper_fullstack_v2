@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { ErrorCode } from "@gyanpath/shared";
 import { env } from "../../config/env.js";
+import { resolveContentManifestPath } from "../../config/manifest-path.js";
 import { AppError } from "../../shared/errors/app-error.js";
 import {
 	findQBankSubjectDir,
@@ -468,7 +469,7 @@ export class HtmlPaperService {
 		}
 
 		// 1. Check content.manifest.json for any .html entries (works in both local and production)
-		const manifestPath = env.contentManifestPath || path.resolve(process.cwd(), "data/content.manifest.json");
+		const manifestPath = resolveContentManifestPath();
 		if (fs.existsSync(manifestPath)) {
 			try {
 				const raw = JSON.parse(fs.readFileSync(manifestPath, "utf-8")) as {

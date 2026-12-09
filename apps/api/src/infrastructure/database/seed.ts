@@ -5,6 +5,7 @@ import bcrypt from "bcryptjs";
 import { count, eq } from "drizzle-orm";
 import { db } from "../../config/db.js";
 import { env } from "../../config/env.js";
+import { resolveContentManifestPath } from "../../config/manifest-path.js";
 import {
 	materialVariants,
 	papers,
@@ -205,7 +206,7 @@ export async function seedDatabaseIfEmpty() {
 	const [existingPrograms] = await db.select({ total: count() }).from(programs);
 	if ((existingPrograms?.total ?? 0) > 0) return false;
 
-	const candidatePath = env.contentManifestPath || path.resolve(process.cwd(), "data/content.manifest.json");
+	const candidatePath = resolveContentManifestPath();
 	try {
 		await fs.access(candidatePath);
 		const imported = await importContentFromManifest(candidatePath);

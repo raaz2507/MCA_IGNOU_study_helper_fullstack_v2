@@ -1,21 +1,8 @@
-import { useEffect, useState, type FormEvent } from "react";
+import { useState, type FormEvent } from "react";
 import { Badge, Button, Card } from "@gyanpath/shared/ui";
 import { toast } from "sonner";
 import { api } from "../../core/api.js";
-
-interface AdminProgram {
-	id: string;
-	code: string;
-	title: string;
-}
-
-interface AdminSubject {
-	id: string;
-	programId: string;
-	code: string;
-	title: string;
-	semester: number;
-}
+import { ProgramSubjectBar } from "./ProgramSubjectBar.js";
 
 interface ResourceVariantRow {
 	language: string;
@@ -52,9 +39,6 @@ const EMPTY_FORM = {
 };
 
 export function EditorMaterialsPage() {
-	const [programs, setPrograms] = useState<AdminProgram[]>([]);
-	const [programId, setProgramId] = useState("");
-	const [subjects, setSubjects] = useState<AdminSubject[]>([]);
 	const [subjectId, setSubjectId] = useState("");
 	const [mode, setMode] = useState<EditorMode>("MATERIAL");
 	const [materials, setMaterials] = useState<AdminMaterial[]>([]);
@@ -63,34 +47,14 @@ export function EditorMaterialsPage() {
 	const [form, setForm] = useState(EMPTY_FORM);
 	const [saving, setSaving] = useState(false);
 
-	useEffect(() => {
-		void api.get<{ programs: AdminProgram[] }>("/api/admin/academic/programs").then((res) => {
-			setPrograms(res.programs);
-			if (res.programs[0]) {
-				void handleProgramChange(res.programs[0].id);
-			}
-		});
-	}, []);
-
-	async function handleProgramChange(nextPid: string) {
-		setProgramId(nextPid);
-		const res = await api.get<{ subjects: AdminSubject[] }>(
-			`/api/admin/academic/subjects?programId=${encodeURIComponent(nextPid)}`
-		);
-		setSubjects(res.subjects);
-		if (res.subjects[0]) {
-			await loadSubjectItems(res.subjects[0].id, mode);
-		} else {
-			setSubjectId("");
+	async function loadSubjectItems(nextSid: string, targetMode: EditorMode, preferredId?: string) {
+		setSubjectId(nextSid);
+		if (!nextSid) {
 			setMaterials([]);
 			setPapers([]);
 			setForm(EMPTY_FORM);
+			return;
 		}
-	}
-
-	async function loadSubjectItems(nextSid: string, targetMode: EditorMode, preferredId?: string) {
-		setSubjectId(nextSid);
-		if (!nextSid) return;
 		const [matRes, papRes] = await Promise.all([
 			api.get<{ materials: AdminMaterial[] }>(`/api/admin/academic/materials?subjectId=${encodeURIComponent(nextSid)}`),
 			api.get<{ papers: AdminPaper[] }>(`/api/admin/academic/papers?subjectId=${encodeURIComponent(nextSid)}`)
@@ -198,35 +162,10 @@ export function EditorMaterialsPage() {
 		<div className="gp-stack">
 			<Card title="Select Course & Subject">
 				<div className="gp-form-grid">
-					<label className="gp-console-field">
-						<span>Program</span>
-						<select
-							className="gp-select"
-							value={programId}
-							onChange={(e) => void handleProgramChange(e.target.value)}
-						>
-							{programs.map((p) => (
-								<option key={p.id} value={p.id}>
-									{p.code} — {p.title}
-								</option>
-							))}
-						</select>
-					</label>
-
-					<label className="gp-console-field">
-						<span>Subject</span>
-						<select
-							className="gp-select"
-							value={subjectId}
-							onChange={(e) => void loadSubjectItems(e.target.value, mode)}
-						>
-							{subjects.map((s) => (
-								<option key={s.id} value={s.id}>
-									Sem {s.semester} • {s.code} — {s.title}
-								</option>
-							))}
-						</select>
-					</label>
+					<ProgramSubjectBar
+						layout="stack"
+						onSelect={(sel) => void loadSubjectItems(sel.subjectId, mode)}
+					/>
 
 					<div className="gp-console-field">
 						<span>Resource Type</span>
